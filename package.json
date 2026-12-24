@@ -1,9 +1,13 @@
 {
-  "name": "astrofy",
-  "description": "Astrofy is a free and open-source template for your Personal Portfolio Website built with Astro and TailwindCSS. Create in minutes a website with Blog, CV, Project Section, Store and RSS Feed.",
+  "name": "sam-zhang-portfolio",
+  "description": "Sam Zhang's engineering portfolio, built with Astro.",
   "type": "module",
   "version": "3.0.0",
   "private": true,
+  "packageManager": "pnpm@8.15.8",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
