@@ -1,0 +1,360 @@
+{
+  "name": "Experience",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "SAM ZHANG   /   VANCOUVER, BC",
+      "html": "<strong>SAM ZHANG   /   VANCOUVER, BC\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "Engineering experience and education",
+      "html": "Engineering experience and education",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Get in touch     Browse projects",
+      "html": "<strong><a href=\"/contact\">Get in touch</a></strong><strong>     </strong><strong><a href=\"/projects\">Browse projects</a></strong><strong>\n</strong>",
+      "href": "/projects",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Education",
+      "html": "Education",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "University of British Columbia",
+      "html": "University of British Columbia",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "BASc in Manufacturing Engineering, Co-op   /   Expected May 2029",
+      "html": "BASc in Manufacturing Engineering, Co-op   /   Expected May 2029",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Outstanding International Student Award (2024) and Faculty of Applied Science International Student Scholarship (2025).",
+      "html": "Outstanding International Student Award (2024) and Faculty of Applied Science International Student Scholarship (2025).",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Lean Six Sigma Green Belt (knowledge-based), The Council for Six Sigma Certification, May 2026.",
+      "html": "Lean Six Sigma Green Belt (knowledge-based), The Council for Six Sigma Certification, May 2026.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Industry experience",
+      "html": "Industry experience",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Ember Prototypes",
+      "html": "Ember Prototypes",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "MANUFACTURING AND MECHANICAL ENGINEERING INTERN   /   JAN-AUG 2026",
+      "html": "<strong>MANUFACTURING AND MECHANICAL ENGINEERING INTERN   /   JAN-AUG 2026\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "During my co-op, I worked on products from the first prototypes through to production. One recurring defect affected roughly 30% of units. I traced it to its cause and introduced quality checks that eliminated that particular failure, which reduced the amount of rework and shortened the time units spent in production.",
+      "html": "During my co-op, I worked on products from the first prototypes through to production. One recurring defect affected roughly 30% of units. I traced it to its cause and introduced quality checks that eliminated that particular failure, which reduced the amount of rework and shortened the time units spent in production.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I also designed a fixture to check for electronic, optical and mechanical faults. Over the course of the placement, I assembled, calibrated and tested products across at least seven design iterations and production batches totalling more than 600 units.",
+      "html": "I also designed a fixture to check for electronic, optical and mechanical faults. Over the course of the placement, I assembled, calibrated and tested products across at least seven design iterations and production batches totalling more than 600 units.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "On the design side, I worked on CAD assemblies for optical equipment and mechatronic products, checking component tolerances, assembly access and sourcing options. I also developed a computer vision inspection procedure and tested its detection logic against more than 100 previously accepted patterns.",
+      "html": "On the design side, I worked on CAD assemblies for optical equipment and mechatronic products, checking component tolerances, assembly access and sourcing options. I also developed a computer vision inspection procedure and tested its detection logic against more than 100 previously accepted patterns.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "How I built the Custom Plate Validator",
+      "html": "<strong>How I built the </strong><strong><a href=\"/projects/custom-plate-validator\">Custom Plate Validator</a></strong><strong>\n</strong>",
+      "href": "/projects/custom-plate-validator",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Debao Stones Inc.",
+      "html": "Debao Stones Inc.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "GRAPHIC DESIGNER AND ENGINEERING TECHNICIAN   /   JAN 2025-PRESENT",
+      "html": "<strong>GRAPHIC DESIGNER AND ENGINEERING TECHNICIAN   /   JAN 2025-PRESENT\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I design and source backlighting systems for stone installations and troubleshoot them when problems arise. I also prepare engineering drawings and print-ready layouts for the company's product marketing.",
+      "html": "I design and source backlighting systems for stone installations and troubleshoot them when problems arise. I also prepare engineering drawings and print-ready layouts for the company's product marketing.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Design teams and engineering projects",
+      "html": "Design teams and engineering projects",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "UBC Sailbot",
+      "html": "UBC Sailbot",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "MECHATRONICS DESIGNER   /   SEPT 2025-PRESENT",
+      "html": "<strong>MECHATRONICS DESIGNER   /   SEPT 2025-PRESENT\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I work with the mechanical, electrical and controls teams on Polaris, our autonomous sailboat. I led four iterations of the wing-sail coupling, which cut installation time in half while preserving the encoder's angular resolution.",
+      "html": "I work with the mechanical, electrical and controls teams on Polaris, our autonomous sailboat. I led four iterations of the <a href=\"/projects/sailbot-encoder-coupling\">wing-sail coupling</a>, which cut installation time in half while preserving the encoder's angular resolution.",
+      "href": "/projects/sailbot-encoder-coupling",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "RC car redesign",
+      "html": "RC car redesign",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "UBC MANUFACTURING ENGINEERING   /   SEPT 2026-PRESENT",
+      "html": "<strong>UBC MANUFACTURING ENGINEERING   /   SEPT 2026-PRESENT\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Our six-person team is redesigning RC car components for a production target of 20,000 vehicles a year. For the wheel and die study, I used ANSYS to model wheel stresses, die filling and cooling. I then used the estimated cycle time to compare casting costs and check whether machining could keep up.",
+      "html": "Our six-person team is redesigning RC car components for a production target of 20,000 vehicles a year. For the <a href=\"/projects/a380-wheel-and-die\">wheel and die study</a>, I used ANSYS to model wheel stresses, die filling and cooling. I then used the estimated cycle time to compare casting costs and check whether machining could keep up.",
+      "href": "/projects/a380-wheel-and-die",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Technical skills",
+      "html": "Technical skills",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Design and analysis   /   SolidWorks, Fusion 360, Inventor, ANSYS, GD&T, design for manufacture and assembly, fixtures and jigs.",
+      "html": "Design and analysis   /   SolidWorks, Fusion 360, Inventor, ANSYS, GD&amp;T, design for manufacture and assembly, fixtures and jigs.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Manufacturing and quality   /   CNC machining, laser and waterjet cutting, FDM and SLA printing, cost modelling, calibration, root cause analysis and validation testing.",
+      "html": "Manufacturing and quality   /   CNC machining, laser and waterjet cutting, FDM and SLA printing, cost modelling, calibration, root cause analysis and validation testing.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Automation and software   /   PLC ladder logic, machine vision, Arduino, Python, MATLAB, C, C# and Google Apps Script.",
+      "html": "Automation and software   /   PLC ladder logic, machine vision, Arduino, Python, MATLAB, C, C# and Google Apps Script.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Operations   /   Project scheduling, bills of materials, supplier sourcing, standard work and spreadsheet automation.",
+      "html": "Operations   /   Project scheduling, bills of materials, supplier sourcing, standard work and spreadsheet automation.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Leadership and outreach",
+      "html": "Leadership and outreach",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "UBC Manufacturing Engineering Undergraduate Society",
+      "html": "UBC Manufacturing Engineering Undergraduate Society",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "VP ACADEMIC   /   AUG 2025-PRESENT",
+      "html": "<strong>VP ACADEMIC   /   AUG 2025-PRESENT\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I represent more than 200 manufacturing students on faculty and academic committees. I look for concerns that come up across several year levels and use that feedback to develop proposals. So far, that's included changes to three core courses and a peer mentorship program for students entering the specialisation.",
+      "html": "I represent more than 200 manufacturing students on faculty and academic committees. I look for concerns that come up across several year levels and use that feedback to develop proposals. So far, that's included changes to three core courses and a <a href=\"/projects/peer-mentorship\">peer mentorship program</a> for students entering the specialisation.",
+      "href": "/projects/peer-mentorship",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I've also helped organise academic, industry and community events attended by more than 400 people in total. As a UBC Engineering Ambassador, I talk with prospective students about their options. I've also developed physics workshops for secondary school students.",
+      "html": "I've also helped organise academic, industry and community events attended by more than 400 people in total. As a UBC Engineering Ambassador, I talk with prospective students about their options. I've also developed physics workshops for secondary school students.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "BOLT UBC",
+      "html": "BOLT UBC",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "LOGISTICS DIRECTOR   /   SEPT 2026-PRESENT",
+      "html": "<strong>LOGISTICS DIRECTOR   /   SEPT 2026-PRESENT\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I coordinate event logistics and participant communications for UBC's Business and Data Analytics Club. I automate repetitive administrative work with Google Apps Script and AI agents.",
+      "html": "I coordinate event logistics and participant communications for UBC's Business and Data Analytics Club. I automate repetitive administrative work with Google Apps Script and AI agents.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Robotics and community roles",
+      "html": "Robotics and community roles",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "VEX V5 Robotics Competition",
+      "html": "VEX V5 Robotics Competition",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "ROBOTICS DESIGN CONSULTANT   /   OCT 2025-APR 2026",
+      "html": "<strong>ROBOTICS DESIGN CONSULTANT   /   OCT 2025-APR 2026\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I reviewed robot designs for St. Michael's University School, focusing on fabrication, structural integrity and how the subsystems would fit together.",
+      "html": "I reviewed robot designs for St. Michael's University School, focusing on fabrication, structural integrity and how the subsystems would fit together.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "K-Force VEX Robotics",
+      "html": "K-Force VEX Robotics",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "TEAM LEADER   /   JAN 2022-MAY 2023",
+      "html": "<strong>TEAM LEADER   /   JAN 2022-MAY 2023\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I led a team of four in designing and building competition robots using Autodesk Inventor and Fusion 360. We finished in the top eight at the New Zealand VEX Robotics Nationals twice.",
+      "html": "I led a team of four in designing and building competition robots using Autodesk Inventor and Fusion 360. We finished in the top eight at the New Zealand VEX Robotics Nationals twice.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "UBC Esports Association",
+      "html": "UBC Esports Association",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "INTERNAL RELATIONS AND STRATEGY EXECUTIVE   /   MAY 2025-PRESENT",
+      "html": "<strong>INTERNAL RELATIONS AND STRATEGY EXECUTIVE   /   MAY 2025-PRESENT\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I coordinate events serving over 500 participants and redesigned executive handover to halve the transition period.",
+      "html": "I coordinate events serving over 500 participants and redesigned executive handover to halve the transition period.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "IEEE UBC Student Branch",
+      "html": "IEEE UBC Student Branch",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "EVENTS COORDINATOR   /   JAN 2025-AUG 2026",
+      "html": "<strong>EVENTS COORDINATOR   /   JAN 2025-AUG 2026\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I organised technical workshops and networking events with industry partners.",
+      "html": "I organised technical workshops and networking events with industry partners.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "AMS Voice Acting Club of UBC",
+      "html": "AMS Voice Acting Club of UBC",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "CO-FOUNDER AND VP, HR AND ADMINISTRATION   /   FEB 2025-APR 2026",
+      "html": "<strong>CO-FOUNDER AND VP, HR AND ADMINISTRATION   /   FEB 2025-APR 2026\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I set up administrative processes and wrote procedures for event planning and club operations.",
+      "html": "I set up administrative processes and wrote procedures for event planning and club operations.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Engineers Without Borders UBC",
+      "html": "Engineers Without Borders UBC",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "BUSINESS DEVELOPMENT, SMOKE-FREE HOMES   /   SEPT 2024-APR 2025",
+      "html": "<strong>BUSINESS DEVELOPMENT, SMOKE-FREE HOMES   /   SEPT 2024-APR 2025\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I led the project website redesign and contributed to outreach that helped establish local partnerships.",
+      "html": "I led the project website redesign and contributed to outreach that helped establish local partnerships.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Why I chose manufacturing engineering",
+      "html": "<strong><a href=\"/cv#about\">Why I chose manufacturing engineering</a></strong><strong>\n</strong>",
+      "href": "/cv#about",
+      "bullet": false
+    }
+  ]
+}
+

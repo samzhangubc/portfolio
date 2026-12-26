@@ -1,0 +1,66 @@
+{
+  "name": "Custom Plate Validator",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "EMBER PROTOTYPES   /   MANUFACTURING ENGINEERING CO-OP",
+      "html": "<strong>EMBER PROTOTYPES   /   MANUFACTURING ENGINEERING CO-OP\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "Checking build plate artwork at production size",
+      "html": "Checking build plate artwork at production size",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "At Ember Prototypes, we needed to check whether a customer's artwork could be reproduced on a 3D printer build plate. We already had an algorithm for finding narrow lines and gaps. My job was to turn it into a tool that someone on the production floor could use without having to run a script.",
+      "html": "At Ember Prototypes, we needed to check whether a customer's artwork could be reproduced on a 3D printer build plate. We already had an algorithm for finding narrow lines and gaps. My job was to turn it into a tool that someone on the production floor could use without having to run a script.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Why the size of the artwork matters",
+      "html": "Why the size of the artwork matters",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Suppose a customer likes a logo but wants it half as wide. The proportions stay the same, so the design may look identical when you zoom in. On the plate, however, every line and gap is now half as wide. A detail that was comfortably above the minimum spacing can suddenly be too small to reproduce. The example below uses illustrative dimensions to show how that can happen.",
+      "html": "Suppose a customer likes a logo but wants it half as wide. The proportions stay the same, so the design may look identical when you zoom in. On the plate, however, every line and gap is now half as wide. A detail that was comfortably above the minimum spacing can suddenly be too small to reproduce. The example below uses illustrative dimensions to show how that can happen.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "From a warning to a usable drawing",
+      "html": "From a warning to a usable drawing",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I built Custom Plate Validator as an offline Windows application. Once the operator sets the physical size, the software uses OpenCV to flag narrow lines and gaps. The operator can zoom in on a warning, measure the feature and check a revision without leaving the application.",
+      "html": "I built Custom Plate Validator as an offline Windows application. Once the operator sets the physical size, the software uses OpenCV to flag narrow lines and gaps. The operator can zoom in on a warning, measure the feature and check a revision without leaving the application.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I also had to think about what happened after the design passed inspection. The coloured warnings and plate outline are useful while reviewing the artwork, but either one could spoil the finished design if it appeared in the export. I added a preview of the traced SVG so the operator could see exactly what would go into the production file.",
+      "html": "I also had to think about what happened after the design passed inspection. The coloured warnings and plate outline are useful while reviewing the artwork, but either one could spoil the finished design if it appeared in the export. I added a preview of the traced SVG so the operator could see exactly what would go into the production file.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "How I checked the results",
+      "html": "How I checked the results",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I defined the requirements and documented the manufacturing constraints, then used an AI coding assistant to implement one feature at a time. I compared the output on known artwork with the original inspection method and kept 18 reference images for regression testing. I also worked through the operator's steps myself, because a correct warning is only useful if you can find the feature that triggered it and do something about it.",
+      "html": "I defined the requirements and documented the manufacturing constraints, then used an AI coding assistant to implement one feature at a time. I compared the output on known artwork with the original inspection method and kept 18 reference images for regression testing. I also worked through the operator's steps myself, because a correct warning is only useful if you can find the feature that triggered it and do something about it.",
+      "bullet": false
+    }
+  ]
+}
+

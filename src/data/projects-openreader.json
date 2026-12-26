@@ -1,0 +1,67 @@
+{
+  "name": "OpenReader",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "OPENREADER   /   ANDROID BETA",
+      "html": "<strong>OPENREADER   /   ANDROID BETA\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "Keeping your place when the chapters change",
+      "html": "Keeping your place when the chapters change",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I built OpenReader because I like to switch between reading and listening to a book on my phone. Most of the work went into the simplest-looking format, plain text. An entire novel can arrive as one long file with no table of contents, and the headings aren’t always consistent.",
+      "html": "I built OpenReader because I like to switch between reading and listening to a book on my phone. Most of the work went into the simplest-looking format, plain text. An entire novel can arrive as one long file with no table of contents, and the headings aren’t always consistent.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Turning a text file into a book",
+      "html": "Turning a text file into a book",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I used Readium to display EPUBs and Android’s own renderer for PDFs. For plain text, I wrote an importer that reads the file in chunks and saves an index on disk. That way, when I reopen a book halfway through, the app can go straight to the section I was reading.",
+      "html": "I used Readium to display EPUBs and Android’s own renderer for PDFs. For plain text, I wrote an importer that reads the file in chunks and saves an index on disk. That way, when I reopen a book halfway through, the app can go straight to the section I was reading.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Deciding where a chapter begins was harder. A line containing just “IV” might mark chapter four in one book and an item in a list in another. I made the detection rules editable and added a way to correct a single match without changing the original file.",
+      "html": "Deciding where a chapter begins was harder. A line containing just “IV” might mark chapter four in one book and an item in a list in another. I made the detection rules editable and added a way to correct a single match without changing the original file.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Finding the same passage again",
+      "html": "Finding the same passage again",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Once readers could edit the chapter list, I couldn’t rely on chapter numbers to save their place. Page numbers were just as awkward because they changed with the font size. I therefore saved the position in the text along with a few nearby words that could help locate the passage again.",
+      "html": "Once readers could edit the chapter list, I couldn’t rely on chapter numbers to save their place. Page numbers were just as awkward because they changed with the font size. I therefore saved the position in the text along with a few nearby words that could help locate the passage again.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "For listening, I split the text into short passages and connected Samsung’s offline speech engine to a background service. The reader can replay a paragraph, switch voices or set a sleep timer.",
+      "html": "For listening, I split the text into short passages and connected Samsung’s offline speech engine to a background service. The reader can replay a paragraph, switch voices or set a sleep timer.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "View OpenReader on GitHub",
+      "html": "<strong><a href=\"https://github.com/samzhangubc/Sam-s-OpenReader\">View OpenReader on GitHub</a></strong><strong>\n</strong>",
+      "href": "https://github.com/samzhangubc/Sam-s-OpenReader",
+      "bullet": false
+    }
+  ]
+}
+

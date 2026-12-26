@@ -1,0 +1,60 @@
+{
+  "name": "Peer mentorship",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "UBC MANUFACTURING ENGINEERING   /   VP ACADEMIC   /   PROPOSAL",
+      "html": "<strong>UBC MANUFACTURING ENGINEERING   /   VP ACADEMIC   /   PROPOSAL\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "Giving second-year students someone to ask",
+      "html": "Giving second-year students someone to ask",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "When you start second year at UBC, you might find yourself in a different engineering program from most of the friends you made in first year. If you’re wondering which course projects will take up your evenings, it helps to know someone who’s already been through them. As VP Academic, I proposed pairing interested second-year manufacturing students with fourth-year mentors.",
+      "html": "When you start second year at UBC, you might find yourself in a different engineering program from most of the friends you made in first year. If you’re wondering which course projects will take up your evenings, it helps to know someone who’s already been through them. As VP Academic, I proposed pairing interested second-year manufacturing students with fourth-year mentors.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Making the first introduction useful",
+      "html": "Making the first introduction useful",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I wanted students to feel comfortable coming back months later, perhaps when they get their first co-op interview or have to choose an elective. I therefore proposed meeting in person at the start of the year and leaving it to each mentee to reach out again when they had a question.",
+      "html": "I wanted students to feel comfortable coming back months later, perhaps when they get their first co-op interview or have to choose an elective. I therefore proposed meeting in person at the start of the year and leaving it to each mentee to reach out again when they had a question.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "One question I kept coming back to was where a mentor’s advice should end. A fourth-year student can explain how they fitted co-op around their courses, but an academic adviser is the person who can confirm whether the same plan meets someone else’s degree requirements. I addressed that distinction in the participant handbooks and drafted shared terms on confidentiality, consent and academic integrity.",
+      "html": "One question I kept coming back to was where a mentor’s advice should end. A fourth-year student can explain how they fitted co-op around their courses, but an academic adviser is the person who can confirm whether the same plan meets someone else’s degree requirements. I addressed that distinction in the participant handbooks and drafted shared terms on confidentiality, consent and academic integrity.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Planning for the next Council",
+      "html": "Planning for the next Council",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Since a different group of students will eventually take over the Council, I wrote an operations plan covering how to screen mentors, match people by interest and handle requests for a different mentor privately. I also asked faculty for help reaching students, connecting with alumni and identifying what training mentors might need.",
+      "html": "Since a different group of students will eventually take over the Council, I wrote an operations plan covering how to screen mentors, match people by interest and handle requests for a different mentor privately. I also asked faculty for help reaching students, connecting with alumni and identifying what training mentors might need.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I’m refining the proposal with UBC mentorship teams. The plan includes a second recruitment route through Council channels and former members if faculty support is limited.",
+      "html": "I’m refining the proposal with UBC mentorship teams. The plan includes a second recruitment route through Council channels and former members if faculty support is limited.",
+      "bullet": false
+    }
+  ]
+}
+

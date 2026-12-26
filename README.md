@@ -1,6 +1,6 @@
 # Sam Zhang | Engineering Portfolio
 
-An Astro-based personal portfolio starter for manufacturing engineering, mechanical design, and automation work.
+An Astro-based personal portfolio for manufacturing engineering, mechanical design, and automation work.
 
 ## Local development
 
@@ -29,11 +29,11 @@ The repository includes `.nvmrc` and `.node-version` to select Node.js 22. The `
 - `src/config.ts`: site title, description, and template feature flags.
 - `src/pages/index.astro`: portfolio landing page.
 - `src/pages/projects.astro`: selected project list.
-- `src/pages/cv.astro`: experience and résumé page.
+- `src/pages/cv.astro`: experience and r�sum� page.
 - `src/components`: shared navigation, layout, and project card components.
 - `public`: static files and images.
 
-Add project case studies and visuals as content is finalized. Replace the initials avatar with an approved profile image before the full launch.
+The 15 project case studies live in src/data, with static image assets in public/project-images. Update project copy in these JSON files. The initials avatar can be replaced with an approved profile image. Set PUBLIC_SITE_URL in Cloudflare Pages to the selected production URL (default: https://samzhang.pages.dev).
 
 ## Checks
 
@@ -42,3 +42,4 @@ The GitHub Actions workflow installs the locked dependencies and builds the site
 ## Credits
 
 Built from [Astrofy](https://github.com/manuelernestog/astrofy), an MIT-licensed Astro portfolio template.
+

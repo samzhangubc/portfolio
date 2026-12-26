@@ -1,0 +1,54 @@
+{
+  "name": "Estresso",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "ESTRESSO   /   ANDROID PROTOTYPE",
+      "html": "<strong>ESTRESSO   /   ANDROID PROTOTYPE\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "What counts as one night's sleep?",
+      "html": "What counts as one night's sleep?",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I built Estresso to compare my latest Fitbit sleep record with my previous 28 days. The difficult part was deciding what to count when a second record arrived after the morning report.",
+      "html": "I built Estresso to compare my latest Fitbit sleep record with my previous 28 days. The difficult part was deciding what to count when a second record arrived after the morning report.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Two records, one morning",
+      "html": "Two records, one morning",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Suppose I wake at seven and fall asleep again at 7:40 for an hour. Keeping only the first record loses an hour. Measuring all the way to the second wake-up adds 40 minutes I spent awake.",
+      "html": "Suppose I wake at seven and fall asleep again at 7:40 for an hour. Keeping only the first record loses an hour. Measuring all the way to the second wake-up adds 40 minutes I spent awake.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I decided to treat the second record as part of the same night if it begins within 90 minutes, is marked as a secondary session and has no intervening workout or conflicting data. I add the two sleep durations and leave the gap out. I then apply the same rule to the previous 28 days so that the comparison is consistent.",
+      "html": "I decided to treat the second record as part of the same night if it begins within 90 minutes, is marked as a secondary session and has no intervening workout or conflicting data. I add the two sleep durations and leave the gap out. I then apply the same rule to the previous 28 days so that the comparison is consistent.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Keeping the report consistent",
+      "html": "Keeping the report consistent",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I use the 25th percentile of those earlier nights as a personal reference for a short night. Because a partial download could change that reference, the app waits for the entire history before replacing the saved report. The dashboard, notification and widget all read the same timestamped version.",
+      "html": "I use the 25th percentile of those earlier nights as a personal reference for a short night. Because a partial download could change that reference, the app waits for the entire history before replacing the saved report. The dashboard, notification and widget all read the same timestamped version.",
+      "bullet": false
+    }
+  ]
+}
+

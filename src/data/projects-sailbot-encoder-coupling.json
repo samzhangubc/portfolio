@@ -1,0 +1,105 @@
+{
+  "name": "Sailbot | Encoder coupling",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "UBC SAILBOT   /   MECHATRONICS DESIGNER",
+      "html": "<strong>UBC SAILBOT   /   MECHATRONICS DESIGNER\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "Cutting wing-sail installation time in half",
+      "html": "Cutting wing-sail installation time in half",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Every time we launched Polaris, UBC Sailbot’s autonomous sailboat, we had to connect the wing sail to a rotary encoder that measures its angle. I redesigned that connection so the crew could make it while lowering the mast. That change cut installation time in half.",
+      "html": "Every time we launched Polaris, UBC Sailbot’s autonomous sailboat, we had to connect the wing sail to a rotary encoder that measures its angle. I redesigned that connection so the crew could make it while lowering the mast. That change cut installation time in half.",
+      "bullet": false
+    },
+    {
+      "type": "images",
+      "images": [
+        "/project-images/sailbot-encoder-coupling-1.jpg",
+        "/project-images/sailbot-encoder-coupling-5.jpg"
+      ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Polaris on the water and a look inside the hull during construction. The original coupling sat deep inside the mast box.",
+      "html": "<em>Polaris on the water and a look inside the hull during construction. The original coupling sat deep inside the mast box.\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "The last step was the hardest to reach",
+      "html": "The last step was the hardest to reach",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "We’d pull the power cable out of the mast, plug it in, tuck it back inside and lower the mast into the hull. By then, the mast was right in the way of the last thing we needed to do. Someone had to reach into the mast box, line up two holes almost entirely by feel and push a pin through them.",
+      "html": "We’d pull the power cable out of the mast, plug it in, tuck it back inside and lower the mast into the hull. By then, the mast was right in the way of the last thing we needed to do. Someone had to reach into the mast box, line up two holes almost entirely by feel and push a pin through them.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "When we switched from aluminium to carbon fibre, we also wanted to avoid drilling through the new mast. That gave me a reason to reconsider where the pin belonged. If it stayed on the encoder, could we guide the mast onto it from above?",
+      "html": "When we switched from aluminium to carbon fibre, we also wanted to avoid drilling through the new mast. That gave me a reason to reconsider where the pin belonged. If it stayed on the encoder, could we guide the mast onto it from above?",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Reversing the connection",
+      "html": "Reversing the connection",
+      "bullet": false
+    },
+    {
+      "type": "images",
+      "images": [
+        "/project-images/sailbot-encoder-coupling-3.png",
+        "/project-images/sailbot-encoder-coupling-2.png",
+        "/project-images/sailbot-encoder-coupling-4.png"
+      ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "The groove in the mast insert fits over the pin on the encoder. Once the two engage, the encoder turns with the sail.",
+      "html": "<em>The groove in the mast insert fits over the pin on the encoder. Once the two engage, the encoder turns with the sail.\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "My first design paired a T-shaped pin with an aluminium sleeve bonded inside the mast. The sleeve had to leave enough room for the epoxy while still sitting low enough for the groove to engage. That made the fit between the parts just as important as the shape of the groove.",
+      "html": "My first design paired a T-shaped pin with an aluminium sleeve bonded inside the mast. The sleeve had to leave enough room for the epoxy while still sitting low enough for the groove to engage. That made the fit between the parts just as important as the shape of the groove.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I led four design iterations and two design reviews. To compare the different shapes, I 3D-printed prototypes and tried engaging them as we lowered and turned the mast. That gave us a way to judge how easily the crew could make the connection with limited visibility.",
+      "html": "I led four design iterations and two design reviews. To compare the different shapes, I 3D-printed prototypes and tried engaging them as we lowered and turned the mast. That gave us a way to judge how easily the crew could make the connection with limited visibility.",
+      "bullet": false
+    },
+    {
+      "type": "images",
+      "images": [
+        "/project-images/sailbot-encoder-coupling-6.jpg"
+      ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "The crew seats the mast with a slight turn as it comes down. Still from UBC Sailbot’s assembly video.",
+      "html": "<em>The crew seats the mast with a slight turn as it comes down. Still from UBC Sailbot’s assembly video.\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "The coupling is now installed on Polaris. We can leave the carbon fibre mast intact, and the encoder still measures the sail angle at its original resolution. For the crew, the most useful change is that nobody has to reach back into the mast box to finish the job.",
+      "html": "The coupling is now installed on Polaris. We can leave the carbon fibre mast intact, and the encoder still measures the sail angle at its original resolution. For the crew, the most useful change is that nobody has to reach back into the mast box to finish the job.",
+      "bullet": false
+    }
+  ]
+}
+

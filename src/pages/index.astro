@@ -1,23 +1,16 @@
 ---
-import BaseLayout from "../layouts/BaseLayout.astro";
+import BaseLayout from '../layouts/BaseLayout.astro';
+import DocContent from '../components/DocContent.astro';
+import HorizontalCard from '../components/HorizontalCard.astro';
+import home from '../data/home.json';
+import { featured } from '../data/projects';
 ---
-
 <BaseLayout sideBarActiveItemID="home">
-  <div class="pb-12 mt-5">
-    <div class="text-xl py-1">Sam Zhang / UBC Manufacturing Engineering</div>
-    <div class="text-5xl font-bold">Engineering that works in the real world.</div>
-    <div class="text-2xl py-3 font-bold">Manufacturing · Mechanical design · Automation</div>
-    <div class="py-2">
-      <p class="text-lg">A portfolio of engineering projects, production improvements, and practical software. Case studies are being prepared.</p>
-    </div>
-    <div class="mt-8">
-      <a class="btn" href="/projects">Explore projects</a>
-      <a href="https://github.com/samzhangubc" target="_blank" rel="noopener noreferrer" class="btn btn-outline ml-5">GitHub</a>
-    </div>
-  </div>
-
-  <div class="mt-10">
-    <h2 class="text-3xl w-full font-bold mb-2">Selected work</h2>
-    <p class="text-lg">Project write-ups and supporting visuals will be added here.</p>
-  </div>
+  <DocContent blocks={home.blocks.slice(0,5)} />
+  <div class="flex flex-wrap gap-3 my-6"><a class="btn btn-primary" href="/cv">View my r�sum�</a><a class="btn btn-outline" href="/contact">Get in touch</a></div>
+  <section class="mt-10">
+    <h2 class="text-2xl font-bold mb-4">Selected engineering projects</h2>
+    <div class="grid gap-3">{featured.map(p=><HorizontalCard {...p}/>)}</div>
+    <a class="btn btn-outline mt-5" href="/projects">Browse all projects</a>
+  </section>
 </BaseLayout>

@@ -1,0 +1,54 @@
+{
+  "name": "NorthByte Airlines",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "BOLT UBC FIRSTBYTE 2026   /   DATA ANALYTICS   /   TOP 8",
+      "html": "<strong>BOLT UBC FIRSTBYTE 2026   /   DATA ANALYTICS   /   TOP 8\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "Which flights could NorthByte afford to cut?",
+      "html": "Which flights could NorthByte afford to cut?",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "NorthByte, the fictional airline in BOLT UBC's FirstByte competition, had just posted record revenue. Its deficit, however, had grown from CAD $22.16 million to $58.40 million. Five route pairs accounted for nearly 78% of that deterioration, so we started by looking at where the airline had added flights.",
+      "html": "NorthByte, the fictional airline in BOLT UBC's FirstByte competition, had just posted record revenue. Its deficit, however, had grown from CAD $22.16 million to $58.40 million. Five route pairs accounted for nearly 78% of that deterioration, so we started by looking at where the airline had added flights.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "What would passengers lose if we cut a flight?",
+      "html": "What would passengers lose if we cut a flight?",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "A route can lose money on paper and still bring passengers to other flights. We therefore looked for departures we could remove while keeping service in each direction on every day the route already operated. We also balanced daily arrivals and departures at each airport. Across six route pairs, the model identified 1,466 flights a year that met those conditions.",
+      "html": "A route can lose money on paper and still bring passengers to other flights. We therefore looked for departures we could remove while keeping service in each direction on every day the route already operated. We also balanced daily arrivals and departures at each airport. Across six route pairs, the model identified 1,466 flights a year that met those conditions.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "We estimated a potential annual gain of CAD $3.25 million if NorthByte retained half the affected routes' own revenue and 60% of connecting revenue. We didn't have seat counts or passenger itineraries, so I'd first check whether the remaining flights could actually accommodate those travellers and their connections.",
+      "html": "We estimated a potential annual gain of CAD $3.25 million if NorthByte retained half the affected routes' own revenue and 60% of connecting revenue. We didn't have seat counts or passenger itineraries, so I'd first check whether the remaining flights could actually accommodate those travellers and their connections.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "NorthByte's 180-day recovery plan",
+      "html": "NorthByte's 180-day recovery plan",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "My entry placed in the top eight among more than 30 teams. Slides 11 and 12 of the presentation show which services we kept and how much of the estimated gain came from each route.",
+      "html": "<em>My entry placed in the top eight among more than 30 teams. Slides 11 and 12 of the presentation show which services we kept and how much of the estimated gain came from each route.\n</em>",
+      "bullet": false
+    }
+  ]
+}
+

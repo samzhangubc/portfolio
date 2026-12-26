@@ -1,0 +1,62 @@
+{
+  "name": "About",
+  "blocks": [
+    {
+      "type": "TITLE",
+      "text": "Why I chose manufacturing engineering",
+      "html": "Why I chose manufacturing engineering",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "One of the reasons I chose engineering was the idea that we could use our understanding of the world to make everyday life a little easier. What interests me even more is what happens once we've worked out how to make something useful. How do we make it affordable for the people who need it?",
+      "html": "One of the reasons I chose engineering was the idea that we could use our understanding of the world to make everyday life a little easier. What interests me even more is what happens once we've worked out how to make something useful. How do we make it affordable for the people who need it?",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I think there's just as much engineering merit in figuring that out as there is in developing the product in the first place. That's what drew me to Manufacturing Engineering at UBC, and it's why I enjoyed our RC car project. Once we had a wheel we could cast, we still had to work out how long the die would be occupied, whether the machine shop could keep up and what each finished wheel would cost. At 80,000 wheels a year, those questions had a considerable influence on the design.",
+      "html": "I think there's just as much engineering merit in figuring that out as there is in developing the product in the first place. That's what drew me to Manufacturing Engineering at UBC, and it's why I enjoyed our <a href=\"/projects/a380-wheel-and-die\">RC car project</a>. Once we had a wheel we could cast, we still had to work out how long the die would be occupied, whether the machine shop could keep up and what each finished wheel would cost. At 80,000 wheels a year, those questions had a considerable influence on the design.",
+      "href": "/projects/a380-wheel-and-die",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "How I got into writing software",
+      "html": "How I got into writing software",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I started writing software largely because I wanted to learn how. During my co-op at Ember Prototypes, I found a particularly good reason to keep going. We already had a way of checking build plate artwork, but there were several steps between identifying a problem and giving an operator a file they could confidently send to production.",
+      "html": "I started writing software largely because I wanted to learn how. During my co-op at Ember Prototypes, I found a particularly good reason to keep going. We already had a way of <a href=\"/projects/custom-plate-validator\">checking build plate artwork</a>, but there were several steps between identifying a problem and giving an operator a file they could confidently send to production.",
+      "href": "/projects/custom-plate-validator",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "An AI coding assistant made it practical for me to try several versions of a very specialised tool. What I found most interesting was deciding what a useful warning should look like. If the software tells you a line is too thin, you still need to find it, measure it and check that your correction worked. Working through that sequence taught me a great deal about writing requirements.",
+      "html": "An AI coding assistant made it practical for me to try several versions of a very specialised tool. What I found most interesting was deciding what a useful warning should look like. If the software tells you a line is too thin, you still need to find it, measure it and check that your correction worked. Working through that sequence taught me a great deal about writing requirements.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Outside engineering",
+      "html": "Outside engineering",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I read quite a bit about industrial history and economic development, particularly about who benefits when we get better at making things. Personally, I'd quite like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
+      "html": "I read quite a bit about industrial history and economic development, particularly about who benefits when we get better at making things. Personally, I'd quite like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I also enjoy hiking, sailing, kayaking, badminton and cooking. My interest in sports equipment has led me to explore how lightweight composites are made. I've studied in New Zealand and Canada, speak English and Mandarin, and am always happy to talk to students who are considering engineering.",
+      "html": "I also enjoy hiking, sailing, kayaking, badminton and cooking. My interest in sports equipment has led me to explore how lightweight composites are made. I've studied in New Zealand and Canada, speak English and Mandarin, and am always happy to talk to students who are considering engineering.",
+      "bullet": false
+    }
+  ]
+}
+

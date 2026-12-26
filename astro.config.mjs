@@ -5,7 +5,9 @@ import tailwind from "@astrojs/tailwind";
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://samzhang-portfolio.pages.dev',
+  site: process.env.PUBLIC_SITE_URL || 'https://samzhang.pages.dev',
   output: 'static',
   integrations: [mdx(), sitemap(), tailwind()]
 });
+
+

@@ -1,0 +1,71 @@
+{
+  "name": "Contact",
+  "blocks": [
+    {
+      "type": "TITLE",
+      "text": "Get in touch",
+      "html": "Get in touch",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I'm looking for a four- to eight-month co-op starting in May 2027. I'm based in Vancouver and open to relocating, particularly for roles in manufacturing, mechanical design and industrial automation.",
+      "html": "I'm looking for a four- to eight-month co-op starting in May 2027. I'm based in Vancouver and open to relocating, particularly for roles in manufacturing, mechanical design and industrial automation.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "If you're working on something similar or you're curious about a decision I made in one of these projects, I'd be happy to talk it through. You can email me or choose a time that works for you.",
+      "html": "If you're working on something similar or you're curious about a decision I made in one of these projects, I'd be happy to talk it through. You can email me or choose a time that works for you.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Email me     Schedule a conversation",
+      "html": "<strong><a href=\"mailto:samzhangsx@gmail.com\">Email me</a></strong><strong>     </strong><strong><a href=\"https://calendar.app.google/ppCkFwPwVdTkvko47\">Schedule a conversation</a></strong><strong>\n</strong>",
+      "href": "https://calendar.app.google/ppCkFwPwVdTkvko47",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Contact details",
+      "html": "Contact details",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Email   samzhangsx@gmail.com",
+      "html": "Email   <a href=\"mailto:samzhangsx@gmail.com\">samzhangsx@gmail.com</a>",
+      "href": "mailto:samzhangsx@gmail.com",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "LinkedIn   Sam Zhang",
+      "html": "LinkedIn   <a href=\"https://www.linkedin.com/in/samzhangsx/\">Sam Zhang</a>",
+      "href": "https://www.linkedin.com/in/samzhangsx/",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "GitHub   samzhangubc",
+      "html": "GitHub   <a href=\"https://github.com/samzhangubc\">samzhangubc</a>",
+      "href": "https://github.com/samzhangubc",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "WhatsApp   @sahmaan0000",
+      "html": "WhatsApp   @sahmaan0000",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "View my r�sum�",
+      "html": "<strong><a href=\"/cv\">View my r�sum�</a></strong><strong>\n</strong>",
+      "href": "/cv",
+      "bullet": false
+    }
+  ]
+}
+

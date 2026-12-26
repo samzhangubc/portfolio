@@ -1,0 +1,48 @@
+{
+  "name": "Local NAS",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "LOCAL AI   /   NETWORK STORAGE",
+      "html": "<strong>LOCAL AI   /   NETWORK STORAGE\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "Finding a photo when I forget the filename",
+      "html": "Finding a photo when I forget the filename",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I have a habit of taking photos of assemblies so I can remember how they fit together. Months later, I can picture the connector I was interested in, but I've usually forgotten which project it belonged to. When I started organising my network storage, I realised that the way I look for photos is quite different from the way I look for drawings.",
+      "html": "I have a habit of taking photos of assemblies so I can remember how they fit together. Months later, I can picture the connector I was interested in, but I've usually forgotten which project it belonged to. When I started organising my network storage, I realised that the way I look for photos is quite different from the way I look for drawings.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "One assembly, two ways to find it",
+      "html": "One assembly, two ways to find it",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "When I need a drawing, I usually know the project name, and I'll probably want the other drawings and reports from that project as well. I used Llama to sort those files into project folders.",
+      "html": "When I need a drawing, I usually know the project name, and I'll probably want the other drawings and reports from that project as well. I used Llama to sort those files into project folders.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "A photograph of the same assembly might be useful because of the connector, the bracket beside it or the way the cable was routed. I used Qwen to describe the visible parts with tags, so I can get back to that photograph from several starting points without keeping multiple copies.",
+      "html": "A photograph of the same assembly might be useful because of the connector, the bracket beside it or the way the cable was routed. I used Qwen to describe the visible parts with tags, so I can get back to that photograph from several starting points without keeping multiple copies.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Both models run on a computer with an RTX 3060 and 12 GB of video memory. That lets me keep one copy of each photograph and process the collection locally.",
+      "html": "Both models run on a computer with an RTX 3060 and 12 GB of video memory. That lets me keep one copy of each photograph and process the collection locally.",
+      "bullet": false
+    }
+  ]
+}
+

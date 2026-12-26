@@ -1,0 +1,51 @@
+{
+  "name": "Weather clock",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "WEATHER CLOCK   /   LINUX",
+      "html": "<strong>WEATHER CLOCK   /   LINUX\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "A window for my basement",
+      "html": "A window for my basement",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I live in a basement in Vancouver, and from my desk it can be surprisingly difficult to tell whether it's sunny, raining or already getting dark. I had an old laptop sitting around, so I gave it a job. It now runs a weather clock on Linux that I can glance at while I work.",
+      "html": "I live in a basement in Vancouver, and from my desk it can be surprisingly difficult to tell whether it's sunny, raining or already getting dark. I had an old laptop sitting around, so I gave it a job. It now runs a weather clock on Linux that I can glance at while I work.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "The same room at different times of day and in different weather conditions.",
+      "html": "<em>The same room at different times of day and in different weather conditions.\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "images",
+      "images": [
+        "/project-images/weather-clock-2.png",
+        "/project-images/weather-clock-3.png"
+      ]
+    },
+    {
+      "type": "images",
+      "images": [
+        "/project-images/weather-clock-4.png",
+        "/project-images/weather-clock-1.png"
+      ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I adapted the AI-generated painting from Side B by frodo4fingers in wallscreen (MIT licence).",
+      "html": "<em>I adapted the AI-generated painting from </em><em><a href=\"https://github.com/frodo4fingers/wallscreen/blob/116e7c5e789f35906502826c1a1e05bf889d95d8/package/contents/ui/styles/sideb/room.jpg\">Side B</a></em><em> by frodo4fingers in wallscreen (MIT licence).\n</em>",
+      "href": "https://github.com/frodo4fingers/wallscreen/blob/116e7c5e789f35906502826c1a1e05bf889d95d8/package/contents/ui/styles/sideb/room.jpg",
+      "bullet": false
+    }
+  ]
+}
+

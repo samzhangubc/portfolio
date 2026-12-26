@@ -1,0 +1,108 @@
+{
+  "name": "Home",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "VANCOUVER, BC",
+      "html": "<strong>VANCOUVER, BC\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "Sam Zhang",
+      "html": "Sam Zhang",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Manufacturing Engineering student at the University of British Columbia",
+      "html": "Manufacturing Engineering student at the University of British Columbia",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I like working on the details that make a design easier to build and use. On UBC Sailbot's autonomous sailboat, for instance, a pin that looked simple enough in a drawing was almost impossible to see once the mast was in place. Rethinking how the two parts came together cut our wing-sail installation time in half.",
+      "html": "I like working on the details that make a design easier to build and use. On UBC Sailbot's autonomous sailboat, for instance, a pin that looked simple enough in a drawing was almost impossible to see once the mast was in place. Rethinking how the two parts came together cut our wing-sail installation time in half.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I've worked on similar problems in production and quality control at Ember Prototypes. I'm now looking for a four- to eight-month co-op in manufacturing, mechanical design or automation starting in May 2027, and I'm open to relocating.",
+      "html": "I've worked on similar problems in production and quality control at Ember Prototypes. I'm now looking for a four- to eight-month co-op in manufacturing, mechanical design or automation starting in May 2027, and I'm open to relocating.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "View my r�sum�     Get in touch",
+      "html": "<strong><a href=\"/cv\">View my r�sum�</a></strong><strong>     </strong><strong><a href=\"/contact\">Get in touch</a></strong><strong>\n</strong>",
+      "href": "/contact",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Selected engineering projects",
+      "html": "Selected engineering projects",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Halving wing-sail installation time",
+      "html": "<a href=\"/projects/sailbot-encoder-coupling\">Halving wing-sail installation time</a>",
+      "href": "/projects/sailbot-encoder-coupling",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I moved the pin to the encoder so the crew could connect the sail as they lowered it, without drilling through the new carbon fibre mast.",
+      "html": "I moved the pin to the encoder so the crew could connect the sail as they lowered it, without drilling through the new carbon fibre mast.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Choosing a casting process for 80,000 wheels a year",
+      "html": "<a href=\"/projects/a380-wheel-and-die\">Choosing a casting process for 80,000 wheels a year</a>",
+      "href": "/projects/a380-wheel-and-die",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "In my simulation, the wheel reached our cooling threshold in under six seconds, yet the full casting took over 26 seconds. That difference mattered when I worked out the cost per wheel.",
+      "html": "In my simulation, the wheel reached our cooling threshold in under six seconds, yet the full casting took over 26 seconds. That difference mattered when I worked out the cost per wheel.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Checking build plate artwork at production size",
+      "html": "<a href=\"/projects/custom-plate-validator\">Checking build plate artwork at production size</a>",
+      "href": "/projects/custom-plate-validator",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I built a Windows tool that helps operators spot narrow lines and gaps in a customer's artwork before it goes onto a 3D printer build plate.",
+      "html": "I built a Windows tool that helps operators spot narrow lines and gaps in a customer's artwork before it goes onto a 3D printer build plate.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Positioning a pneumatic cylinder within �5 mm",
+      "html": "<a href=\"/projects/pneumatic-control\">Positioning a pneumatic cylinder within �5 mm</a>",
+      "href": "/projects/pneumatic-control",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Shorter valve pulses let us move the piston in smaller steps. We then had to work out why that didn't necessarily bring it closer to the target.",
+      "html": "Shorter valve pulses let us move the piston in smaller steps. We then had to work out why that didn't necessarily bring it closer to the target.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Browse all projects",
+      "html": "<strong><a href=\"/projects\">Browse all projects</a></strong><strong>\n</strong>",
+      "href": "/projects",
+      "bullet": false
+    }
+  ]
+}
+

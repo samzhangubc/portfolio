@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://samzhangubc-portfolio.pages.dev/sitemap-index.xml
+
+

@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DocContent from '../../components/DocContent.astro';
+import { projects } from '../../data/projects';
+export function getStaticPaths() {
+ return projects.map(project=>({params:{slug:project.slug},props:{project}}));
+}
+const {project}=Astro.props;
+const title=project.blocks.find(b=>b.type==="TITLE").text;
+---
+<BaseLayout title={title+" | Sam Zhang"} description={project.blocks[2].text} sideBarActiveItemID="projects">
+  <a href="/projects" class="inline-block mb-6 text-sm link">← All projects</a>
+  <article>
+    <DocContent blocks={project.blocks}/>
+    {project.slug==="northbyte-airlines" && <section class="my-6"><a href="/northbyte-presentation.pdf" class="btn btn-outline mb-4">View presentation (PDF)</a><object data="/northbyte-presentation.pdf#page=11" type="application/pdf" class="w-full h-[520px]"><a href="/northbyte-presentation.pdf">Open presentation PDF</a></object></section>}
+  </article>
+  <div class="flex gap-3 mt-10 flex-wrap"><a class="btn btn-outline" href="/projects">Browse more projects</a><a class="btn btn-primary" href="/contact">Get in touch</a></div>
+</BaseLayout>

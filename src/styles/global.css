@@ -1,3 +1,25 @@
 .time-line-container>div:last-child .education__time>.education__line {
     display: none;
-}
+}.portfolio-copy { line-height:1.75; overflow-wrap: anywhere; }
+.portfolio-copy h1 { font-size:clamp(2rem,5vw,3rem);font-weight:750;line-height:1.15;margin:.35rem 0 1.25rem; }
+.portfolio-copy h2 { font-size:1.55rem;font-weight:700;line-height:1.35;margin:2rem 0 .7rem; }
+.portfolio-copy h3 { font-size:1.15rem;font-weight:650;margin:.8rem 0 .4rem; }
+.portfolio-copy p { margin:.75rem 0; }
+.portfolio-copy a { text-decoration:underline;text-underline-offset:3px; }
+.portfolio-copy .eyebrow { font-size:.78rem;letter-spacing:.055em;opacity:.72; }
+.portfolio-copy .figure-caption { font-size:.875rem; opacity:.8; }
+.portfolio-copy .bullet { padding-left:1.25rem;position:relative; }
+.portfolio-copy .bullet:before { content:"•";position:absolute;left:.2rem; }
+.figure-grid { display:grid;gap:1rem;margin:1.5rem 0 .5rem; }
+.figure-grid.multiple { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.figure-grid img { width:100%;max-height:540px;object-fit:contain;background:#fff;border:1px solid #ddd;border-radius:.5rem; }
+.calculation { border:1px solid hsl(var(--bc)/.2);padding:1rem;border-radius:.5rem;margin:1rem 0; }
+.calculation summary { cursor:pointer;font-weight:650; }
+.table-scroll { overflow-x:auto; }
+.table-scroll table { border-collapse:collapse;min-width:520px;width:100%;margin-top:1rem;font-size:.9rem; }
+.table-scroll td,.table-scroll th { border-bottom:1px solid #ddd;text-align:left;vertical-align:top;padding:.65rem; }
+.project-card { display:flex;gap:1.25rem;align-items:center;padding:1rem;border:1px solid hsl(var(--bc)/.13);border-radius:.65rem;transition:box-shadow .18s,transform .18s; }
+.project-card:hover { box-shadow:0 5px 18px #00000013;transform:translateY(-2px); }
+.project-card:focus-visible, a:focus-visible,button:focus-visible {outline:2px solid currentColor;outline-offset:4px;}
+.project-thumbnail { width:12rem;height:8rem;object-fit:contain;background:white;border-radius:.35rem;flex:none; }
+@media(max-width:640px){.project-card{display:block}.project-thumbnail{width:100%;height:10rem;margin-bottom:.8rem}.figure-grid.multiple{grid-template-columns:1fr}}

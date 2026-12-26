@@ -1,0 +1,90 @@
+{
+  "name": "Robotic arm motion analysis",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "UBC MANU 386   /   ROBOT MOTION ANALYSIS AND TECHNICAL REPORTING",
+      "html": "<strong>UBC MANU 386   /   ROBOT MOTION ANALYSIS AND TECHNICAL REPORTING\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "Why a robot completed its path empty-handed",
+      "html": "Why a robot completed its path empty-handed",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Our Kinova Gen3 Lite travelled all the way to the box and opened its gripper, even though the little 3D-printed boat it was supposed to carry was still on the bench. While putting together our lab report, I compared the recordings with the targets in RoboDK to work out why two pickups had failed.",
+      "html": "Our Kinova Gen3 Lite travelled all the way to the box and opened its gripper, even though the little 3D-printed boat it was supposed to carry was still on the bench. While putting together our lab report, I compared the recordings with the targets in RoboDK to work out why two pickups had failed.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "The gripper missed in two different ways",
+      "html": "The gripper missed in two different ways",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "In the first recording, we could see a gap between the closed fingers and the top of the boat. The gripper was closing too high. We lowered the pickup and release targets by 50 mm and turned the gripper roughly a quarter turn so its fingers would come down on either side of the hull.",
+      "html": "In the first recording, we could see a gap between the closed fingers and the top of the boat. The gripper was closing too high. We lowered the pickup and release targets by 50 mm and turned the gripper roughly a quarter turn so its fingers would come down on either side of the hull.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "In the next recording, the gripper reached the boat, but the boat was sitting off-centre. One finger touched it before the other and tipped it off the support. Lowering the target again wouldn’t have helped, because this time we needed to control where the boat sat.",
+      "html": "In the next recording, the gripper reached the boat, but the boat was sitting off-centre. One finger touched it before the other and tipped it off the support. Lowering the target again wouldn’t have helped, because this time we needed to control where the boat sat.",
+      "bullet": false
+    },
+    {
+      "type": "images",
+      "images": [
+        "/project-images/robotic-arm-analysis-2.jpg"
+      ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "In trial A, the fingers closed above the boat. In trial B, one finger knocked it off the support.",
+      "html": "<em>In trial A, the fingers closed above the boat. In trial B, one finger knocked it off the support.\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Measuring the successful transfer",
+      "html": "Measuring the successful transfer",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "In trial C, the boat stayed between the fingers for about six seconds. I used the programmed distances and the video timestamps to estimate the speed of the transfer. The arm lifted the boat 115 mm, carried it 400 mm across the bench and lowered it another 115 mm. That works out to 630 mm in about 5.8 seconds, or 0.11 m/s on average.",
+      "html": "In trial C, the boat stayed between the fingers for about six seconds. I used the programmed distances and the video timestamps to estimate the speed of the transfer. The arm lifted the boat 115 mm, carried it 400 mm across the bench and lowered it another 115 mm. That works out to 630 mm in about 5.8 seconds, or 0.11 m/s on average.",
+      "bullet": false
+    },
+    {
+      "type": "images",
+      "images": [
+        "/project-images/robotic-arm-analysis-1.jpg"
+      ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "The final recording shows the boat clearing the support, travelling across the bench and staying inside the box as the gripper withdraws.",
+      "html": "<em>The final recording shows the boat clearing the support, travelling across the bench and staying inside the box as the gripper withdraws.\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Would it work on the next cycle?",
+      "html": "Would it work on the next cycle?",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "The successful run showed that the path worked for one starting position. To find out how much variation it could tolerate, I’d locate the boat in a fixture and repeat the pickup at measured offsets. I’d also check the spacing between the fingers after they close. If they close as far as they do when empty, the robot could pause there and save a trip to the box.",
+      "html": "The successful run showed that the path worked for one starting position. To find out how much variation it could tolerate, I’d locate the boat in a fixture and repeat the pickup at measured offsets. I’d also check the spacing between the fingers after they close. If they close as far as they do when empty, the robot could pause there and save a trip to the box.",
+      "bullet": false
+    }
+  ]
+}
+

@@ -1,0 +1,143 @@
+{
+  "name": "Pneumatic positioning control",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "UBC MANU 386   /   TEST ANALYSIS AND TECHNICAL REPORTING",
+      "html": "<strong>UBC MANU 386   /   TEST ANALYSIS AND TECHNICAL REPORTING\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "How accurately could we position a pneumatic cylinder?",
+      "html": "How accurately could we position a pneumatic cylinder?",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Our task was to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. I was responsible for organising the test results and writing the technical report. When I compared the six recorded moves, all of them met the tolerance, with a mean absolute error of 2.33 mm.",
+      "html": "Our task was to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. I was responsible for organising the test results and writing the technical report. When I compared the six recorded moves, all of them met the tolerance, with a mean absolute error of 2.33 mm.",
+      "bullet": false
+    },
+    {
+      "type": "images",
+      "images": [
+        "/project-images/pneumatic-control-2.png"
+      ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Each row represents one move using 25 ms valve pulses. A negative error means the piston stopped below the target position.",
+      "html": "<em>Each row represents one move using 25 ms valve pulses. A negative error means the piston stopped below the target position.\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Start (mm)",
+          "Target (mm)",
+          "Endpoint (mm)",
+          "Error (mm)"
+        ],
+        [
+          "45",
+          "200",
+          "196",
+          "−4.0"
+        ],
+        [
+          "45",
+          "100",
+          "97.5",
+          "−2.5"
+        ],
+        [
+          "45",
+          "60",
+          "60.5",
+          "+0.5"
+        ],
+        [
+          "200",
+          "45",
+          "48",
+          "+3.0"
+        ],
+        [
+          "200",
+          "140",
+          "140",
+          "0.0"
+        ],
+        [
+          "200",
+          "180",
+          "184",
+          "+4.0"
+        ]
+      ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Our two largest errors were both 4 mm. On the way out, the piston stopped at 196 mm against a 200 mm target. On the way back, it stopped at 184 mm against a 180 mm target. In both cases, the controller had done exactly what we’d asked it to do. As soon as the piston was within 5 mm of the target, it stopped making corrections.",
+      "html": "Our two largest errors were both 4 mm. On the way out, the piston stopped at 196 mm against a 200 mm target. On the way back, it stopped at 184 mm against a 180 mm target. In both cases, the controller had done exactly what we’d asked it to do. As soon as the piston was within 5 mm of the target, it stopped making corrections.",
+      "bullet": false
+    },
+    {
+      "type": "images",
+      "images": [
+        "/project-images/pneumatic-control-3.png"
+      ]
+    },
+    {
+      "type": "images",
+      "images": [
+        "/project-images/pneumatic-control-1.png"
+      ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "The ladder logic uses the sign of the position error to select a valve. The timers determine how long the valve opens and how long the controller waits before checking again.",
+      "html": "<em>The ladder logic uses the sign of the position error to select a valve. The timers determine how long the valve opens and how long the controller waits before checking again.</em><em>\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Would a shorter pulse bring us closer?",
+      "html": "Would a shorter pulse bring us closer?",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "At 15 psi, a 25 ms pulse moved the rod about 13 mm on extension and 8 mm on retraction. Since the entire acceptable range was only 10 mm wide, a single outward pulse could carry the piston straight through it. We shortened the pulses to 15 ms and could see the piston moving in smaller steps.",
+      "html": "At 15 psi, a 25 ms pulse moved the rod about 13 mm on extension and 8 mm on retraction. Since the entire acceptable range was only 10 mm wide, a single outward pulse could carry the piston straight through it. We shortened the pulses to 15 ms and could see the piston moving in smaller steps.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "We’d overlooked one thing, though. The controller still accepted the same range of final positions. We also hadn’t recorded individual endpoints or travel times for the shorter pulses, so we couldn’t tell whether the final positions were more accurate or how much longer each move took.",
+      "html": "We’d overlooked one thing, though. The controller still accepted the same range of final positions. We also hadn’t recorded individual endpoints or travel times for the shorter pulses, so we couldn’t tell whether the final positions were more accurate or how much longer each move took.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "How I’d compare the two approaches",
+      "html": "How I’d compare the two approaches",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I’d start by repeating both pulse settings over the same distances in each direction and recording the time, final error and number of corrections. Because the cylinder travelled farther on extension, I’d tune the two directions separately and try progressively shorter pulses as the piston approached the target.",
+      "html": "I’d start by repeating both pulse settings over the same distances in each direction and recording the time, final error and number of corrections. Because the cylinder travelled farther on extension, I’d tune the two directions separately and try progressively shorter pulses as the piston approached the target.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "That leaves one awkward case. If the pulse is too short to move the piston, the controller can keep asking for a correction that never happens. I proposed a second, wider band around the target. Inside that band, a larger pulse could move the piston away so it could approach again from the opposite direction. I’d want to see whether the gain in accuracy justified that extra travel.",
+      "html": "That leaves one awkward case. If the pulse is too short to move the piston, the controller can keep asking for a correction that never happens. I proposed a second, wider band around the target. Inside that band, a larger pulse could move the piston away so it could approach again from the opposite direction. I’d want to see whether the gain in accuracy justified that extra travel.",
+      "bullet": false
+    }
+  ]
+}
+

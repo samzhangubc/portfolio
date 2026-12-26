@@ -1,0 +1,84 @@
+{
+  "name": "Forming limits",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "UBC MANU 380   /   MATERIAL SELECTION AND HYDROFORMING",
+      "html": "<strong>UBC MANU 380   /   MATERIAL SELECTION AND HYDROFORMING\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "Where was the panel most likely to tear?",
+      "html": "Where was the panel most likely to tear?",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "We were trying to form a 2 mm aluminium body panel by pressing the sheet into a die with fluid pressure. Because the clamp controls how much material can slide in from the edges, we wanted to see whether adjusting it would keep the sheet from tearing. After 23 simulations, the most useful clue was where the two remaining problem areas appeared.",
+      "html": "We were trying to form a 2 mm aluminium body panel by pressing the sheet into a die with fluid pressure. Because the clamp controls how much material can slide in from the edges, we wanted to see whether adjusting it would keep the sheet from tearing. After 23 simulations, the most useful clue was where the two remaining problem areas appeared.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Choosing the sheet material",
+      "html": "Choosing the sheet material",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "All four alloys met the strength requirement, so strength alone gave us little reason to choose one over another. What interested me was how far the sheet could stretch before most of the deformation concentrated in one place.",
+      "html": "All four alloys met the strength requirement, so strength alone gave us little reason to choose one over another. What interested me was how far the sheet could stretch before most of the deformation concentrated in one place.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "We fitted a hardening curve to each set of tensile data. Aluminium 1100 had the highest strain-hardening exponent and the greatest uniform elongation at 14.49%. We therefore chose it for the forming simulations.",
+      "html": "We fitted a hardening curve to each set of tensile data. Aluminium 1100 had the highest strain-hardening exponent and the greatest uniform elongation at 14.49%. We therefore chose it for the forming simulations.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "How tightly should we hold the sheet?",
+      "html": "How tightly should we hold the sheet?",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "With too much friction at the clamp, the sheet couldn't slide into the die easily and had to stretch further to take its shape. Loosening the clamp allowed more material to feed in, although it also increased the risk of wrinkles and a poor pressure seal.",
+      "html": "With too much friction at the clamp, the sheet couldn't slide into the die easily and had to stretch further to take its shape. Loosening the clamp allowed more material to feed in, although it also increased the risk of wrinkles and a poor pressure seal.",
+      "bullet": false
+    },
+    {
+      "type": "images",
+      "images": [
+        "/project-images/forming-limits-1.png"
+      ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "The forming-limit plot compares major and minor strain at ten panel locations. Two near the fixed right flange fell outside our conservative limit.",
+      "html": "<em>The forming-limit plot compares major and minor strain at ten panel locations. Two near the fixed right flange fell outside our conservative limit.\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "In our best run, the clamp pressure was 25 MPa and the friction coefficient was 0.05. The left flange moved inwards by 27.4 mm, and eight of the ten locations passed our check. Both remaining problem areas were around the lower right corner, where the model held the flange fixed.",
+      "html": "In our best run, the clamp pressure was 25 MPa and the friction coefficient was 0.05. The left flange moved inwards by 27.4 mm, and eight of the ten locations passed our check. Both remaining problem areas were around the lower right corner, where the model held the flange fixed.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Why I'd change the die next",
+      "html": "Why I'd change the die next",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I could see a downside to loosening the left clamp further. We'd risk losing the seal, and the material beside the fixed edge would still have to stretch around the same tight corner. I'd increase the radius there and compare the strains at those two locations while keeping the clamp settings unchanged.",
+      "html": "I could see a downside to loosening the left clamp further. We'd risk losing the seal, and the material beside the fixed edge would still have to stretch around the same tight corner. I'd increase the radius there and compare the strains at those two locations while keeping the clamp settings unchanged.",
+      "bullet": false
+    }
+  ]
+}
+

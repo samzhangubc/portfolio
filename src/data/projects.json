@@ -1,0 +1,321 @@
+{
+  "name": "All projects",
+  "blocks": [
+    {
+      "type": "TITLE",
+      "text": "Projects",
+      "html": "Projects",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Manufacturing, mechanical design and controls",
+      "html": "Manufacturing, mechanical design and controls",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Halving wing-sail installation time",
+      "html": "<a href=\"/projects/sailbot-encoder-coupling\">Halving wing-sail installation time</a>",
+      "href": "/projects/sailbot-encoder-coupling",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I led four iterations of the coupling between the wing sail and its encoder on UBC Sailbot's Polaris. The new assembly cut installation time by 50% while preserving the encoder's angular resolution.",
+      "html": "I led four iterations of the coupling between the wing sail and its encoder on UBC Sailbot's Polaris. The new assembly cut installation time by 50% while preserving the encoder's angular resolution.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Mechanical design, prototyping, assembly",
+      "html": "<em>Mechanical design, prototyping, assembly\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Choosing a casting process for 80,000 wheels a year",
+      "html": "<a href=\"/projects/a380-wheel-and-die\">Choosing a casting process for 80,000 wheels a year</a>",
+      "href": "/projects/a380-wheel-and-die",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "For our RC car project, I compared three casting processes and modelled how long the die would stay occupied on each cycle. I estimated that high-pressure die casting would cost CAD $4.24 per finished wheel, $2.14 less than the next option.",
+      "html": "For our RC car project, I compared three casting processes and modelled how long the die would stay occupied on each cycle. I estimated that high-pressure die casting would cost CAD $4.24 per finished wheel, $2.14 less than the next option.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "ANSYS Mechanical, Fluent, cost modelling",
+      "html": "<em>ANSYS Mechanical, Fluent, cost modelling\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Checking build plate artwork at production size",
+      "html": "<a href=\"/projects/custom-plate-validator\">Checking build plate artwork at production size</a>",
+      "href": "/projects/custom-plate-validator",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "At Ember Prototypes, I turned an existing inspection algorithm into an offline application. Operators can now check line widths and gaps at the requested size, correct the artwork and preview the file they'll send to production.",
+      "html": "At Ember Prototypes, I turned an existing inspection algorithm into an offline application. Operators can now check line widths and gaps at the requested size, correct the artwork and preview the file they'll send to production.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Computer vision, inspection, Windows",
+      "html": "<em>Computer vision, inspection, Windows\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Positioning a pneumatic cylinder within �5 mm",
+      "html": "<a href=\"/projects/pneumatic-control\">Positioning a pneumatic cylinder within �5 mm</a>",
+      "href": "/projects/pneumatic-control",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Our pneumatic cylinder finished all six moves within tolerance. I analysed the endpoint measurements and looked at why a change in pulse duration alone couldn't tell us whether we'd improved accuracy.",
+      "html": "Our pneumatic cylinder finished all six moves within tolerance. I analysed the endpoint measurements and looked at why a change in pulse duration alone couldn't tell us whether we'd improved accuracy.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "CLICK PLC, ladder logic, test analysis",
+      "html": "<em>CLICK PLC, ladder logic, test analysis\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Finding the weak corner in a hydroformed panel",
+      "html": "<a href=\"/projects/forming-limits\">Finding the weak corner in a hydroformed panel</a>",
+      "href": "/projects/forming-limits",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "We ran 23 simulations to see how much the clamp could influence tearing. The two locations still at risk in our best run were both near the fixed edge, so I proposed changing the die radius there.",
+      "html": "We ran 23 simulations to see how much the clamp could influence tearing. The two locations still at risk in our best run were both near the fixed edge, so I proposed changing the die radius there.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Sheet metal forming, material selection, simulation",
+      "html": "<em>Sheet metal forming, material selection, simulation\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Why a robot completed its path empty-handed",
+      "html": "<a href=\"/projects/robotic-arm-analysis\">Why a robot completed its path empty-handed</a>",
+      "href": "/projects/robotic-arm-analysis",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I compared our robot's programmed targets with video of three pickup attempts. Two different problems caused the first two attempts to fail, and the final recording let me estimate how fast the arm moved the part.",
+      "html": "I compared our robot's programmed targets with video of three pickup attempts. Two different problems caused the first two attempts to fail, and the final recording let me estimate how fast the arm moved the part.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "RoboDK, motion analysis, testing",
+      "html": "<em>RoboDK, motion analysis, testing\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Operations, product design and leadership",
+      "html": "Operations, product design and leadership",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Which flights could NorthByte cut?",
+      "html": "<a href=\"/projects/northbyte-airlines\">Which flights could NorthByte cut?</a>",
+      "href": "/projects/northbyte-airlines",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "For this fictional airline, we investigated whether cutting flights could reduce losses while keeping service on every existing travel day. Our model suggested a potential annual gain of CAD $3.25 million, subject to passenger retention and capacity.",
+      "html": "For this fictional airline, we investigated whether cutting flights could reduce losses while keeping service on every existing travel day. Our model suggested a potential annual gain of CAD $3.25 million, subject to passenger retention and capacity.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Top 8   /   Operations analysis, network planning",
+      "html": "<em>Top 8   /   Operations analysis, network planning\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Spotting a difficult lesson in course data",
+      "html": "<a href=\"/projects/disco-product-sprint\">Spotting a difficult lesson in course data</a>",
+      "href": "/projects/disco-product-sprint",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I led a team of four in a product sprint for Disco. We used 61 survey responses and four interviews to design a way for instructors to see when several learners were struggling with the same lesson.",
+      "html": "I led a team of four in a product sprint for Disco. We used 61 survey responses and four interviews to design a way for instructors to see when several learners were struggling with the same lesson.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Semifinalist   /   User research, product requirements",
+      "html": "<em>Semifinalist   /   User research, product requirements\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Peer mentorship for manufacturing students",
+      "html": "<a href=\"/projects/peer-mentorship\">Peer mentorship for manufacturing students</a>",
+      "href": "/projects/peer-mentorship",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I proposed a way for second-year students to meet an experienced student they could turn to throughout the year. I wrote the participant handbooks and worked out how Council would match students and handle requests for a change.",
+      "html": "I proposed a way for second-year students to meet an experienced student they could turn to throughout the year. I wrote the participant handbooks and worked out how Council would match students and handle requests for a change.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Proposal   /   Program design, leadership",
+      "html": "<em>Proposal   /   Program design, leadership\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Personal software projects",
+      "html": "Personal software projects",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "OpenReader",
+      "html": "<a href=\"/projects/openreader\">OpenReader</a>",
+      "href": "/projects/openreader",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I wanted to switch between reading and listening without losing my place. That became an Android app with offline narration, editable chapter headings and bookmarks that survive changes to the layout.",
+      "html": "I wanted to switch between reading and listening without losing my place. That became an Android app with offline narration, editable chapter headings and bookmarks that survive changes to the layout.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Beta   /   Android, Readium, offline speech",
+      "html": "<em>Beta   /   Android, Readium, offline speech\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Thyme-Me",
+      "html": "<a href=\"/projects/thyme-me\">Thyme-Me</a>",
+      "href": "/projects/thyme-me",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I built a study timer to see how closely my plans matched the time I actually spent on each course. The most interesting part was working out how to recover a session if the app closed just as I pressed Stop.",
+      "html": "I built a study timer to see how closely my plans matched the time I actually spent on each course. The most interesting part was working out how to recover a session if the app closed just as I pressed Stop.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "SQLite, Windows, data integrity",
+      "html": "<em>SQLite, Windows, data integrity\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Searching photos by the parts they show",
+      "html": "<a href=\"/projects/local-ai-file-organisation\">Searching photos by the parts they show</a>",
+      "href": "/projects/local-ai-file-organisation",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I tend to remember what a part looks like long after I've forgotten the project name. I used two local AI models to organise documents by project and make photographs searchable by what they show.",
+      "html": "I tend to remember what a part looks like long after I've forgotten the project name. I used two local AI models to organise documents by project and make photographs searchable by what they show.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Local AI, network storage",
+      "html": "<em>Local AI, network storage\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "A window for my basement",
+      "html": "<a href=\"/projects/weather-clock\">A window for my basement</a>",
+      "href": "/projects/weather-clock",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I turned an old Linux laptop into a weather clock so I could see the daylight and weather outside from my desk in Vancouver.",
+      "html": "I turned an old Linux laptop into a weather clock so I could see the daylight and weather outside from my desk in Vancouver.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Linux, interface design",
+      "html": "<em>Linux, interface design\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Prototypes and specifications",
+      "html": "Prototypes and specifications",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Estresso",
+      "html": "<a href=\"/projects/estresso\">Estresso</a>",
+      "href": "/projects/estresso",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "My watch sometimes records one night's sleep as two sessions. I built an Android prototype that can update the morning report when the second record arrives, leaving out the time I spent awake.",
+      "html": "My watch sometimes records one night's sleep as two sessions. I built an Android prototype that can update the morning report when the second record arrives, leaving out the time I spent awake.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Prototype   /   Android, data processing",
+      "html": "<em>Prototype   /   Android, data processing\n</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "SlimeDesk",
+      "html": "<a href=\"/projects/slimedesk\">SlimeDesk</a>",
+      "href": "/projects/slimedesk",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I worked out how a desktop character could react to a burst of typing without falling behind. The design counts each keystroke while combining several of them into one animation.",
+      "html": "I worked out how a desktop character could react to a burst of typing without falling behind. The design counts each keystroke while combining several of them into one animation.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Specification   /   Interaction design, event handling",
+      "html": "<em>Specification   /   Interaction design, event handling\n</em>",
+      "bullet": false
+    }
+  ]
+}
+
