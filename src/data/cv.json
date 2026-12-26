@@ -64,8 +64,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "MANUFACTURING AND MECHANICAL ENGINEERING INTERN   /   JAN-AUG 2026",
-      "html": "<strong>MANUFACTURING AND MECHANICAL ENGINEERING INTERN   /   JAN-AUG 2026\n</strong>",
+      "text": "MANUFACTURING AND MECHANICAL ENGINEERING INTERN   /   JAN–AUG 2026",
+      "html": "<strong>MANUFACTURING AND MECHANICAL ENGINEERING INTERN   /   JAN–AUG 2026\n</strong>",
       "bullet": false
     },
     {
@@ -101,14 +101,14 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "GRAPHIC DESIGNER AND ENGINEERING TECHNICIAN   /   JAN 2025-PRESENT",
-      "html": "<strong>GRAPHIC DESIGNER AND ENGINEERING TECHNICIAN   /   JAN 2025-PRESENT\n</strong>",
+      "text": "GRAPHIC DESIGNER AND ENGINEERING TECHNICIAN   /   JAN 2025–PRESENT",
+      "html": "<strong>GRAPHIC DESIGNER AND ENGINEERING TECHNICIAN   /   JAN 2025–PRESENT\n</strong>",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I design and source backlighting systems for stone installations and troubleshoot them when problems arise. I also prepare engineering drawings and print-ready layouts for the company's product marketing.",
-      "html": "I design and source backlighting systems for stone installations and troubleshoot them when problems arise. I also prepare engineering drawings and print-ready layouts for the company's product marketing.",
+      "text": "I design and source backlighting systems for stone installations and troubleshoot them when problems arise. I also prepare engineering drawings and print-ready layouts for the company’s product marketing.",
+      "html": "I design and source backlighting systems for stone installations and troubleshoot them when problems arise. I also prepare engineering drawings and print-ready layouts for the company’s product marketing.",
       "bullet": false
     },
     {
@@ -125,14 +125,14 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "MECHATRONICS DESIGNER   /   SEPT 2025-PRESENT",
-      "html": "<strong>MECHATRONICS DESIGNER   /   SEPT 2025-PRESENT\n</strong>",
+      "text": "MECHATRONICS DESIGNER   /   SEPT 2025–PRESENT",
+      "html": "<strong>MECHATRONICS DESIGNER   /   SEPT 2025–PRESENT\n</strong>",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I work with the mechanical, electrical and controls teams on Polaris, our autonomous sailboat. I led four iterations of the wing-sail coupling, which cut installation time in half while preserving the encoder's angular resolution.",
-      "html": "I work with the mechanical, electrical and controls teams on Polaris, our autonomous sailboat. I led four iterations of the <a href=\"/projects/sailbot-encoder-coupling\">wing-sail coupling</a>, which cut installation time in half while preserving the encoder's angular resolution.",
+      "text": "I work with the mechanical, electrical and controls teams on Polaris, our autonomous sailboat. I led four iterations of the wing-sail coupling, which cut installation time in half while preserving the encoder’s angular resolution.",
+      "html": "I work with the mechanical, electrical and controls teams on Polaris, our autonomous sailboat. I led four iterations of the <a href=\"/projects/sailbot-encoder-coupling\">wing-sail coupling</a>, which cut installation time in half while preserving the encoder’s angular resolution.",
       "href": "/projects/sailbot-encoder-coupling",
       "bullet": false
     },
@@ -144,8 +144,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "UBC MANUFACTURING ENGINEERING   /   SEPT 2026-PRESENT",
-      "html": "<strong>UBC MANUFACTURING ENGINEERING   /   SEPT 2026-PRESENT\n</strong>",
+      "text": "UBC MANUFACTURING ENGINEERING   /   SEPT 2026–PRESENT",
+      "html": "<strong>UBC MANUFACTURING ENGINEERING   /   SEPT 2026–PRESENT\n</strong>",
       "bullet": false
     },
     {
@@ -199,21 +199,21 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "VP ACADEMIC   /   AUG 2025-PRESENT",
-      "html": "<strong>VP ACADEMIC   /   AUG 2025-PRESENT\n</strong>",
+      "text": "VP ACADEMIC   /   AUG 2025–PRESENT",
+      "html": "<strong>VP ACADEMIC   /   AUG 2025–PRESENT\n</strong>",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I represent more than 200 manufacturing students on faculty and academic committees. I look for concerns that come up across several year levels and use that feedback to develop proposals. So far, that's included changes to three core courses and a peer mentorship program for students entering the specialisation.",
-      "html": "I represent more than 200 manufacturing students on faculty and academic committees. I look for concerns that come up across several year levels and use that feedback to develop proposals. So far, that's included changes to three core courses and a <a href=\"/projects/peer-mentorship\">peer mentorship program</a> for students entering the specialisation.",
+      "text": "I represent more than 200 manufacturing students on faculty and academic committees. I look for concerns that come up across several year levels and use that feedback to develop proposals. So far, that’s included changes to three core courses and a peer mentorship program for students entering the specialisation.",
+      "html": "I represent more than 200 manufacturing students on faculty and academic committees. I look for concerns that come up across several year levels and use that feedback to develop proposals. So far, that’s included changes to three core courses and a <a href=\"/projects/peer-mentorship\">peer mentorship program</a> for students entering the specialisation.",
       "href": "/projects/peer-mentorship",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I've also helped organise academic, industry and community events attended by more than 400 people in total. As a UBC Engineering Ambassador, I talk with prospective students about their options. I've also developed physics workshops for secondary school students.",
-      "html": "I've also helped organise academic, industry and community events attended by more than 400 people in total. As a UBC Engineering Ambassador, I talk with prospective students about their options. I've also developed physics workshops for secondary school students.",
+      "text": "I’ve also helped organise academic, industry and community events attended by more than 400 people in total. As a UBC Engineering Ambassador, I talk with prospective students about their options. I’ve also developed physics workshops for secondary school students.",
+      "html": "I’ve also helped organise academic, industry and community events attended by more than 400 people in total. As a UBC Engineering Ambassador, I talk with prospective students about their options. I’ve also developed physics workshops for secondary school students.",
       "bullet": false
     },
     {
@@ -224,14 +224,14 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "LOGISTICS DIRECTOR   /   SEPT 2026-PRESENT",
-      "html": "<strong>LOGISTICS DIRECTOR   /   SEPT 2026-PRESENT\n</strong>",
+      "text": "LOGISTICS DIRECTOR   /   SEPT 2026–PRESENT",
+      "html": "<strong>LOGISTICS DIRECTOR   /   SEPT 2026–PRESENT\n</strong>",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I coordinate event logistics and participant communications for UBC's Business and Data Analytics Club. I automate repetitive administrative work with Google Apps Script and AI agents.",
-      "html": "I coordinate event logistics and participant communications for UBC's Business and Data Analytics Club. I automate repetitive administrative work with Google Apps Script and AI agents.",
+      "text": "I coordinate event logistics and participant communications for UBC’s Business and Data Analytics Club. I automate repetitive administrative work with Google Apps Script and AI agents.",
+      "html": "I coordinate event logistics and participant communications for UBC’s Business and Data Analytics Club. I automate repetitive administrative work with Google Apps Script and AI agents.",
       "bullet": false
     },
     {
@@ -248,14 +248,14 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "ROBOTICS DESIGN CONSULTANT   /   OCT 2025-APR 2026",
-      "html": "<strong>ROBOTICS DESIGN CONSULTANT   /   OCT 2025-APR 2026\n</strong>",
+      "text": "ROBOTICS DESIGN CONSULTANT   /   OCT 2025–APR 2026",
+      "html": "<strong>ROBOTICS DESIGN CONSULTANT   /   OCT 2025–APR 2026\n</strong>",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I reviewed robot designs for St. Michael's University School, focusing on fabrication, structural integrity and how the subsystems would fit together.",
-      "html": "I reviewed robot designs for St. Michael's University School, focusing on fabrication, structural integrity and how the subsystems would fit together.",
+      "text": "I reviewed robot designs for St. Michael’s University School, focusing on fabrication, structural integrity and how the subsystems would fit together.",
+      "html": "I reviewed robot designs for St. Michael’s University School, focusing on fabrication, structural integrity and how the subsystems would fit together.",
       "bullet": false
     },
     {
@@ -266,8 +266,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "TEAM LEADER   /   JAN 2022-MAY 2023",
-      "html": "<strong>TEAM LEADER   /   JAN 2022-MAY 2023\n</strong>",
+      "text": "TEAM LEADER   /   JAN 2022–MAY 2023",
+      "html": "<strong>TEAM LEADER   /   JAN 2022–MAY 2023\n</strong>",
       "bullet": false
     },
     {
@@ -284,8 +284,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "INTERNAL RELATIONS AND STRATEGY EXECUTIVE   /   MAY 2025-PRESENT",
-      "html": "<strong>INTERNAL RELATIONS AND STRATEGY EXECUTIVE   /   MAY 2025-PRESENT\n</strong>",
+      "text": "INTERNAL RELATIONS AND STRATEGY EXECUTIVE   /   MAY 2025–PRESENT",
+      "html": "<strong>INTERNAL RELATIONS AND STRATEGY EXECUTIVE   /   MAY 2025–PRESENT\n</strong>",
       "bullet": false
     },
     {
@@ -302,8 +302,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "EVENTS COORDINATOR   /   JAN 2025-AUG 2026",
-      "html": "<strong>EVENTS COORDINATOR   /   JAN 2025-AUG 2026\n</strong>",
+      "text": "EVENTS COORDINATOR   /   JAN 2025–AUG 2026",
+      "html": "<strong>EVENTS COORDINATOR   /   JAN 2025–AUG 2026\n</strong>",
       "bullet": false
     },
     {
@@ -320,8 +320,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "CO-FOUNDER AND VP, HR AND ADMINISTRATION   /   FEB 2025-APR 2026",
-      "html": "<strong>CO-FOUNDER AND VP, HR AND ADMINISTRATION   /   FEB 2025-APR 2026\n</strong>",
+      "text": "CO-FOUNDER AND VP, HR AND ADMINISTRATION   /   FEB 2025–APR 2026",
+      "html": "<strong>CO-FOUNDER AND VP, HR AND ADMINISTRATION   /   FEB 2025–APR 2026\n</strong>",
       "bullet": false
     },
     {
@@ -338,8 +338,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "BUSINESS DEVELOPMENT, SMOKE-FREE HOMES   /   SEPT 2024-APR 2025",
-      "html": "<strong>BUSINESS DEVELOPMENT, SMOKE-FREE HOMES   /   SEPT 2024-APR 2025\n</strong>",
+      "text": "BUSINESS DEVELOPMENT, SMOKE-FREE HOMES   /   SEPT 2024–APR 2025",
+      "html": "<strong>BUSINESS DEVELOPMENT, SMOKE-FREE HOMES   /   SEPT 2024–APR 2025\n</strong>",
       "bullet": false
     },
     {

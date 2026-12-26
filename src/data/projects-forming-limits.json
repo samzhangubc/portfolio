@@ -45,8 +45,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "With too much friction at the clamp, the sheet couldn't slide into the die easily and had to stretch further to take its shape. Loosening the clamp allowed more material to feed in, although it also increased the risk of wrinkles and a poor pressure seal.",
-      "html": "With too much friction at the clamp, the sheet couldn't slide into the die easily and had to stretch further to take its shape. Loosening the clamp allowed more material to feed in, although it also increased the risk of wrinkles and a poor pressure seal.",
+      "text": "With too much friction at the clamp, the sheet couldn’t slide into the die easily and had to stretch further to take its shape. Loosening the clamp allowed more material to feed in, although it also increased the risk of wrinkles and a poor pressure seal.",
+      "html": "With too much friction at the clamp, the sheet couldn’t slide into the die easily and had to stretch further to take its shape. Loosening the clamp allowed more material to feed in, although it also increased the risk of wrinkles and a poor pressure seal.",
       "bullet": false
     },
     {
@@ -69,14 +69,14 @@
     },
     {
       "type": "HEADING_1",
-      "text": "Why I'd change the die next",
-      "html": "Why I'd change the die next",
+      "text": "Why I’d change the die next",
+      "html": "Why I’d change the die next",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I could see a downside to loosening the left clamp further. We'd risk losing the seal, and the material beside the fixed edge would still have to stretch around the same tight corner. I'd increase the radius there and compare the strains at those two locations while keeping the clamp settings unchanged.",
-      "html": "I could see a downside to loosening the left clamp further. We'd risk losing the seal, and the material beside the fixed edge would still have to stretch around the same tight corner. I'd increase the radius there and compare the strains at those two locations while keeping the clamp settings unchanged.",
+      "text": "I could see a downside to loosening the left clamp further. We’d risk losing the seal, and the material beside the fixed edge would still have to stretch around the same tight corner. I’d increase the radius there and compare the strains at those two locations while keeping the clamp settings unchanged.",
+      "html": "I could see a downside to loosening the left clamp further. We’d risk losing the seal, and the material beside the fixed edge would still have to stretch around the same tight corner. I’d increase the radius there and compare the strains at those two locations while keeping the clamp settings unchanged.",
       "bullet": false
     }
   ]

@@ -8,7 +8,7 @@ import contact from '../data/contact.json';
   <div class="flex flex-wrap gap-3 my-6"><a class="btn btn-primary" href="mailto:samzhangsx@gmail.com">Email me</a><a class="btn btn-outline" href="https://calendar.app.google/ppCkFwPwVdTkvko47">Schedule a conversation</a></div>
   <DocContent blocks={contact.blocks.slice(4,8)}/>
   <div class="flex gap-2 items-center my-4">WhatsApp <code>@sahmaan0000</code><button class="btn btn-sm btn-outline" id="copy-handle">Copy</button></div>
-  <a class="link" href="/cv">View my r�sum�</a>
+  <a class="link" href="/cv">View my résumé</a>
 </BaseLayout>
 <script>
 document.getElementById('copy-handle')?.addEventListener('click',async(e)=>{try{await navigator.clipboard.writeText('@sahmaan0000'); (e.currentTarget as HTMLButtonElement).textContent='Copied';}catch{(e.currentTarget as HTMLButtonElement).textContent='Copy manually';}});

@@ -15,8 +15,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I started building Thyme-Me because a stopwatch could tell me how long I'd been studying that evening, but I still had no idea where the rest of the week had gone. I wanted to compare the hours I'd planned for each course with what I actually spent, then look back at the individual sessions that explained the difference.",
-      "html": "I started building Thyme-Me because a stopwatch could tell me how long I'd been studying that evening, but I still had no idea where the rest of the week had gone. I wanted to compare the hours I'd planned for each course with what I actually spent, then look back at the individual sessions that explained the difference.",
+      "text": "I started building Thyme-Me because a stopwatch could tell me how long I’d been studying that evening, but I still had no idea where the rest of the week had gone. I wanted to compare the hours I’d planned for each course with what I actually spent, then look back at the individual sessions that explained the difference.",
+      "html": "I started building Thyme-Me because a stopwatch could tell me how long I’d been studying that evening, but I still had no idea where the rest of the week had gone. I wanted to compare the hours I’d planned for each course with what I actually spent, then look back at the individual sessions that explained the difference.",
       "bullet": false
     },
     {
@@ -27,8 +27,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Whether I use a stopwatch, work in Pomodoro intervals or enter the time afterwards, the session ends up on the same timeline. That made me particularly wary of a small error that could make a whole week's figures misleading. If the app closed while saving, it could leave a timer running or count the same session twice.",
-      "html": "Whether I use a stopwatch, work in Pomodoro intervals or enter the time afterwards, the session ends up on the same timeline. That made me particularly wary of a small error that could make a whole week's figures misleading. If the app closed while saving, it could leave a timer running or count the same session twice.",
+      "text": "Whether I use a stopwatch, work in Pomodoro intervals or enter the time afterwards, the session ends up on the same timeline. That made me particularly wary of a small error that could make a whole week’s figures misleading. If the app closed while saving, it could leave a timer running or count the same session twice.",
+      "html": "Whether I use a stopwatch, work in Pomodoro intervals or enter the time afterwards, the session ends up on the same timeline. That made me particularly wary of a small error that could make a whole week’s figures misleading. If the app closed while saving, it could leave a timer running or count the same session twice.",
       "bullet": false
     },
     {

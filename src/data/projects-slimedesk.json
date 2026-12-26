@@ -15,8 +15,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "SlimeDesk is a design for a small character that sits on my Windows desktop. Each time I press a key, a little hammer taps the character. I soon realised that if I played the full animation for every keystroke, the hammer could still be going long after I'd finished typing.",
-      "html": "SlimeDesk is a design for a small character that sits on my Windows desktop. Each time I press a key, a little hammer taps the character. I soon realised that if I played the full animation for every keystroke, the hammer could still be going long after I'd finished typing.",
+      "text": "SlimeDesk is a design for a small character that sits on my Windows desktop. Each time I press a key, a little hammer taps the character. I soon realised that if I played the full animation for every keystroke, the hammer could still be going long after I’d finished typing.",
+      "html": "SlimeDesk is a design for a small character that sits on my Windows desktop. Each time I press a key, a little hammer taps the character. I soon realised that if I played the full animation for every keystroke, the hammer could still be going long after I’d finished typing.",
       "bullet": false
     },
     {
@@ -39,14 +39,14 @@
     },
     {
       "type": "HEADING_1",
-      "text": "The first prototype I'd test",
-      "html": "The first prototype I'd test",
+      "text": "The first prototype I’d test",
+      "html": "The first prototype I’d test",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I'd start with a transparent window on two monitors at different display scales. Ordinary clicks should reach the application underneath. Holding Ctrl should let me grab and throw the character without interrupting typing. I'd test those interactions before adding optional webcam gestures.",
-      "html": "I'd start with a transparent window on two monitors at different display scales. Ordinary clicks should reach the application underneath. Holding Ctrl should let me grab and throw the character without interrupting typing. I'd test those interactions before adding optional webcam gestures.",
+      "text": "I’d start with a transparent window on two monitors at different display scales. Ordinary clicks should reach the application underneath. Holding Ctrl should let me grab and throw the character without interrupting typing. I’d test those interactions before adding optional webcam gestures.",
+      "html": "I’d start with a transparent window on two monitors at different display scales. Ordinary clicks should reach the application underneath. Holding Ctrl should let me grab and throw the character without interrupting typing. I’d test those interactions before adding optional webcam gestures.",
       "bullet": false
     }
   ]

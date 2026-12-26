@@ -18,7 +18,7 @@ const other=groups.find(g=>g.title==="Robotics and community roles");
 ---
 <BaseLayout title="Experience | Sam Zhang" sideBarActiveItemID="cv">
   <DocContent blocks={cv.blocks.slice(0,2)} />
-  <div class="flex flex-wrap gap-3 my-6"><a class="btn btn-primary" href="/Sam_Zhang_Resume.pdf">Download r�sum� (PDF)</a><a class="btn btn-outline" href="/contact">Get in touch</a></div>
+  <div class="flex flex-wrap gap-3 my-6"><a class="btn btn-primary" href="/Sam_Zhang_Resume.pdf">Download résumé (PDF)</a><a class="btn btn-outline" href="/contact">Get in touch</a></div>
   {main.map(g=><section class="mt-8"><h2 class="text-2xl font-bold mb-4">{g.title}</h2><DocContent blocks={g.blocks}/><div class="time-line-container grid gap-5">{g.items.map(i=><TimeLine title={i.title} subtitle={i.blocks[0]?.text}><DocContent blocks={i.blocks.slice(1)}/></TimeLine>)}</div></section>)}
   {other&&<details class="calculation my-8"><summary>{other.title}</summary><div class="time-line-container grid gap-5 mt-5">{other.items.map(i=><TimeLine title={i.title} subtitle={i.blocks[0]?.text}><DocContent blocks={i.blocks.slice(1)}/></TimeLine>)}</div></details>}
   <section id="about" class="mt-12 border-t border-base-300 pt-8"><DocContent blocks={about.blocks.map(b=>b.type==="TITLE"?{...b,type:"HEADING_1"}:b)}/></section>

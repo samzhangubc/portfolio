@@ -22,8 +22,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I led four iterations of the coupling between the wing sail and its encoder on UBC Sailbot's Polaris. The new assembly cut installation time by 50% while preserving the encoder's angular resolution.",
-      "html": "I led four iterations of the coupling between the wing sail and its encoder on UBC Sailbot's Polaris. The new assembly cut installation time by 50% while preserving the encoder's angular resolution.",
+      "text": "I led four iterations of the coupling between the wing sail and its encoder on UBC Sailbot’s Polaris. The new assembly cut installation time by 50% while preserving the encoder’s angular resolution.",
+      "html": "I led four iterations of the coupling between the wing sail and its encoder on UBC Sailbot’s Polaris. The new assembly cut installation time by 50% while preserving the encoder’s angular resolution.",
       "bullet": false
     },
     {
@@ -60,8 +60,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "At Ember Prototypes, I turned an existing inspection algorithm into an offline application. Operators can now check line widths and gaps at the requested size, correct the artwork and preview the file they'll send to production.",
-      "html": "At Ember Prototypes, I turned an existing inspection algorithm into an offline application. Operators can now check line widths and gaps at the requested size, correct the artwork and preview the file they'll send to production.",
+      "text": "At Ember Prototypes, I turned an existing inspection algorithm into an offline application. Operators can now check line widths and gaps at the requested size, correct the artwork and preview the file they’ll send to production.",
+      "html": "At Ember Prototypes, I turned an existing inspection algorithm into an offline application. Operators can now check line widths and gaps at the requested size, correct the artwork and preview the file they’ll send to production.",
       "bullet": false
     },
     {
@@ -72,15 +72,15 @@
     },
     {
       "type": "HEADING_2",
-      "text": "Positioning a pneumatic cylinder within �5 mm",
-      "html": "<a href=\"/projects/pneumatic-control\">Positioning a pneumatic cylinder within �5 mm</a>",
+      "text": "Positioning a pneumatic cylinder within ±5 mm",
+      "html": "<a href=\"/projects/pneumatic-control\">Positioning a pneumatic cylinder within ±5 mm</a>",
       "href": "/projects/pneumatic-control",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Our pneumatic cylinder finished all six moves within tolerance. I analysed the endpoint measurements and looked at why a change in pulse duration alone couldn't tell us whether we'd improved accuracy.",
-      "html": "Our pneumatic cylinder finished all six moves within tolerance. I analysed the endpoint measurements and looked at why a change in pulse duration alone couldn't tell us whether we'd improved accuracy.",
+      "text": "Our pneumatic cylinder finished all six moves within tolerance. I analysed the endpoint measurements and looked at why a change in pulse duration alone couldn’t tell us whether we’d improved accuracy.",
+      "html": "Our pneumatic cylinder finished all six moves within tolerance. I analysed the endpoint measurements and looked at why a change in pulse duration alone couldn’t tell us whether we’d improved accuracy.",
       "bullet": false
     },
     {
@@ -117,8 +117,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I compared our robot's programmed targets with video of three pickup attempts. Two different problems caused the first two attempts to fail, and the final recording let me estimate how fast the arm moved the part.",
-      "html": "I compared our robot's programmed targets with video of three pickup attempts. Two different problems caused the first two attempts to fail, and the final recording let me estimate how fast the arm moved the part.",
+      "text": "I compared our robot’s programmed targets with video of three pickup attempts. Two different problems caused the first two attempts to fail, and the final recording let me estimate how fast the arm moved the part.",
+      "html": "I compared our robot’s programmed targets with video of three pickup attempts. Two different problems caused the first two attempts to fail, and the final recording let me estimate how fast the arm moved the part.",
       "bullet": false
     },
     {
@@ -243,8 +243,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I tend to remember what a part looks like long after I've forgotten the project name. I used two local AI models to organise documents by project and make photographs searchable by what they show.",
-      "html": "I tend to remember what a part looks like long after I've forgotten the project name. I used two local AI models to organise documents by project and make photographs searchable by what they show.",
+      "text": "I tend to remember what a part looks like long after I’ve forgotten the project name. I used two local AI models to organise documents by project and make photographs searchable by what they show.",
+      "html": "I tend to remember what a part looks like long after I’ve forgotten the project name. I used two local AI models to organise documents by project and make photographs searchable by what they show.",
       "bullet": false
     },
     {
@@ -287,8 +287,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "My watch sometimes records one night's sleep as two sessions. I built an Android prototype that can update the morning report when the second record arrives, leaving out the time I spent awake.",
-      "html": "My watch sometimes records one night's sleep as two sessions. I built an Android prototype that can update the morning report when the second record arrives, leaving out the time I spent awake.",
+      "text": "My watch sometimes records one night’s sleep as two sessions. I built an Android prototype that can update the morning report when the second record arrives, leaving out the time I spent awake.",
+      "html": "My watch sometimes records one night’s sleep as two sessions. I built an Android prototype that can update the morning report when the second record arrives, leaving out the time I spent awake.",
       "bullet": false
     },
     {

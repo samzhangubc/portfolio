@@ -70,8 +70,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "When I refined the mesh around the highest stresses in the 52 mm A380 model, the predicted load at first yield fell from 480-490 N to 350-360 N. At a load of 250 N, however, the maximum deflection changed by only 0.0013%.",
-      "html": "When I refined the mesh around the highest stresses in the 52 mm A380 model, the predicted load at first yield fell from 480-490 N to 350-360 N. At a load of 250 N, however, the maximum deflection changed by only 0.0013%.",
+      "text": "When I refined the mesh around the highest stresses in the 52 mm A380 model, the predicted load at first yield fell from 480–490 N to 350–360 N. At a load of 250 N, however, the maximum deflection changed by only 0.0013%.",
+      "html": "When I refined the mesh around the highest stresses in the 52 mm A380 model, the predicted load at first yield fell from 480–490 N to 350–360 N. At a load of 250 N, however, the maximum deflection changed by only 0.0013%.",
       "bullet": false
     },
     {
@@ -89,8 +89,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Had I checked only how far the wheel deflected, I would have missed a substantial change in the load it could carry before yielding. That's why I looked at the local stress separately.",
-      "html": "Had I checked only how far the wheel deflected, I would have missed a substantial change in the load it could carry before yielding. That's why I looked at the local stress separately.",
+      "text": "Had I checked only how far the wheel deflected, I would have missed a substantial change in the load it could carry before yielding. That’s why I looked at the local stress separately.",
+      "html": "Had I checked only how far the wheel deflected, I would have missed a substantial change in the load it could carry before yielding. That’s why I looked at the local stress separately.",
       "bullet": false
     },
     {
@@ -107,8 +107,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "For the high-pressure process, I included the metal in the feed system as well as both wheels. The wheel reached our screening temperature of 450 �C in 5.64 seconds, but the full shot took 26.16 seconds. I therefore used the longer time in the cost model. Adding 27 seconds for the remaining operations brought the estimated cycle to 53.16 seconds.",
-      "html": "For the high-pressure process, I included the metal in the feed system as well as both wheels. The wheel reached our screening temperature of 450 �C in 5.64 seconds, but the full shot took 26.16 seconds. I therefore used the longer time in the cost model. Adding 27 seconds for the remaining operations brought the estimated cycle to 53.16 seconds.",
+      "text": "For the high-pressure process, I included the metal in the feed system as well as both wheels. The wheel reached our screening temperature of 450 °C in 5.64 seconds, but the full shot took 26.16 seconds. I therefore used the longer time in the cost model. Adding 27 seconds for the remaining operations brought the estimated cycle to 53.16 seconds.",
+      "html": "For the high-pressure process, I included the metal in the feed system as well as both wheels. The wheel reached our screening temperature of 450 °C in 5.64 seconds, but the full shot took 26.16 seconds. I therefore used the longer time in the cost model. Adding 27 seconds for the remaining operations brought the estimated cycle to 53.16 seconds.",
       "bullet": false
     },
     {
@@ -131,8 +131,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "With 2,000 scheduled hours a year, we needed 40 finished wheels per hour. I estimated that the casting cell could supply about 109 acceptable wheels per hour, while one CNC machine could finish 51-68. Machining would therefore set the pace of the line. Even at the slower end of that range, it could still meet our target.",
-      "html": "With 2,000 scheduled hours a year, we needed 40 finished wheels per hour. I estimated that the casting cell could supply about 109 acceptable wheels per hour, while one CNC machine could finish 51-68. Machining would therefore set the pace of the line. Even at the slower end of that range, it could still meet our target.",
+      "text": "With 2,000 scheduled hours a year, we needed 40 finished wheels per hour. I estimated that the casting cell could supply about 109 acceptable wheels per hour, while one CNC machine could finish 51–68. Machining would therefore set the pace of the line. Even at the slower end of that range, it could still meet our target.",
+      "html": "With 2,000 scheduled hours a year, we needed 40 finished wheels per hour. I estimated that the casting cell could supply about 109 acceptable wheels per hour, while one CNC machine could finish 51–68. Machining would therefore set the pace of the line. Even at the slower end of that range, it could still meet our target.",
       "bullet": false
     },
     {
@@ -151,7 +151,7 @@
         ],
         [
           "Program demand",
-          "20,000 vehicles/yr x 4 wheels x 5 years",
+          "20,000 vehicles/yr × 4 wheels × 5 years",
           "400,000 wheels"
         ],
         [
@@ -161,46 +161,46 @@
         ],
         [
           "Accepted throughput",
-          "3,600 x 2 cavities x 85% availability x 95% yield / 53.158 s",
+          "3,600 × 2 cavities × 85% availability × 95% yield / 53.158 s",
           "109.4 wheels/h"
         ],
         [
           "Casting cell utilization",
-          "80,000 � hourly rate and 2,000 x hourly rate, using unrounded throughput",
+          "80,000 ÷ hourly rate and 2,000 × hourly rate, using unrounded throughput",
           "731 h/yr and 218,744 wheels/yr"
         ],
         [
           "CNC capacity check",
-          "3,600 / (45-60 s/wheel) x 85% availability",
-          "51-68 wheels/h; expected bottleneck"
+          "3,600 / (45–60 s/wheel) × 85% availability",
+          "51–68 wheels/h; expected bottleneck"
         ],
         [
           "Machine sizing (screen)",
-          "60 MPa x 7,941 mm� projected area x 1.25 margin",
+          "60 MPa × 7,941 mm² projected area × 1.25 margin",
           "596 kN vs. 1,600 kN rated"
         ],
         [
           "Installed capital",
-          "US$50,980 x 1.4247 CAD/USD x 1.8 installation factor",
+          "US$50,980 × 1.4247 CAD/USD × 1.8 installation factor",
           "$130,736"
         ],
         [
-          "C1 � Material",
-          "0.09899 kg x $4.81/kg / (1 - 25% net material loss)",
+          "C1 · Material",
+          "0.09899 kg × $4.81/kg / (1 − 25% net material loss)",
           "$0.63/wheel"
         ],
         [
-          "C2 � Tooling",
-          "?400,000/(125,000 shots/die x 2 x 95%)? = 2 dies; 2 x $85,482/400,000",
+          "C2 · Tooling",
+          "⌈400,000/(125,000 shots/die × 2 × 95%)⌉ = 2 dies; 2 × $85,482/400,000",
           "$0.43/wheel"
         ],
         [
-          "C3 � Shared equipment",
-          "$130,736 / (109.4 wheels/h x 2,000 h/yr x 5 years)",
+          "C3 · Shared equipment",
+          "$130,736 / (109.4 wheels/h × 2,000 h/yr × 5 years)",
           "$0.12/wheel"
         ],
         [
-          "C4 � Overhead",
+          "C4 · Overhead",
           "$170.96/h / 109.4 wheels/h",
           "$1.56/wheel"
         ],
@@ -218,8 +218,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I also checked whether a slower casting cycle would change our choice. At 75-90 seconds per shot, high-pressure casting came to $4.94-$5.41 per finished wheel. That was still below the $6.38 estimate for spray-cooled low-pressure casting. The base case suggested a potential saving of about $171,000 a year, although we'd need a production trial to confirm the cycle time, yield and cost.",
-      "html": "I also checked whether a slower casting cycle would change our choice. At 75-90 seconds per shot, high-pressure casting came to $4.94-$5.41 per finished wheel. That was still below the $6.38 estimate for spray-cooled low-pressure casting. The base case suggested a potential saving of about $171,000 a year, although we'd need a production trial to confirm the cycle time, yield and cost.",
+      "text": "I also checked whether a slower casting cycle would change our choice. At 75–90 seconds per shot, high-pressure casting came to $4.94–$5.41 per finished wheel. That was still below the $6.38 estimate for spray-cooled low-pressure casting. The base case suggested a potential saving of about $171,000 a year, although we’d need a production trial to confirm the cycle time, yield and cost.",
+      "html": "I also checked whether a slower casting cycle would change our choice. At 75–90 seconds per shot, high-pressure casting came to $4.94–$5.41 per finished wheel. That was still below the $6.38 estimate for spray-cooled low-pressure casting. The base case suggested a potential saving of about $171,000 a year, although we’d need a production trial to confirm the cycle time, yield and cost.",
       "bullet": false
     }
   ]

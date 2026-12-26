@@ -29,7 +29,7 @@ The repository includes `.nvmrc` and `.node-version` to select Node.js 22. The `
 - `src/config.ts`: site title, description, and template feature flags.
 - `src/pages/index.astro`: portfolio landing page.
 - `src/pages/projects.astro`: selected project list.
-- `src/pages/cv.astro`: experience and r�sum� page.
+- `src/pages/cv.astro`: experience and résumé page.
 - `src/components`: shared navigation, layout, and project card components.
 - `public`: static files and images.
 
