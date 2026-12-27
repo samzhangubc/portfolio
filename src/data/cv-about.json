@@ -53,8 +53,14 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I also enjoy hiking, sailing, kayaking, badminton and cooking. My interest in sports equipment has led me to explore how lightweight composites are made. I’ve studied in New Zealand and Canada, speak English and Mandarin, and am always happy to talk to students who are considering engineering.",
-      "html": "I also enjoy hiking, sailing, kayaking, badminton and cooking. My interest in sports equipment has led me to explore how lightweight composites are made. I’ve studied in New Zealand and Canada, speak English and Mandarin, and am always happy to talk to students who are considering engineering.",
+      "text": "I also enjoy hiking, sailing, kayaking, badminton and cooking. My interest in sports equipment has led me to explore how lightweight composites are made.",
+      "html": "I also enjoy hiking, sailing, kayaking, badminton and cooking. My interest in sports equipment has led me to explore how lightweight composites are made.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I’m originally from China and spent most of my life in New Zealand, where I went to high school. I now live in Vancouver, Canada. I speak English and Mandarin, and I’m always happy to chat with students about what it’s like to study engineering at UBC.",
+      "html": "I’m originally from China and spent most of my life in New Zealand, where I went to high school. I now live in Vancouver, Canada. I speak English and Mandarin, and I’m always happy to chat with students about what it’s like to study engineering at UBC.",
       "bullet": false
     }
   ]

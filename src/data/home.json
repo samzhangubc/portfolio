@@ -21,8 +21,14 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Kia Ora, I’m Sam. I chose engineering because I wanted to make everyday life a little easier. I think it takes just as much ingenuity to make a useful product affordable as it does to invent it. That’s what drew me to manufacturing.",
-      "html": "Kia Ora, I’m Sam. I chose engineering because I wanted to make everyday life a little easier. I think it takes just as much ingenuity to make a useful product affordable as it does to invent it. That’s <a href=\"/about/\">what drew me to manufacturing</a>.",
+      "text": "Kia Ora, I’m Sam. I’m originally from China and spent most of my life in New Zealand before moving to Canada.",
+      "html": "Kia Ora, I’m Sam. I’m originally from China and spent most of my life in New Zealand before moving to Canada.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I chose engineering because I wanted to make everyday life a little easier. I think it takes just as much ingenuity to make a useful product affordable as it does to invent it. That’s what drew me to manufacturing.",
+      "html": "I chose engineering because I wanted to make everyday life a little easier. I think it takes just as much ingenuity to make a useful product affordable as it does to invent it. That’s <a href=\"/about/\">what drew me to manufacturing</a>.",
       "bullet": false
     },
     {
