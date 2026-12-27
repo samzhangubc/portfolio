@@ -6,7 +6,7 @@ import home from '../data/home.json';
 import { featured } from '../data/projects';
 ---
 <BaseLayout sideBarActiveItemID="home">
-  <DocContent blocks={home.blocks.slice(0,5)} />
+  <DocContent blocks={home.intro} />
   <div class="flex flex-wrap gap-3 my-6"><a class="btn btn-primary" href="/cv">View my résumé</a><a class="btn btn-outline" href="/contact">Get in touch</a></div>
   <section class="mt-10">
     <h2 class="text-2xl font-bold mb-4">Selected engineering projects</h2>
