@@ -1,6 +1,6 @@
 ---
 const { sideBarActiveItemID } = Astro.props;
-const links=[["home","/","Home"],["projects","/projects","Projects"],["cv","/cv","Experience"],["contact","/contact","Contact"]];
+const links=[["home","/","Home"],["about","/about/","About"],["projects","/projects","Projects"],["cv","/cv","Experience"],["contact","/contact","Contact"]];
 ---
 <ul class="menu grow shrink menu-md overflow-y-auto">
   {links.map(([id,url,label])=><li><a href={url} class:list={["py-3 text-base", sideBarActiveItemID===id && "bg-base-300"]} aria-current={sideBarActiveItemID===id?"page":undefined}>{label}</a></li>)}

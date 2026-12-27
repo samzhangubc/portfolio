@@ -2,33 +2,33 @@
   "name": "Home",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "VANCOUVER, BC",
-      "html": "<strong>VANCOUVER, BC\n</strong>",
-      "bullet": false
-    },
-    {
       "type": "TITLE",
-      "text": "Sam Zhang",
-      "html": "Sam Zhang",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Manufacturing Engineering student at the University of British Columbia",
-      "html": "Manufacturing Engineering student at the University of British Columbia",
+      "text": "Kia Ora, I’m Sam Zhang.",
+      "html": "Kia Ora, I’m Sam Zhang.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I like working on the details that make a design easier to build and use. On UBC Sailbot’s autonomous sailboat, for instance, a pin that looked simple enough in a drawing was almost impossible to see once the mast was in place. Rethinking how the two parts came together cut our wing-sail installation time in half.",
-      "html": "I like working on the details that make a design easier to build and use. On UBC Sailbot’s autonomous sailboat, for instance, a pin that looked simple enough in a drawing was almost impossible to see once the mast was in place. Rethinking how the two parts came together cut our wing-sail installation time in half.",
+      "text": "I study Manufacturing Engineering at the University of British Columbia in Vancouver.",
+      "html": "I study Manufacturing Engineering at the University of British Columbia in Vancouver.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I’ve worked on similar problems in production and quality control at Ember Prototypes. I’m now looking for a four- to eight-month co-op in manufacturing, mechanical design or automation starting in May 2027, and I’m open to relocating.",
-      "html": "I’ve worked on similar problems in production and quality control at Ember Prototypes. I’m now looking for a four- to eight-month co-op in manufacturing, mechanical design or automation starting in May 2027, and I’m open to relocating.",
+      "text": "I’ve always found it fascinating how many of the things we take for granted today were once luxuries. Take the washing machine, for instance. Getting the first one to work was quite an engineering feat, but so was figuring out how to make one that an ordinary family could afford.",
+      "html": "I’ve always found it fascinating how many of the things we take for granted today were once luxuries. Take the washing machine, for instance. Getting the first one to work was quite an engineering feat, but so was figuring out how to make one that an ordinary family could afford.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "That second problem is what drew me to manufacturing. I want to help make useful products affordable for more of the people who need them.",
+      "html": "That second problem is <a href=\"/about/\">what drew me to manufacturing</a>. I want to help make useful products affordable for more of the people who need them.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I’m looking for a four- to eight-month co-op in manufacturing, mechanical design or automation starting in May 2027, and I’m open to relocating.",
+      "html": "I’m looking for a four- to eight-month co-op in manufacturing, mechanical design or automation starting in May 2027, and I’m open to relocating.",
       "bullet": false
     },
     {
@@ -105,4 +105,3 @@
     }
   ]
 }
-

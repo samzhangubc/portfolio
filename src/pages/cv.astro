@@ -3,12 +3,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import DocContent from '../components/DocContent.astro';
 import TimeLine from '../components/cv/TimeLine.astro';
 import cv from '../data/cv.json';
-import about from '../data/cv-about.json';
 const groups=[];
 for(const b of cv.blocks.slice(3)){
  if(b.type==="HEADING_1") groups.push({title:b.text,items:[],blocks:[]});
  else if(b.type==="HEADING_2") groups.at(-1).items.push({title:b.text,blocks:[]});
- else if(b.href!=="/cv#about") {
+ else if(b.href!=="/about/") {
   const g=groups.at(-1);
   if(g.items.length) g.items.at(-1).blocks.push(b); else g.blocks.push(b);
  }
@@ -21,5 +20,7 @@ const other=groups.find(g=>g.title==="Robotics and community roles");
   <div class="flex flex-wrap gap-3 my-6"><a class="btn btn-primary" href="/Sam_Zhang_Resume.pdf">Download résumé (PDF)</a><a class="btn btn-outline" href="/contact">Get in touch</a></div>
   {main.map(g=><section class="mt-8"><h2 class="text-2xl font-bold mb-4">{g.title}</h2><DocContent blocks={g.blocks}/><div class="time-line-container grid gap-5">{g.items.map(i=><TimeLine title={i.title} subtitle={i.blocks[0]?.text}><DocContent blocks={i.blocks.slice(1)}/></TimeLine>)}</div></section>)}
   {other&&<details class="calculation my-8"><summary>{other.title}</summary><div class="time-line-container grid gap-5 mt-5">{other.items.map(i=><TimeLine title={i.title} subtitle={i.blocks[0]?.text}><DocContent blocks={i.blocks.slice(1)}/></TimeLine>)}</div></details>}
-  <section id="about" class="mt-12 border-t border-base-300 pt-8"><DocContent blocks={about.blocks.map(b=>b.type==="TITLE"?{...b,type:"HEADING_1"}:b)}/></section>
+  <div id="about" class="mt-10 border-t border-base-300 pt-5">
+    <a class="link" href="/about/">Why I chose manufacturing engineering</a>
+  </div>
 </BaseLayout>

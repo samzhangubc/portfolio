@@ -351,8 +351,8 @@
     {
       "type": "NORMAL_TEXT",
       "text": "Why I chose manufacturing engineering",
-      "html": "<strong><a href=\"/cv#about\">Why I chose manufacturing engineering</a></strong><strong>\n</strong>",
-      "href": "/cv#about",
+      "html": "<strong><a href=\"/about/\">Why I chose manufacturing engineering</a></strong><strong>\n</strong>",
+      "href": "/about/",
       "bullet": false
     }
   ]

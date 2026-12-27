@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import DocContent from '../components/DocContent.astro';
+import about from '../data/cv-about.json';
+---
+<BaseLayout
+  title="About | Sam Zhang"
+  description="Why I chose manufacturing engineering at UBC, how I started writing software and what I enjoy outside engineering."
+  sideBarActiveItemID="about"
+>
+  <article class="max-w-prose">
+    <DocContent blocks={about.blocks} />
+  </article>
+  <div class="mt-8 flex flex-wrap gap-3">
+    <a class="btn btn-primary" href="/projects/">Browse projects</a>
+    <a class="btn btn-outline" href="/contact/">Get in touch</a>
+  </div>
+</BaseLayout>
