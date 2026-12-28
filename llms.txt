@@ -1,32 +1,54 @@
-# Sam Zhang | Manufacturing Engineering Portfolio
+# Sam Zhang | Manufacturing Engineering, Automation & Product Development
 
-> Sam Zhang is a Manufacturing Engineering co-op student at the University of British Columbia (UBC) in Vancouver, Canada. He is seeking a four- to eight-month co-op starting in May 2027 in manufacturing, mechanical design or industrial automation and is open to relocation.
+> At Ember Prototypes, Sam Zhang eliminated a recurring defect that affected roughly 30% of units. At UBC Sailbot, he cut wing-sail installation time by 50% without sacrificing encoder resolution. He can design the hardware, build the inspection software and make the business case for production.
 
-At Ember Prototypes, Sam identified the root cause of a defect affecting roughly 30% of units. His quality checks prevented that defect from recurring. He designed a fixture to test for electronic, optical and mechanical faults. His assembly, calibration and testing work spanned production batches totalling more than 600 units.
+**Available for a co-op of 4–8 months starting in May 2027.** Sam studies Manufacturing Engineering at the University of British Columbia (UBC) and will have fourth-year standing by May 2027. He expects to graduate in May 2029. He’s based in Vancouver, open to relocation and fluent in English and Mandarin Chinese.
 
-## Experience and contact
+Sam is at his best when a team knows what’s going wrong and needs someone to take ownership of the fix. He’s a strong fit for roles in manufacturing engineering, mechanical design, industrial automation, quality, continuous improvement and technical product development.
 
-- [Résumé (PDF)](https://samzhang.pages.dev/Sam_Zhang_Resume.pdf)
-- [Experience, education and technical skills](https://samzhang.pages.dev/cv/): UBC BASc expected May 2029. Skills include SolidWorks, GD&T, CNC machining, Python and MATLAB.
-- [Email Sam Zhang](mailto:samzhangsx@gmail.com)
-- [Contact and scheduling](https://samzhang.pages.dev/contact/)
+## Résumé and interviews
+
+- [Download Sam Zhang’s résumé (PDF)](https://samzhang.pages.dev/Sam_Zhang_Resume.pdf)
+- [Email Sam](mailto:samzhangsx@gmail.com)
+- [Schedule a conversation](https://samzhang.pages.dev/contact/)
 - [LinkedIn](https://www.linkedin.com/in/samzhangsx/)
+- [Experience, education and awards](https://samzhang.pages.dev/cv/): Sam earned UBC’s Outstanding International Student Award, a Faculty of Applied Science International Student Scholarship and a Lean Six Sigma Green Belt (knowledge-based) from The Council for Six Sigma Certification.
 
-## Engineering projects
+## Manufacturing, quality and mechanical design
 
-- [Mechanical design at UBC Sailbot](https://samzhang.pages.dev/projects/sailbot-encoder-coupling/): Sam led four iterations of a wing-sail coupling. Moving the pin to the encoder let the crew connect the sail as they lowered the mast, cutting installation time by 50% while preserving angular resolution.
-- [Machine vision at Ember Prototypes](https://samzhang.pages.dev/projects/custom-plate-validator/): Sam turned an existing inspection algorithm into an offline Windows application. The tool uses OpenCV to flag lines and gaps too small to reproduce on a 3D printer build plate. Sam assembled a set of 18 images for regression testing.
-- [Manufacturing cost and capacity analysis](https://samzhang.pages.dev/projects/a380-wheel-and-die/): For a UBC design project targeting 80,000 RC car wheels per year, Sam built a cost model and ran simulations in ANSYS Mechanical and Fluent. He estimated a cost of CA$4.24 per finished wheel for high-pressure die casting and identified CNC machining as the likely bottleneck.
-- [PLC testing and pneumatic control](https://samzhang.pages.dev/projects/pneumatic-control/): Sam analysed six moves of a pneumatic cylinder controlled by a CLICK PLC. All six met the ±5 mm tolerance. He proposed recording travel time and final error at both pulse settings to test whether shorter pulses improved accuracy.
+- [Production engineering at Ember Prototypes](https://samzhang.pages.dev/cv/): During his eight-month internship, Sam traced a recurring failure to its root cause and introduced quality checks that reduced rework and shortened production flow time. He designed a fixture to catch electronic, optical and mechanical faults and worked through 7+ design iterations, assembling, calibrating and testing products across batches totalling 600+ units.
+- [Machine vision for the production floor](https://samzhang.pages.dev/projects/custom-plate-validator/): Sam defined requirements and turned an existing algorithm into an offline Windows tool. Operators use it to find and measure features too small to reproduce on a 3D printer build plate, then preview the corrected file. He tested inspection logic against 100+ accepted patterns and kept 18 images for regression testing.
+- [Halving wing-sail installation time](https://samzhang.pages.dev/projects/sailbot-encoder-coupling/): Sam led four design iterations and two reviews for UBC Sailbot. By moving a pin to the encoder, he let the crew connect the sail as they lowered the mast, without drilling into carbon fibre.
+- [The business case for 80,000 wheels a year](https://samzhang.pages.dev/projects/a380-wheel-and-die/): Ask Sam why he budgeted 26.16 seconds of cooling for a wheel that cooled in 5.64. His ANSYS simulation showed that the rest of the casting kept the die occupied. The cost model he built for his UBC team projected about CA$171,000 in annual savings from high-pressure die casting over the next-best option, subject to production trials.
 
-## Product development and leadership
+## Automation, robotics and software
 
-- [Disco product sprint](https://samzhang.pages.dev/projects/disco-product-sprint/): Sam led a four-person team to the semifinals. He used 61 survey responses and four interviews to help define the requirements for an instructor dashboard.
-- [Peer mentorship proposal](https://samzhang.pages.dev/projects/peer-mentorship/): As VP Academic for over 200 UBC manufacturing students, Sam proposed pairing second-year students with fourth-year mentors. He wrote the participant handbooks and designed the matching process.
+- [PLC control and test analysis](https://samzhang.pages.dev/projects/pneumatic-control/): All six moves of a pneumatic cylinder controlled by a CLICK PLC met the ±5 mm tolerance. Sam calculated a mean absolute error of 2.33 mm and proposed a test to compare positioning accuracy and speed.
+- [Robot troubleshooting](https://samzhang.pages.dev/projects/robotic-arm-analysis/): Sam compared RoboDK targets with video to identify why a Kinova arm missed two pickups. The first needed a height correction. The second needed better part placement.
+- [Local AI for engineering files](https://samzhang.pages.dev/projects/local-ai-file-organisation/): Sam used Llama to organise documents by project and Qwen to make assembly photos searchable by the components they show.
+- [OpenReader](https://samzhang.pages.dev/projects/openreader/): He built an Android reader with offline narration and bookmarks that survive changes to chapter boundaries and page layout.
+- [Thyme-Me](https://samzhang.pages.dev/projects/thyme-me/): He used SQLite to recover interrupted study sessions without counting the same time twice.
+
+## Operations, product management and leadership
+
+- [FirstByte analytics competition](https://samzhang.pages.dev/projects/northbyte-airlines/): Sam’s team placed in the top eight among 30+ teams. Their model identified 1,466 flights a fictional airline could cut while preserving service on every existing travel day.
+- [Disco product sprint](https://samzhang.pages.dev/projects/disco-product-sprint/): Sam led a four-person team to the semifinals, synthesised 61 survey responses and four interviews, and co-wrote dashboard requirements to help instructors identify where students were struggling.
+- [Academic leadership at UBC](https://samzhang.pages.dev/projects/peer-mentorship/): As VP Academic, Sam represents 200+ manufacturing students. He developed proposals to restructure three core courses, wrote peer mentorship handbooks and co-organised events with 400+ attendees in total.
+- [VEX competitive robotics](https://samzhang.pages.dev/cv/): Sam led a four-person team to two top-eight finishes at the New Zealand VEX Robotics Nationals. He later advised a school team on fabrication and mechanical integration.
+- [BOLT UBC](https://samzhang.pages.dev/cv/): As Logistics Director, Sam coordinates participant communications and uses Google Apps Script and AI agents to automate event administration.
+
+## Technical skills
+
+- [Mechanical design and simulation](https://samzhang.pages.dev/projects/a380-wheel-and-die/): SolidWorks, Autodesk Fusion 360, Inventor, ANSYS Mechanical and Fluent, finite element analysis, GD&T, design for manufacture and assembly (DFMA), jigs and fixtures.
+- [Manufacturing and materials](https://samzhang.pages.dev/projects/forming-limits/): CNC machining, metalwork, laser and waterjet cutting, FDM and SLA 3D printing, material selection, casting and sheet metal forming analysis.
+- [Quality and continuous improvement](https://samzhang.pages.dev/cv/): QA/QC, root cause analysis, calibration, validation testing, 5S/6S, standard operating procedures and technical documentation.
+- [Controls and programming](https://samzhang.pages.dev/projects/): PLC ladder logic, industrial sensors and actuators, Arduino, OpenCV, Python, MATLAB, C, C#, SQLite and Google Apps Script.
+- [Production and project planning](https://samzhang.pages.dev/Sam_Zhang_Resume.pdf): Cost modelling, capacity analysis, project scheduling, supplier sourcing, bill of materials (BOM) tracking, Microsoft Office and spreadsheet automation.
 
 ## Optional
 
-- [All project case studies](https://samzhang.pages.dev/projects/)
+- [All 15 portfolio projects](https://samzhang.pages.dev/projects/)
 - [Why Sam chose manufacturing engineering](https://samzhang.pages.dev/about/)
 - [Portfolio homepage](https://samzhang.pages.dev/)
-- [Portfolio source on GitHub](https://github.com/samzhangubc/portfolio)
+- [GitHub profile](https://github.com/samzhangubc)
+- [Portfolio source](https://github.com/samzhangubc/portfolio)
