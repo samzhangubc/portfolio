@@ -1,0 +1,32 @@
+# Sam Zhang | Manufacturing Engineering Portfolio
+
+> Sam Zhang is a Manufacturing Engineering co-op student at the University of British Columbia (UBC) in Vancouver, Canada. He is seeking a four- to eight-month co-op starting in May 2027 in manufacturing, mechanical design or industrial automation and is open to relocation.
+
+At Ember Prototypes, Sam identified the root cause of a defect affecting roughly 30% of units. His quality checks prevented that defect from recurring. He designed a fixture to test for electronic, optical and mechanical faults. His assembly, calibration and testing work spanned production batches totalling more than 600 units.
+
+## Experience and contact
+
+- [Résumé (PDF)](https://samzhang.pages.dev/Sam_Zhang_Resume.pdf)
+- [Experience, education and technical skills](https://samzhang.pages.dev/cv/): UBC BASc expected May 2029. Skills include SolidWorks, GD&T, CNC machining, Python and MATLAB.
+- [Email Sam Zhang](mailto:samzhangsx@gmail.com)
+- [Contact and scheduling](https://samzhang.pages.dev/contact/)
+- [LinkedIn](https://www.linkedin.com/in/samzhangsx/)
+
+## Engineering projects
+
+- [Mechanical design at UBC Sailbot](https://samzhang.pages.dev/projects/sailbot-encoder-coupling/): Sam led four iterations of a wing-sail coupling. Moving the pin to the encoder let the crew connect the sail as they lowered the mast, cutting installation time by 50% while preserving angular resolution.
+- [Machine vision at Ember Prototypes](https://samzhang.pages.dev/projects/custom-plate-validator/): Sam turned an existing inspection algorithm into an offline Windows application. The tool uses OpenCV to flag lines and gaps too small to reproduce on a 3D printer build plate. Sam assembled a set of 18 images for regression testing.
+- [Manufacturing cost and capacity analysis](https://samzhang.pages.dev/projects/a380-wheel-and-die/): For a UBC design project targeting 80,000 RC car wheels per year, Sam built a cost model and ran simulations in ANSYS Mechanical and Fluent. He estimated a cost of CA$4.24 per finished wheel for high-pressure die casting and identified CNC machining as the likely bottleneck.
+- [PLC testing and pneumatic control](https://samzhang.pages.dev/projects/pneumatic-control/): Sam analysed six moves of a pneumatic cylinder controlled by a CLICK PLC. All six met the ±5 mm tolerance. He proposed recording travel time and final error at both pulse settings to test whether shorter pulses improved accuracy.
+
+## Product development and leadership
+
+- [Disco product sprint](https://samzhang.pages.dev/projects/disco-product-sprint/): Sam led a four-person team to the semifinals. He used 61 survey responses and four interviews to help define the requirements for an instructor dashboard.
+- [Peer mentorship proposal](https://samzhang.pages.dev/projects/peer-mentorship/): As VP Academic for over 200 UBC manufacturing students, Sam proposed pairing second-year students with fourth-year mentors. He wrote the participant handbooks and designed the matching process.
+
+## Optional
+
+- [All project case studies](https://samzhang.pages.dev/projects/)
+- [Why Sam chose manufacturing engineering](https://samzhang.pages.dev/about/)
+- [Portfolio homepage](https://samzhang.pages.dev/)
+- [Portfolio source on GitHub](https://github.com/samzhangubc/portfolio)

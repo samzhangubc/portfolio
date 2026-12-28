@@ -1,6 +1,25 @@
-# Sam Zhang | Engineering Portfolio
+# Sam Zhang | Manufacturing Engineering
 
-An Astro-based personal portfolio for manufacturing engineering, mechanical design, and automation work.
+[Portfolio](https://samzhang.pages.dev/) · [Résumé (PDF)](https://samzhang.pages.dev/Sam_Zhang_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/samzhangsx/) · [Email me](mailto:samzhangsx@gmail.com)
+
+I study Manufacturing Engineering at the University of British Columbia in Vancouver. I’m looking for a **four- to eight-month co-op starting in May 2027** in manufacturing, mechanical design or industrial automation. I’m open to relocating.
+
+At Ember Prototypes, the same defect showed up in roughly three out of ten units. I traced the cause and introduced quality checks that stopped it from recurring.
+
+## Selected work
+
+| Project | What I worked on |
+| --- | --- |
+| [UBC Sailbot · Mechanical design](https://samzhang.pages.dev/projects/sailbot-encoder-coupling/) | I moved a coupling pin so the crew could connect the wing sail while lowering the mast. The redesign **halved installation time** and preserved encoder resolution. |
+| [Ember Prototypes · Machine vision](https://samzhang.pages.dev/projects/custom-plate-validator/) | I built an offline Windows tool around an existing inspection algorithm. It uses OpenCV to flag details too small to reproduce on a 3D printer build plate. |
+| [RC car wheels · Manufacturing economics](https://samzhang.pages.dev/projects/a380-wheel-and-die/) | In my ANSYS simulation, the wheel reached 450 °C in under six seconds, but the full casting took over 26 seconds. I used the longer time to compare costs and check capacity at **80,000 wheels a year**. |
+| [Pneumatic positioning · Controls](https://samzhang.pages.dev/projects/pneumatic-control/) | I analysed six moves of a PLC-controlled cylinder. All six met the **±5 mm tolerance**. I proposed a follow-up test to measure how valve timing affected accuracy and speed. |
+
+[Browse all projects](https://samzhang.pages.dev/projects/) · [Experience and education](https://samzhang.pages.dev/cv/) · [Contact and scheduling](https://samzhang.pages.dev/contact/)
+
+## Portfolio guide for AI agents
+
+[llms.txt](./llms.txt) summarises my experience and links to the case studies behind each result. The site publishes [the same guide](https://samzhang.pages.dev/llms.txt) from this file at build time.
 
 ## Local development
 

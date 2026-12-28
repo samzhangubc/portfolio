@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-
-
+Sitemap: https://samzhang.pages.dev/sitemap-index.xml

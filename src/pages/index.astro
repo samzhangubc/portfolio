@@ -4,8 +4,27 @@ import DocContent from '../components/DocContent.astro';
 import HorizontalCard from '../components/HorizontalCard.astro';
 import home from '../data/home.json';
 import { featured } from '../data/projects';
+import { SITE_DESCRIPTION } from '../config';
+
+const profile = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Sam Zhang',
+  url: Astro.site,
+  description: SITE_DESCRIPTION,
+  affiliation: { '@type': 'CollegeOrUniversity', name: 'University of British Columbia' },
+  sameAs: ['https://www.linkedin.com/in/samzhangsx/', 'https://github.com/samzhangubc'],
+  knowsAbout: ['Manufacturing engineering', 'Mechanical design', 'Machine vision', 'Industrial automation', 'Cost modelling'],
+  subjectOf: {
+    '@type': 'DigitalDocument',
+    name: 'Sam Zhang’s résumé',
+    url: new URL('/Sam_Zhang_Resume.pdf', Astro.site),
+    encodingFormat: 'application/pdf',
+  },
+};
 ---
 <BaseLayout sideBarActiveItemID="home">
+  <script type="application/ld+json" set:html={JSON.stringify(profile)} />
   <DocContent blocks={home.intro} />
   <div class="flex flex-wrap gap-3 my-6"><a class="btn btn-primary" href="/cv">View my résumé</a><a class="btn btn-outline" href="/contact">Get in touch</a></div>
   <section class="mt-10">
