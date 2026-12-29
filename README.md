@@ -52,7 +52,7 @@ The repository includes `.nvmrc` and `.node-version` to select Node.js 22. The `
 - `src/components`: shared navigation, layout, and project card components.
 - `public`: static files and images.
 
-The 15 project case studies live in src/data, with static image assets in public/project-images. Update project copy in these JSON files. The initials avatar can be replaced with an approved profile image. Set PUBLIC_SITE_URL in Cloudflare Pages to the selected production URL (default: https://samzhang.pages.dev).
+The 15 project case studies live in src/data, with static image assets in public/project-images. Update project copy in these JSON files. The sidebar and mobile header share a portrait in `public/sam-zhang.webp`. Adjust its circular crop in `src/components/ProfilePhoto.astro`. Set PUBLIC_SITE_URL in Cloudflare Pages to the selected production URL (default: https://samzhang.pages.dev).
 
 ## Checks
 

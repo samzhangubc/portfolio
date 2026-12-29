@@ -1,0 +1,15 @@
+---
+interface Props {
+  size: number;
+  alt?: string;
+}
+const { size, alt = "" } = Astro.props;
+---
+
+<img
+  src="/sam-zhang.webp"
+  alt={alt}
+  width={size}
+  height={size}
+  class="aspect-square shrink-0 rounded-full object-cover object-[50%_14%]"
+/>
