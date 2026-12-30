@@ -15,8 +15,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Our task was to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. I wanted to see how much of what I’d learned about PID control I could use when the only commands available to me were to open a valve or close it.",
-      "html": "Our task was to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. I wanted to see how much of what I’d learned about PID control I could use when the only commands available to me were to open a valve or close it.",
+      "text": "We had to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. All six recorded moves passed. What interested me was how to make a smaller correction near the target when I couldn’t open a valve partway.",
+      "html": "We had to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. All six recorded moves passed. What interested me was how to make a smaller correction near the target when I couldn’t open a valve partway.",
       "bullet": false
     },
     {
@@ -27,8 +27,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "We programmed the PLC to compare the measured position with the target, pulse the appropriate valve and check again. I was responsible for organising the test results and writing the technical report. When I compared the six recorded moves, all of them met the tolerance, with a mean absolute error of 2.33 mm.",
-      "html": "We programmed the PLC to compare the measured position with the target, pulse the appropriate valve and check again. I was responsible for organising the test results and writing the technical report. When I compared the six recorded moves, all of them met the tolerance, with a mean absolute error of 2.33 mm.",
+      "text": "We programmed the PLC to compare the measured position with the target, pulse the appropriate valve and check again. I organised the test results and wrote the technical report. With a fixed pulse of 25 ms, the mean absolute error was 2.33 mm.",
+      "html": "We programmed the PLC to compare the measured position with the target, pulse the appropriate valve and check again. I organised the test results and wrote the technical report. With a fixed pulse of 25 ms, the mean absolute error was <strong>2.33 mm</strong>.",
       "bullet": false
     },
     {
@@ -88,7 +88,8 @@
           "184",
           "+4.0"
         ]
-      ]
+      ],
+      "summary": "Compare the six measured endpoints and errors"
     },
     {
       "type": "NORMAL_TEXT",
@@ -134,14 +135,14 @@
     },
     {
       "type": "HEADING_1",
-      "text": "Borrowing the proportional part of PID",
-      "html": "Borrowing the proportional part of PID",
+      "text": "How I’d adapt proportional control to an on/off valve",
+      "html": "How I’d adapt proportional control to an on/off valve",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "What interested me was the idea of making a smaller correction as the piston got closer to the target. I couldn’t tell the valve to open halfway, but I could change how long it stayed open. That gave me a way to express a proportional correction in ladder logic.",
-      "html": "What interested me was the idea of making a smaller correction as the piston got closer to the target. I couldn’t tell the valve to open halfway, but I could change how long it stayed open. That gave me a way to express a proportional correction in ladder logic.",
+      "text": "The part of PID control I wanted to borrow was the proportional term. As the position error gets smaller, so should the correction. With these valves, I could vary the time each valve stayed open.",
+      "html": "The part of PID control I wanted to borrow was the proportional term. As the position error gets smaller, so should the correction. With these valves, I could vary the time each valve stayed open.",
       "bullet": false
     },
     {

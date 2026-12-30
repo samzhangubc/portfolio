@@ -15,8 +15,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I used RoboDK for two quite different tasks. I programmed a simulated spray gun to follow a curved panel, then worked with my team to pick up a 3D-printed boat and place it in a box with a Kinova Gen3 Lite.",
-      "html": "I used RoboDK for two quite different tasks. I programmed a simulated spray gun to follow a curved panel, then worked with my team to pick up a 3D-printed boat and place it in a box with a Kinova Gen3 Lite.",
+      "text": "I programmed a simulated spray gun to follow a curved panel in RoboDK. In a second lab, my team used a Kinova Gen3 Lite to pick up a 3D-printed boat and place it in a box. I compared the exported Python programs with video of the arm to see where the gripper actually closed.",
+      "html": "I programmed a simulated spray gun to follow a curved panel in RoboDK. In a second lab, my team used a Kinova Gen3 Lite to pick up a 3D-printed boat and place it in a box. I compared the exported Python programs with video of the arm to see where the gripper actually closed.",
       "bullet": false
     },
     {
@@ -35,6 +35,21 @@
       "type": "NORMAL_TEXT",
       "text": "I split the path into subprograms and switched the spray on and off in the program. That let me run a pass in simulation and check where the gun started spraying, how it followed the panel and whether it stopped spraying before moving to the next pass.",
       "html": "I split the path into subprograms and switched the spray on and off in the program. That let me run a pass in simulation and check where the gun started spraying, how it followed the panel and whether it stopped spraying before moving to the next pass.",
+      "bullet": false
+    },
+    {
+      "type": "images",
+      "images": [
+        "/project-images/robodk-spray.png"
+      ],
+      "alts": [
+        "RoboDK simulation of a spray tool following a curved workpiece."
+      ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I programmed the nozzle position and orientation together so the gun followed the curve of the panel.",
+      "html": "I programmed the nozzle position and orientation together so the gun followed the curve of the panel.",
       "bullet": false
     },
     {
@@ -57,8 +72,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I compared two versions of the exported program with footage from three trials. In the first video, our Kinova Gen3 Lite travelled all the way to the box and opened its gripper, even though the little 3D-printed boat it was supposed to carry was still on the bench.",
-      "html": "I compared two versions of the exported program with footage from three trials. In the first video, our Kinova Gen3 Lite travelled all the way to the box and opened its gripper, even though the little 3D-printed boat it was supposed to carry was still on the bench.",
+      "text": "In the first recording, the arm travelled all the way to the box and opened its gripper. The boat was still on the bench. I lined up the targets in two versions of the program with the footage from our three trials.",
+      "html": "In the first recording, the arm travelled all the way to the box and opened its gripper. The boat was still on the bench. I lined up the targets in two versions of the program with the footage from our three trials.",
       "bullet": false
     },
     {

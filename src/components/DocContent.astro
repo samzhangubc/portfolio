@@ -5,9 +5,9 @@ const { blocks } = Astro.props;
 {blocks.map((b, index) => {
   if (b.type === "TITLE") return <h1>{b.text}</h1>;
   if (b.type === "HEADING_1") return <h2>{b.text}</h2>;
-  if (b.type === "HEADING_2") return <h3>{b.text}</h3>;
-  if (b.type === "images") return <div class:list={["figure-grid", b.images.length > 1 && "multiple"]}>{b.images.map((src,i) => <a href={src} target="_blank" rel="noopener" aria-label={`Enlarge project figure ${index+1}.${i+1}`}><img src={src} alt={`Project figure ${index+1}.${i+1}`} loading="lazy" /></a>)}</div>;
-  if (b.type === "table") return <details class="calculation"><summary>View detailed calculations and results</summary><div class="table-scroll"><table><thead><tr>{b.rows[0].map(c=><th scope="col">{c}</th>)}</tr></thead><tbody>{b.rows.slice(1).map(r=><tr>{r.map(c=><td>{c}</td>)}</tr>)}</tbody></table></div></details>;
+  if (b.type === "HEADING_2") return index===2 && blocks[1]?.type==="TITLE" ? <p class="degree">{b.text}</p> : <h3>{b.text}</h3>;
+  if (b.type === "images") return <div class:list={["figure-grid", b.images.length > 1 && "multiple"]}>{b.images.map((src,i) => <a href={src} target="_blank" rel="noopener" aria-label={`Enlarge project figure ${index+1}.${i+1}`}><img src={src} alt={b.alts?.[i] || (blocks[index+1]?.type==="NORMAL_TEXT" ? blocks[index+1].text : "Project illustration")} loading="lazy" /></a>)}</div>;
+  if (b.type === "table") return <details class="calculation"><summary>{b.summary || "View detailed calculations and results"}</summary><div class="table-scroll" tabindex="0" role="region" aria-label={b.summary || "Calculation details"}><table><thead><tr>{b.rows[0].map(c=><th scope="col">{c}</th>)}</tr></thead><tbody>{b.rows.slice(1).map(r=><tr>{r.map(c=><td>{c}</td>)}</tr>)}</tbody></table></div></details>;
   return <p class:list={[b.bullet && "bullet", index===0 && blocks[1]?.type==="TITLE" && "eyebrow", blocks[index-1]?.type === "images" && "figure-caption"]} set:html={b.html}/>;
 })}
 </div>

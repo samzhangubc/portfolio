@@ -33,8 +33,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "During my co-op at Ember Prototypes, one of the costs I learned to look for was the time we spent fixing products we’d just built. The same fault showed up in roughly three out of every ten units. I tracked down the cause and introduced quality checks that stopped it from recurring.",
-      "html": "During my <a href=\"/cv/\">co-op at Ember Prototypes</a>, one of the costs I learned to look for was the time we spent fixing products we’d just built. The same fault showed up in roughly three out of every ten units. I tracked down the cause and introduced quality checks that stopped it from recurring.",
+      "text": "During my co-op at Ember Prototypes, I saw how much time we could spend fixing products we’d just built. The same fault showed up in roughly three out of every ten units. I tracked down the cause and introduced quality checks that stopped it from recurring.",
+      "html": "During my <a href=\"/cv/\">co-op at Ember Prototypes</a>, I saw how much time we could spend fixing products we’d just built. The same fault showed up in roughly three out of every ten units. I tracked down the cause and introduced quality checks that stopped it from recurring.",
       "bullet": false
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I used mechanical tooling to hold a tighter tolerance than our 3D printer could manage. The extra work on each part more than paid for itself in time saved on rework.",
-      "html": "I used mechanical tooling to hold a tighter tolerance than our 3D printer could manage. The extra work on each part more than paid for itself in time saved on rework.",
+      "text": "I used mechanical tooling to set a dimension our 3D printer couldn’t reliably hold. Across a batch, we saved more time on rework than we spent on the extra step.",
+      "html": "I used mechanical tooling to set a dimension our 3D printer couldn’t reliably hold. Across a batch, we saved more time on rework than we spent on the extra step.",
       "bullet": false
     },
     {
@@ -80,8 +80,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I built a Windows tool that helps operators see which details in a customer’s artwork might peel away when reproduced on a 3D printer build plate.",
-      "html": "I built a Windows tool that helps operators see which details in a customer’s artwork might peel away when reproduced on a 3D printer build plate.",
+      "text": "I built a Windows application that lets operators measure fine details and preview where a customer’s pattern might peel before it goes into production.",
+      "html": "I built a Windows application that lets operators measure fine details and preview where a customer’s pattern might peel before it goes into production.",
       "bullet": false
     },
     {
@@ -106,8 +106,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "In my simulation, the wheel reached our cooling threshold in under six seconds, yet the full casting took over 26 seconds. That difference mattered when I worked out the cost per wheel.",
-      "html": "In my simulation, the wheel reached our cooling threshold in under six seconds, yet the full casting took over 26 seconds. That difference mattered when I worked out the cost per wheel.",
+      "text": "My ANSYS model showed why a wheel that cooled in under six seconds still needed over 26 seconds in the die. I used that difference to estimate the cost of a finished wheel.",
+      "html": "My ANSYS model showed why a wheel that cooled in under six seconds still needed over 26 seconds in the die. I used that difference to estimate the cost of a finished wheel.",
       "bullet": false
     },
     {
@@ -119,8 +119,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "How do you make a smaller correction when a valve can only be open or closed? I explored how to use pulse duration to control the motion of a pneumatic cylinder.",
-      "html": "How do you make a smaller correction when a valve can only be open or closed? I explored how to use pulse duration to control the motion of a pneumatic cylinder.",
+      "text": "A 25 ms pulse moved the rod 13 mm out and only 8 mm back. I explored how to adapt proportional control to two on/off valves.",
+      "html": "A 25 ms pulse moved the rod 13 mm out and only 8 mm back. I explored how to adapt proportional control to two on/off valves.",
       "bullet": false
     },
     {
@@ -132,8 +132,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I programmed a spray path in simulation and helped troubleshoot a physical robot that followed its path all the way to the box without picking up the boat.",
-      "html": "I programmed a spray path in simulation and helped troubleshoot a physical robot that followed its path all the way to the box without picking up the boat.",
+      "text": "I programmed a simulated spray gun to follow a curved panel, then compared our team’s pick-and-place program with footage of a Kinova arm on the bench.",
+      "html": "I programmed a simulated spray gun to follow a curved panel, then compared our team’s pick-and-place program with footage of a Kinova arm on the bench.",
       "bullet": false
     },
     {

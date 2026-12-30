@@ -2,10 +2,10 @@
 const { title, img, desc, url, tags } = Astro.props;
 ---
 <a href={url} class="project-card">
-  {img && <img src={img} alt="" class="project-thumbnail" loading="lazy" />}
+  {img && <img src={img} alt="" width="320" height="220" class="project-thumbnail" loading="lazy" />}
   <div class="grow">
     <h3 class="text-xl font-bold">{title}</h3>
     <p class="mt-2 mb-3 leading-relaxed">{desc}</p>
-    {tags && <p class="text-sm opacity-70">{tags}</p>}
+    {tags && <p class="methods">{tags}</p>}
   </div>
 </a>

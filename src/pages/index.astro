@@ -25,8 +25,8 @@ const profile = {
 ---
 <BaseLayout sideBarActiveItemID="home">
   <script type="application/ld+json" set:html={JSON.stringify(profile)} />
-  <DocContent blocks={home.intro} />
-  <div class="flex flex-wrap gap-3 my-6"><a class="btn btn-primary" href="/cv">View my résumé</a><a class="btn btn-outline" href="/contact">Get in touch</a></div>
+  <div class="introduction"><DocContent blocks={home.intro} /></div>
+  <div class="flex flex-wrap gap-3 my-6"><a class="btn btn-primary" href="/Sam_Zhang_Resume.pdf">View my résumé (PDF)</a><a class="btn btn-outline" href="/contact">Get in touch</a></div>
   <section class="mt-10">
     <h2 class="text-2xl font-bold mb-4">Selected engineering projects</h2>
     <div class="grid gap-3">{featured.map(p=><HorizontalCard {...p}/>)}</div>

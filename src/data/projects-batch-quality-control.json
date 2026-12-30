@@ -15,20 +15,20 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "At Ember Prototypes, I found that we could get more parts through inspection in a day by adding an operation to every single one. The reason had a lot to do with how we made them in batches.",
-      "html": "At Ember Prototypes, I found that we could get more parts through inspection in a day by adding an operation to every single one. The reason had a lot to do with how we made them in batches.",
+      "text": "At Ember Prototypes, one dimension on a 3D-printed part accounted for more inspection failures than any other feature. I added a tooling step to every part, including the ones that would have passed. We ended up finishing more units per day.",
+      "html": "At Ember Prototypes, one dimension on a 3D-printed part accounted for more inspection failures than any other feature. I added a tooling step to every part, including the ones that would have passed. We ended up finishing more units per day.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "Which operation should hold the tolerance?",
-      "html": "Which operation should hold the tolerance?",
+      "text": "Where to hold the tolerance",
+      "html": "Where to hold the tolerance",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "One dimension on a 3D-printed part had to be held to a tighter tolerance than the printer could reliably achieve. It was also the most common reason the part failed inspection. By the time we caught it, we’d already spent time making a part that needed more work.",
-      "html": "One dimension on a 3D-printed part had to be held to a tighter tolerance than the printer could reliably achieve. It was also the most common reason the part failed inspection. By the time we caught it, we’d already spent time making a part that needed more work.",
+      "text": "The tolerance was tighter than the 3D printer could reliably hold. I could check that dimension on every part, but by the time I found one outside the tolerance, we’d already spent the time printing it.",
+      "html": "The tolerance was tighter than the 3D printer could reliably hold. I could check that dimension on every part, but by the time I found one outside the tolerance, we’d already spent the time printing it.",
       "bullet": false
     },
     {
@@ -38,9 +38,24 @@
       "bullet": false
     },
     {
+      "type": "images",
+      "images": [
+        "/project-images/ember-printer.webp"
+      ],
+      "alts": [
+        "A hand positioning an illuminated assembly beneath a printer head."
+      ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "A printer setup I worked on at Ember Prototypes.",
+      "html": "A printer setup I worked on at Ember Prototypes.",
+      "bullet": false
+    },
+    {
       "type": "HEADING_1",
-      "text": "What the extra step cost us",
-      "html": "What the extra step cost us",
+      "text": "The cost of a full batch",
+      "html": "The cost of a full batch",
       "bullet": false
     },
     {
@@ -51,14 +66,14 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "A useful starting point is to divide the time spent correcting that one fault by the total number of parts printed, including the ones that passed. That gives me the most time I can spend on each part to prevent the fault and still break even on labour, assuming I can eliminate that rework.",
-      "html": "A useful starting point is to divide the time spent correcting that one fault by the total number of parts printed, including the ones that passed. That gives me the most time I can spend on each part to prevent the fault and still break even on labour, assuming I can eliminate that rework.",
+      "text": "To see how much time I could afford to spend on the new step, I’d take the time we spent reworking that fault and divide it by all the parts in the batch. Dividing by the failed parts alone would overstate the saving, because the new step takes time on every part.",
+      "html": "To see how much time I could afford to spend on the new step, I’d take the time we spent reworking that fault and divide it by <em>all the parts in the batch</em>. Dividing by the failed parts alone would overstate the saving, because the new step takes time on every part.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "In our case, the extra operation took less time than that allowance. Across a batch, we saved more time on rework than we spent on the tooling step, which increased our production capacity.",
-      "html": "In our case, the extra operation took less time than that allowance. Across a batch, we saved more time on rework than we spent on the tooling step, which increased our production capacity.",
+      "text": "Across a batch, we saved more time on rework than we spent setting the dimension. That difference gave us the capacity to make more parts.",
+      "html": "Across a batch, we saved more time on rework than we spent setting the dimension. That difference gave us the capacity to make more parts.",
       "bullet": false
     },
     {

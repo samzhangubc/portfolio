@@ -11,5 +11,5 @@ import contact from '../data/contact.json';
   <a class="link" href="/cv">View my résumé</a>
 </BaseLayout>
 <script>
-document.getElementById('copy-handle')?.addEventListener('click',async(e)=>{try{await navigator.clipboard.writeText('@sahmaan0000'); (e.currentTarget as HTMLButtonElement).textContent='Copied';}catch{(e.currentTarget as HTMLButtonElement).textContent='Copy manually';}});
+document.getElementById('copy-handle')?.addEventListener('click',async(e)=>{const button=e.currentTarget as HTMLButtonElement;try{await navigator.clipboard.writeText('@sahmaan0000'); button.textContent='Copied';}catch{button.textContent='Copy manually';}});
 </script>

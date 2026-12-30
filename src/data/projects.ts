@@ -5,7 +5,7 @@ export const projects = Object.entries(files).map(([file, doc]) => {
   const slug = file.replace('./projects-', '').replace('.json', '');
   return { slug, url: '/projects/' + slug, ...doc };
 });
-const coverIndex = {'a380-wheel-and-die': 1, 'sailbot-encoder-coupling': 0, 'robotic-arm-analysis': 1, 'weather-clock': 1};
+const coverIndex = {'a380-wheel-and-die': 1, 'sailbot-encoder-coupling': 0, 'robotic-arm-analysis': 2, 'weather-clock': 1};
 export const groups = [];
 for (let i=0; i<listing.blocks.length; i++) {
   const b=listing.blocks[i];

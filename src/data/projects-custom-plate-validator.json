@@ -15,8 +15,23 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "At Ember Prototypes, we needed to check whether a customer’s artwork could be reproduced on a custom PEI build plate for a 3D printer. Justin Lam had already developed an algorithm for finding narrow lines and gaps. My job was to turn it into a tool that someone on the production floor could use without having to run a script.",
-      "html": "At Ember Prototypes, we needed to check whether a customer’s artwork could be reproduced on a custom PEI build plate for a 3D printer. Justin Lam had already developed an algorithm for finding narrow lines and gaps. My job was to turn it into a tool that someone on the production floor could use without having to run a script.",
+      "text": "A logo that prints cleanly at one size can lose a letter or a fine line at another. At Ember Prototypes, I built an offline Windows application around Justin Lam’s inspection algorithm so operators could check artwork at the size a customer ordered.",
+      "html": "A logo that prints cleanly at one size can lose a letter or a fine line at another. At Ember Prototypes, I built an offline Windows application around Justin Lam’s inspection algorithm so operators could check artwork at the size a customer ordered.",
+      "bullet": false
+    },
+    {
+      "type": "images",
+      "images": [
+        "/project-images/pei-plate.webp"
+      ],
+      "alts": [
+        "A mirrored Ember Prototypes pattern on the build plate and the transferred logo on a printed surface."
+      ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "The pattern appears in reverse on the plate. In the foreground, you can see the detail it leaves on the print.",
+      "html": "The pattern appears in reverse on the plate. In the foreground, you can see the detail it leaves on the print.",
       "bullet": false
     },
     {
@@ -27,8 +42,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Suppose a customer likes a logo but wants it half as wide. The proportions stay the same, so the design may look identical when you zoom in. On the plate, however, every line and gap is now half as wide. A detail that was comfortably above the minimum spacing can suddenly be too small to reproduce.",
-      "html": "Suppose a customer likes a logo but wants it half as wide. The proportions stay the same, so the design may look identical when you zoom in. On the plate, however, every line and gap is now half as wide. A detail that was comfortably above the minimum spacing can suddenly be too small to reproduce.",
+      "text": "Suppose a customer likes a logo but wants it half as wide. On screen, you can zoom in until it looks exactly as it did before. On the plate, every line and gap is now half as wide.",
+      "html": "Suppose a customer likes a logo but wants it half as wide. On screen, you can zoom in until it looks exactly as it did before. On the plate, every line and gap is now half as wide.",
       "bullet": false
     },
     {
@@ -51,8 +66,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I built Custom Plate Validator as an offline Windows application. Once the operator sets the physical size, the software uses OpenCV to flag narrow lines and gaps. The operator can zoom in on a warning, measure the feature and check a revision without leaving the application.",
-      "html": "I built Custom Plate Validator as an offline Windows application. Once the operator sets the physical size, the software uses OpenCV to flag narrow lines and gaps. The operator can zoom in on a warning, measure the feature and check a revision without leaving the application.",
+      "text": "In Custom Plate Validator, the operator sets the physical size of the artwork. The software uses OpenCV to flag narrow lines and gaps. The operator can zoom in on a warning, measure the feature and check a revision without leaving the application.",
+      "html": "In Custom Plate Validator, the operator sets the physical size of the artwork. The software uses OpenCV to flag narrow lines and gaps. The operator can zoom in on a warning, measure the feature and check a revision without leaving the application.",
       "bullet": false
     },
     {
@@ -81,8 +96,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I kept 18 reference images for regression testing. That gave me a repeatable way to check whether a change that helped on one design affected features we’d already checked on another. The accepted patterns were particularly useful for spotting unnecessary warnings.",
-      "html": "I kept 18 reference images for regression testing. That gave me a repeatable way to check whether a change that helped on one design affected features we’d already checked on another. The accepted patterns were particularly useful for spotting unnecessary warnings.",
+      "text": "I kept 18 reference images for regression testing. Whenever I changed how the software handled one pattern, I could run the same set again to see whether it had started flagging details we’d previously accepted.",
+      "html": "I kept 18 reference images for regression testing. Whenever I changed how the software handled one pattern, I could run the same set again to see whether it had started flagging details we’d previously accepted.",
       "bullet": false
     },
     {

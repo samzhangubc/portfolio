@@ -15,8 +15,14 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I think there’s just as much engineering merit in figuring that out as there is in developing the product in the first place. That’s what drew me to Manufacturing Engineering at UBC, and it’s why I enjoyed our RC car project. Once we had a wheel we could cast, we still had to work out how long the die would be occupied, whether the machine shop could keep up and what each finished wheel would cost. At 80,000 wheels a year, those questions had a considerable influence on the design.",
-      "html": "I think there’s just as much engineering merit in figuring that out as there is in developing the product in the first place. That’s what drew me to Manufacturing Engineering at UBC, and it’s why I enjoyed our <a href=\"/projects/a380-wheel-and-die\">RC car project</a>. Once we had a wheel we could cast, we still had to work out how long the die would be occupied, whether the machine shop could keep up and what each finished wheel would cost. At 80,000 wheels a year, those questions had a considerable influence on the design.",
+      "text": "I think there’s just as much engineering merit in figuring that out as there is in developing the product in the first place. That’s what drew me to Manufacturing Engineering at UBC.",
+      "html": "I think there’s just as much engineering merit in figuring that out as there is in developing the product in the first place. That’s what drew me to Manufacturing Engineering at UBC.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I particularly enjoyed our RC car project for that reason. Once we had a wheel we could cast, we still had to work out how long the die would be occupied, whether the machine shop could keep up and what each finished wheel would cost. At 80,000 wheels a year, those questions had a considerable influence on the design.",
+      "html": "I particularly enjoyed our <a href=\"/projects/a380-wheel-and-die\">RC car project</a> for that reason. Once we had a wheel we could cast, we still had to work out how long the die would be occupied, whether the machine shop could keep up and what each finished wheel would cost. At 80,000 wheels a year, those questions had a considerable influence on the design.",
       "href": "/projects/a380-wheel-and-die",
       "bullet": false
     },
