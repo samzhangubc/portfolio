@@ -60,6 +60,32 @@
     },
     {
       "type": "HEADING_2",
+      "text": "How an extra step increased batch output",
+      "html": "<a href=\"/projects/batch-quality-control\">How an extra step increased batch output</a>",
+      "bullet": false,
+      "href": "/projects/batch-quality-control"
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I used mechanical tooling to hold a tighter tolerance than our 3D printer could manage. The extra work on each part more than paid for itself in time saved on rework.",
+      "html": "I used mechanical tooling to hold a tighter tolerance than our 3D printer could manage. The extra work on each part more than paid for itself in time saved on rework.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Checking artwork for custom PEI build plates",
+      "html": "<a href=\"/projects/custom-plate-validator\">Checking artwork for custom PEI build plates</a>",
+      "bullet": false,
+      "href": "/projects/custom-plate-validator"
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I built a Windows tool that helps operators see which details in a customer’s artwork might peel away when reproduced on a 3D printer build plate.",
+      "html": "I built a Windows tool that helps operators see which details in a customer’s artwork might peel away when reproduced on a 3D printer build plate.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
       "text": "Halving wing-sail installation time",
       "html": "<a href=\"/projects/sailbot-encoder-coupling\">Halving wing-sail installation time</a>",
       "href": "/projects/sailbot-encoder-coupling",
@@ -86,19 +112,6 @@
     },
     {
       "type": "HEADING_2",
-      "text": "Checking build plate artwork at production size",
-      "html": "<a href=\"/projects/custom-plate-validator\">Checking build plate artwork at production size</a>",
-      "href": "/projects/custom-plate-validator",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I built a Windows tool that helps operators spot narrow lines and gaps in a customer’s artwork before it goes onto a 3D printer build plate.",
-      "html": "I built a Windows tool that helps operators spot narrow lines and gaps in a customer’s artwork before it goes onto a 3D printer build plate.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
       "text": "Positioning a pneumatic cylinder within ±5 mm",
       "html": "<a href=\"/projects/pneumatic-control\">Positioning a pneumatic cylinder within ±5 mm</a>",
       "href": "/projects/pneumatic-control",
@@ -106,8 +119,21 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Shorter valve pulses let us move the piston in smaller steps. We then had to work out why that didn’t necessarily bring it closer to the target.",
-      "html": "Shorter valve pulses let us move the piston in smaller steps. We then had to work out why that didn’t necessarily bring it closer to the target.",
+      "text": "How do you make a smaller correction when a valve can only be open or closed? I explored how to use pulse duration to control the motion of a pneumatic cylinder.",
+      "html": "How do you make a smaller correction when a valve can only be open or closed? I explored how to use pulse duration to control the motion of a pneumatic cylinder.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Programming robot motion in RoboDK",
+      "html": "<a href=\"/projects/robotic-arm-analysis\">Programming robot motion in RoboDK</a>",
+      "bullet": false,
+      "href": "/projects/robotic-arm-analysis"
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I programmed a spray path in simulation and helped troubleshoot a physical robot that followed its path all the way to the box without picking up the boat.",
+      "html": "I programmed a spray path in simulation and helped troubleshoot a physical robot that followed its path all the way to the box without picking up the boat.",
       "bullet": false
     },
     {

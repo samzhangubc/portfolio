@@ -76,14 +76,20 @@
     },
     {
       "type": "NORMAL_TEXT",
+      "text": "A printed part needed a tighter tolerance than the printer could reliably hold. I introduced a separate tooling operation to set the critical dimension mechanically. We spent a little more time on each part and saved considerably more on rework across a batch.",
+      "html": "A printed part needed a tighter tolerance than the printer could reliably hold. I introduced <a href=\"/projects/batch-quality-control\">a separate tooling operation</a> to set the critical dimension mechanically. We spent a little more time on each part and saved considerably more on rework across a batch.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
       "text": "I also designed a fixture to check for electronic, optical and mechanical faults. Over the course of the placement, I assembled, calibrated and tested products across at least seven design iterations and production batches totalling more than 600 units.",
       "html": "I also designed a fixture to check for electronic, optical and mechanical faults. Over the course of the placement, I assembled, calibrated and tested products across at least seven design iterations and production batches totalling more than 600 units.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "On the design side, I worked on CAD assemblies for optical equipment and mechatronic products, checking component tolerances, assembly access and sourcing options. I also developed a computer vision inspection procedure and tested its detection logic against more than 100 previously accepted patterns.",
-      "html": "On the design side, I worked on CAD assemblies for optical equipment and mechatronic products, checking component tolerances, assembly access and sourcing options. I also developed a computer vision inspection procedure and tested its detection logic against more than 100 previously accepted patterns.",
+      "text": "On the design side, I worked on CAD assemblies for optical equipment and mechatronic products, checking component tolerances, assembly access and sourcing options. For custom PEI build plates, I built an offline Windows application around Justin Lam’s inspection algorithm and checked its detection logic against more than 100 previously accepted patterns.",
+      "html": "On the design side, I worked on CAD assemblies for optical equipment and mechatronic products, checking component tolerances, assembly access and sourcing options. For custom PEI build plates, I built an offline Windows application around Justin Lam’s inspection algorithm and checked its detection logic against more than 100 previously accepted patterns.",
       "bullet": false
     },
     {

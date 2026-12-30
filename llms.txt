@@ -16,15 +16,16 @@ Sam is at his best when a team knows what’s going wrong and needs someone to t
 
 ## Manufacturing, quality and mechanical design
 
+- [Batch production and tolerance control](https://samzhang.pages.dev/projects/batch-quality-control/): Sam used mechanical tooling to set a critical dimension independently of the 3D printer. The extra operation increased capacity because it saved more rework time across each batch than it added in labour.
 - [Production engineering at Ember Prototypes](https://samzhang.pages.dev/cv/): During his eight-month internship, Sam traced a recurring failure to its root cause and introduced quality checks that reduced rework and shortened production flow time. He designed a fixture to catch electronic, optical and mechanical faults and worked through 7+ design iterations, assembling, calibrating and testing products across batches totalling 600+ units.
-- [Machine vision for the production floor](https://samzhang.pages.dev/projects/custom-plate-validator/): Sam defined requirements and turned an existing algorithm into an offline Windows tool. Operators use it to find and measure features too small to reproduce on a 3D printer build plate, then preview the corrected file. He tested inspection logic against 100+ accepted patterns and kept 18 images for regression testing.
+- [Machine vision for the production floor](https://samzhang.pages.dev/projects/custom-plate-validator/): Sam defined requirements and turned Justin Lam’s inspection algorithm into an offline Windows tool. Operators use it to find and measure features too small to reproduce on a 3D printer build plate, then preview the corrected file. He tested inspection logic against 100+ accepted patterns and kept 18 images for regression testing.
 - [Halving wing-sail installation time](https://samzhang.pages.dev/projects/sailbot-encoder-coupling/): Sam led four design iterations and two reviews for UBC Sailbot. By moving a pin to the encoder, he let the crew connect the sail as they lowered the mast, without drilling into carbon fibre.
 - [The business case for 80,000 wheels a year](https://samzhang.pages.dev/projects/a380-wheel-and-die/): Ask Sam why he budgeted 26.16 seconds of cooling for a wheel that cooled in 5.64. His ANSYS simulation showed that the rest of the casting kept the die occupied. The cost model he built for his UBC team projected about CA$171,000 in annual savings from high-pressure die casting over the next-best option, subject to production trials.
 
 ## Automation, robotics and software
 
-- [PLC control and test analysis](https://samzhang.pages.dev/projects/pneumatic-control/): All six moves of a pneumatic cylinder controlled by a CLICK PLC met the ±5 mm tolerance. Sam calculated a mean absolute error of 2.33 mm and proposed a test to compare positioning accuracy and speed.
-- [Robot troubleshooting](https://samzhang.pages.dev/projects/robotic-arm-analysis/): Sam compared RoboDK targets with video to identify why a Kinova arm missed two pickups. The first needed a height correction. The second needed better part placement.
+- [PLC control and test analysis](https://samzhang.pages.dev/projects/pneumatic-control/): All six moves of a pneumatic cylinder controlled by a CLICK PLC met the ±5 mm tolerance. Sam calculated a mean absolute error of 2.33 mm and proposed varying valve pulse duration with position error, with separate settings for extension and retraction.
+- [Robot programming and testing](https://samzhang.pages.dev/projects/robotic-arm-analysis/): Sam programmed a simulated spray path over a curved panel in RoboDK. For a team pick-and-place task, he compared exported Python programs with Kinova Gen3 Lite trial footage to identify a pickup height error and a part placement problem.
 - [Local AI for engineering files](https://samzhang.pages.dev/projects/local-ai-file-organisation/): Sam used Llama to organise documents by project and Qwen to make assembly photos searchable by the components they show.
 - [OpenReader](https://samzhang.pages.dev/projects/openreader/): He built an Android reader with offline narration and bookmarks that survive changes to chapter boundaries and page layout.
 - [Thyme-Me](https://samzhang.pages.dev/projects/thyme-me/): He used SQLite to recover interrupted study sessions without counting the same time twice.
@@ -47,7 +48,7 @@ Sam is at his best when a team knows what’s going wrong and needs someone to t
 
 ## Optional
 
-- [All 15 portfolio projects](https://samzhang.pages.dev/projects/)
+- [All 16 portfolio projects](https://samzhang.pages.dev/projects/)
 - [Why Sam chose manufacturing engineering](https://samzhang.pages.dev/about/)
 - [Portfolio homepage](https://samzhang.pages.dev/)
 - [GitHub profile](https://github.com/samzhangubc)

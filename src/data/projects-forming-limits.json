@@ -68,6 +68,12 @@
       "bullet": false
     },
     {
+      "type": "NORMAL_TEXT",
+      "text": "I found it useful to look at those two points on the panel as well as on the forming-limit plot. A score of eight out of ten told us how many locations passed. Seeing both failures beside the fixed flange told us which part of the tooling was worth changing.",
+      "html": "I found it useful to look at those two points on the panel as well as on the forming-limit plot. A score of eight out of ten told us how many locations passed. Seeing both failures beside the fixed flange told us which part of the tooling was worth changing.",
+      "bullet": false
+    },
+    {
       "type": "HEADING_1",
       "text": "Why I’d change the die next",
       "html": "Why I’d change the die next",

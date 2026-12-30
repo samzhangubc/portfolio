@@ -1,0 +1,71 @@
+{
+  "name": "Batch quality control",
+  "blocks": [
+    {
+      "type": "NORMAL_TEXT",
+      "text": "EMBER PROTOTYPES   /   MANUFACTURING ENGINEERING CO-OP",
+      "html": "<strong>EMBER PROTOTYPES   /   MANUFACTURING ENGINEERING CO-OP\n</strong>",
+      "bullet": false
+    },
+    {
+      "type": "TITLE",
+      "text": "How an extra step increased batch output",
+      "html": "How an extra step increased batch output",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "At Ember Prototypes, I found that we could get more parts through inspection in a day by adding an operation to every single one. The reason had a lot to do with how we made them in batches.",
+      "html": "At Ember Prototypes, I found that we could get more parts through inspection in a day by adding an operation to every single one. The reason had a lot to do with how we made them in batches.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Which operation should hold the tolerance?",
+      "html": "Which operation should hold the tolerance?",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "One dimension on a 3D-printed part had to be held to a tighter tolerance than the printer could reliably achieve. It was also the most common reason the part failed inspection. By the time we caught it, we’d already spent time making a part that needed more work.",
+      "html": "One dimension on a 3D-printed part had to be held to a tighter tolerance than the printer could reliably achieve. It was also the most common reason the part failed inspection. By the time we caught it, we’d already spent time making a part that needed more work.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I introduced mechanical tooling to set the critical dimension after printing. We could keep printing the parts in batches, with the printer producing the overall shape and the tool setting the one feature that needed finer control.",
+      "html": "I introduced mechanical tooling to set the critical dimension after printing. We could keep printing the parts in batches, with the printer producing the overall shape and the tool setting the one feature that needed finer control.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "What the extra step cost us",
+      "html": "What the extra step cost us",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "If I timed a single part that passed on the first try, the old process would win every time. The comparison I was interested in was how long it took us to get a full batch of parts through inspection.",
+      "html": "If I timed a single part that passed on the first try, the old process would win every time. The comparison I was interested in was how long it took us to get a full batch of parts through inspection.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "A useful starting point is to divide the time spent correcting that one fault by the total number of parts printed, including the ones that passed. That gives me the most time I can spend on each part to prevent the fault and still break even on labour, assuming I can eliminate that rework.",
+      "html": "A useful starting point is to divide the time spent correcting that one fault by the total number of parts printed, including the ones that passed. That gives me the most time I can spend on each part to prevent the fault and still break even on labour, assuming I can eliminate that rework.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "In our case, the extra operation took less time than that allowance. Across a batch, we saved more time on rework than we spent on the tooling step, which increased our production capacity.",
+      "html": "In our case, the extra operation took less time than that allowance. Across a batch, we saved more time on rework than we spent on the tooling step, which increased our production capacity.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "On another project at Ember, I had the chance to catch a manufacturing problem even earlier, while the customer’s artwork was still on screen.",
+      "html": "On another project at Ember, I had the chance to catch a manufacturing problem even earlier, <a href=\"/projects/custom-plate-validator\">while the customer’s artwork was still on screen</a>.",
+      "bullet": false
+    }
+  ]
+}

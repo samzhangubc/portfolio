@@ -3,20 +3,32 @@
   "blocks": [
     {
       "type": "NORMAL_TEXT",
-      "text": "UBC MANU 386   /   TEST ANALYSIS AND TECHNICAL REPORTING",
-      "html": "<strong>UBC MANU 386   /   TEST ANALYSIS AND TECHNICAL REPORTING\n</strong>",
+      "text": "UBC MANU 386   /   PLC PROGRAMMING AND PNEUMATIC CONTROL",
+      "html": "UBC MANU 386   /   PLC PROGRAMMING AND PNEUMATIC CONTROL",
       "bullet": false
     },
     {
       "type": "TITLE",
-      "text": "How accurately could we position a pneumatic cylinder?",
-      "html": "How accurately could we position a pneumatic cylinder?",
+      "text": "Positioning a pneumatic cylinder with on/off valves",
+      "html": "Positioning a pneumatic cylinder with on/off valves",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Our task was to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. I was responsible for organising the test results and writing the technical report. When I compared the six recorded moves, all of them met the tolerance, with a mean absolute error of 2.33 mm.",
-      "html": "Our task was to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. I was responsible for organising the test results and writing the technical report. When I compared the six recorded moves, all of them met the tolerance, with a mean absolute error of 2.33 mm.",
+      "text": "Our task was to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. I wanted to see how much of what I’d learned about PID control I could use when the only commands available to me were to open a valve or close it.",
+      "html": "Our task was to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. I wanted to see how much of what I’d learned about PID control I could use when the only commands available to me were to open a valve or close it.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "What we programmed and tested",
+      "html": "What we programmed and tested",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "We programmed the PLC to compare the measured position with the target, pulse the appropriate valve and check again. I was responsible for organising the test results and writing the technical report. When I compared the six recorded moves, all of them met the tolerance, with a mean absolute error of 2.33 mm.",
+      "html": "We programmed the PLC to compare the measured position with the target, pulse the appropriate valve and check again. I was responsible for organising the test results and writing the technical report. When I compared the six recorded moves, all of them met the tolerance, with a mean absolute error of 2.33 mm.",
       "bullet": false
     },
     {
@@ -122,20 +134,50 @@
     },
     {
       "type": "HEADING_1",
-      "text": "How I’d compare the two approaches",
-      "html": "How I’d compare the two approaches",
+      "text": "Borrowing the proportional part of PID",
+      "html": "Borrowing the proportional part of PID",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I’d start by repeating both pulse settings over the same distances in each direction and recording the time, final error and number of corrections. Because the cylinder travelled farther on extension, I’d tune the two directions separately and try progressively shorter pulses as the piston approached the target.",
-      "html": "I’d start by repeating both pulse settings over the same distances in each direction and recording the time, final error and number of corrections. Because the cylinder travelled farther on extension, I’d tune the two directions separately and try progressively shorter pulses as the piston approached the target.",
+      "text": "What interested me was the idea of making a smaller correction as the piston got closer to the target. I couldn’t tell the valve to open halfway, but I could change how long it stayed open. That gave me a way to express a proportional correction in ladder logic.",
+      "html": "What interested me was the idea of making a smaller correction as the piston got closer to the target. I couldn’t tell the valve to open halfway, but I could change how long it stayed open. That gave me a way to express a proportional correction in ladder logic.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "That leaves one awkward case. If the pulse is too short to move the piston, the controller can keep asking for a correction that never happens. I proposed a second, wider band around the target. Inside that band, a larger pulse could move the piston away so it could approach again from the opposite direction. I’d want to see whether the gain in accuracy justified that extra travel.",
-      "html": "That leaves one awkward case. If the pulse is too short to move the piston, the controller can keep asking for a correction that never happens. I proposed a second, wider band around the target. Inside that band, a larger pulse could move the piston away so it could approach again from the opposite direction. I’d want to see whether the gain in accuracy justified that extra travel.",
+      "text": "In the version we tested, the sign of the error selected the valve and a timer set a fixed pulse length. My next step would be to use the size of the error to set the timer. With plenty of travel left, I’d give the valve a longer pulse. Close to the target, I’d shorten it, wait for the piston to settle and read the sensor again.",
+      "html": "In the version we tested, the sign of the error selected the valve and a timer set a fixed pulse length. My next step would be to use the <strong>size of the error to set the timer</strong>. With plenty of travel left, I’d give the valve a longer pulse. Close to the target, I’d shorten it, wait for the piston to settle and read the sensor again.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I’d use different settings for each direction. At the same pressure and pulse length, the piston had travelled 13 mm one way and 8 mm the other. Even with the same error on the display, the cylinder needed a different command depending on which way it was moving.",
+      "html": "I’d use different settings for each direction. At the same pressure and pulse length, the piston had travelled 13 mm one way and 8 mm the other. Even with the same error on the display, the cylinder needed a different command depending on which way it was moving.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "How small a correction can the cylinder make?",
+      "html": "How small a correction can the cylinder make?",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "There’s a limit to how far I can take that idea. If a pulse is too short to move the piston, the controller can keep asking for a correction that never happens. I’d measure the shortest pulse that reliably moves the rod in each direction before setting the lower limit on the timers.",
+      "html": "There’s a limit to how far I can take that idea. If a pulse is too short to move the piston, the controller can keep asking for a correction that never happens. I’d measure the shortest pulse that reliably moves the rod in each direction before setting the lower limit on the timers.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I also proposed a second, wider band around the target. If the smallest reliable step would take the piston past the acceptable range, a larger pulse could move it away so it could approach again from the opposite direction. I’d want to see whether the gain in accuracy justified that extra travel.",
+      "html": "I also proposed a second, wider band around the target. If the smallest reliable step would take the piston past the acceptable range, a larger pulse could move it away so it could approach again from the opposite direction. I’d want to see whether the gain in accuracy justified that extra travel.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I’d compare the 25 ms and 15 ms settings with the variable pulses over the same distances in both directions. I’d record the time, final error and number of corrections for each move, then repeat the tests with a tighter tolerance to see when the smaller steps actually helped.",
+      "html": "I’d compare the 25 ms and 15 ms settings with the variable pulses over the same distances in both directions. I’d record the time, final error and number of corrections for each move, then repeat the tests with a tighter tolerance to see when the smaller steps actually helped.",
       "bullet": false
     }
   ]

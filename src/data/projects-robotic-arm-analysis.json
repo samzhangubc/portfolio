@@ -1,22 +1,64 @@
 {
-  "name": "Robotic arm motion analysis",
+  "name": "Robot programming and motion analysis",
   "blocks": [
     {
       "type": "NORMAL_TEXT",
-      "text": "UBC MANU 386   /   ROBOT MOTION ANALYSIS AND TECHNICAL REPORTING",
-      "html": "<strong>UBC MANU 386   /   ROBOT MOTION ANALYSIS AND TECHNICAL REPORTING\n</strong>",
+      "text": "UBC MANU 386   /   ROBOT PROGRAMMING AND TESTING",
+      "html": "UBC MANU 386   /   ROBOT PROGRAMMING AND TESTING",
       "bullet": false
     },
     {
       "type": "TITLE",
-      "text": "Why a robot completed its path empty-handed",
-      "html": "Why a robot completed its path empty-handed",
+      "text": "Programming robot motion in RoboDK",
+      "html": "Programming robot motion in RoboDK",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Our Kinova Gen3 Lite travelled all the way to the box and opened its gripper, even though the little 3D-printed boat it was supposed to carry was still on the bench. While putting together our lab report, I compared the recordings with the targets in RoboDK to work out why two pickups had failed.",
-      "html": "Our Kinova Gen3 Lite travelled all the way to the box and opened its gripper, even though the little 3D-printed boat it was supposed to carry was still on the bench. While putting together our lab report, I compared the recordings with the targets in RoboDK to work out why two pickups had failed.",
+      "text": "I used RoboDK for two quite different tasks. I programmed a simulated spray gun to follow a curved panel, then worked with my team to pick up a 3D-printed boat and place it in a box with a Kinova Gen3 Lite.",
+      "html": "I used RoboDK for two quite different tasks. I programmed a simulated spray gun to follow a curved panel, then worked with my team to pick up a 3D-printed boat and place it in a box with a Kinova Gen3 Lite.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Following a curved surface",
+      "html": "Following a curved surface",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "For the spray exercise, I set up the reference frame for the panel and defined the targets relative to it. Each target had to specify where the nozzle should be and which way it should point. As the surface curved away from the robot, I had to change the orientation of the spray gun to follow it.",
+      "html": "For the spray exercise, I set up the reference frame for the panel and defined the targets relative to it. Each target had to specify where the nozzle should be and which way it should point. As the surface curved away from the robot, I had to change the orientation of the spray gun to follow it.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I split the path into subprograms and switched the spray on and off in the program. That let me run a pass in simulation and check where the gun started spraying, how it followed the panel and whether it stopped spraying before moving to the next pass.",
+      "html": "I split the path into subprograms and switched the spray on and off in the program. That let me run a pass in simulation and check where the gun started spraying, how it followed the panel and whether it stopped spraying before moving to the next pass.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "From RoboDK to the Kinova arm",
+      "html": "From RoboDK to the Kinova arm",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "On the physical robot, the point we cared about was between the gripper fingers, some distance from the robot’s mounting flange. We had to account for that offset and the height of the support under the boat when setting the pickup position.",
+      "html": "On the physical robot, the point we cared about was between the gripper fingers, some distance from the robot’s mounting flange. We had to account for that offset and the height of the support under the boat when setting the pickup position.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Our team used five targets and eight linear moves (MoveL). We approached the boat vertically, closed the gripper and lifted clear of the support before travelling across the bench. We used the Kinova post-processor to turn the RoboDK program into Python for the arm.",
+      "html": "Our team used five targets and eight linear moves (<code>MoveL</code>). We approached the boat vertically, closed the gripper and lifted clear of the support before travelling across the bench. We used the Kinova post-processor to turn the RoboDK program into Python for the arm.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I compared two versions of the exported program with footage from three trials. In the first video, our Kinova Gen3 Lite travelled all the way to the box and opened its gripper, even though the little 3D-printed boat it was supposed to carry was still on the bench.",
+      "html": "I compared two versions of the exported program with footage from three trials. In the first video, our Kinova Gen3 Lite travelled all the way to the box and opened its gripper, even though the little 3D-printed boat it was supposed to carry was still on the bench.",
       "bullet": false
     },
     {

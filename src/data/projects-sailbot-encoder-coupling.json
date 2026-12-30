@@ -83,6 +83,18 @@
       "bullet": false
     },
     {
+      "type": "HEADING_1",
+      "text": "Designing for assembly at launch",
+      "html": "Designing for assembly at launch",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "On a bench I could see both halves of the coupling and line them up by hand. On the boat, the crew could lower the mast and turn it a little. Those were the two movements I had to work with. Moving the pin let us use those same movements to make the connection.",
+      "html": "On a bench I could see both halves of the coupling and line them up by hand. On the boat, the crew could lower the mast and turn it a little. Those were the two movements I had to work with. Moving the pin let us use those same movements to make the connection.",
+      "bullet": false
+    },
+    {
       "type": "images",
       "images": [
         "/project-images/sailbot-encoder-coupling-6.jpg"

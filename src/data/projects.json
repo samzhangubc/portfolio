@@ -15,6 +15,44 @@
     },
     {
       "type": "HEADING_2",
+      "text": "How an extra step increased batch output",
+      "html": "<a href=\"/projects/batch-quality-control\">How an extra step increased batch output</a>",
+      "bullet": false,
+      "href": "/projects/batch-quality-control"
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "A printed part kept failing inspection at the same dimension. At Ember Prototypes, I introduced mechanical tooling to set it after printing. We saved more time on rework across the batch than we spent on the extra operation.",
+      "html": "A printed part kept failing inspection at the same dimension. At Ember Prototypes, I introduced mechanical tooling to set it after printing. We saved more time on rework across the batch than we spent on the extra operation.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Process improvement, mechanical tooling, quality control",
+      "html": "Process improvement, mechanical tooling, quality control",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Checking artwork for custom PEI build plates",
+      "html": "<a href=\"/projects/custom-plate-validator\">Checking artwork for custom PEI build plates</a>",
+      "bullet": false,
+      "href": "/projects/custom-plate-validator"
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "At Ember Prototypes, I built an offline Windows application around Justin Lam’s inspection algorithm. Operators can measure fine details at the customer’s requested size, preview where the pattern might peel and check the final artwork before production.",
+      "html": "At Ember Prototypes, I built an offline Windows application around Justin Lam’s inspection algorithm. Operators can measure fine details at the customer’s requested size, preview where the pattern might peel and check the final artwork before production.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "OpenCV, machine vision, production tooling",
+      "html": "OpenCV, machine vision, production tooling",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
       "text": "Halving wing-sail installation time",
       "html": "<a href=\"/projects/sailbot-encoder-coupling\">Halving wing-sail installation time</a>",
       "href": "/projects/sailbot-encoder-coupling",
@@ -47,27 +85,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "ANSYS Mechanical, Fluent, cost modelling",
-      "html": "<em>ANSYS Mechanical, Fluent, cost modelling\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Checking build plate artwork at production size",
-      "html": "<a href=\"/projects/custom-plate-validator\">Checking build plate artwork at production size</a>",
-      "href": "/projects/custom-plate-validator",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "At Ember Prototypes, I turned an existing inspection algorithm into an offline application. Operators can now check line widths and gaps at the requested size, correct the artwork and preview the file they’ll send to production.",
-      "html": "At Ember Prototypes, I turned an existing inspection algorithm into an offline application. Operators can now check line widths and gaps at the requested size, correct the artwork and preview the file they’ll send to production.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Computer vision, inspection, Windows",
-      "html": "<em>Computer vision, inspection, Windows\n</em>",
+      "text": "DFMA, ANSYS Mechanical and Fluent, cost modelling",
+      "html": "DFMA, ANSYS Mechanical and Fluent, cost modelling",
       "bullet": false
     },
     {
@@ -79,14 +98,33 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Our pneumatic cylinder finished all six moves within tolerance. I analysed the endpoint measurements and looked at why a change in pulse duration alone couldn’t tell us whether we’d improved accuracy.",
-      "html": "Our pneumatic cylinder finished all six moves within tolerance. I analysed the endpoint measurements and looked at why a change in pulse duration alone couldn’t tell us whether we’d improved accuracy.",
+      "text": "All six moves met the ±5 mm tolerance. I looked at how to apply proportional control with two on/off valves when a 25 ms pulse moved the piston 13 mm in one direction and just 8 mm in the other.",
+      "html": "All six moves met the ±5 mm tolerance. I looked at how to apply proportional control with two on/off valves when a 25 ms pulse moved the piston 13 mm in one direction and just 8 mm in the other.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "CLICK PLC, ladder logic, test analysis",
-      "html": "<em>CLICK PLC, ladder logic, test analysis\n</em>",
+      "text": "CLICK PLC, ladder logic, feedback control",
+      "html": "CLICK PLC, ladder logic, feedback control",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_2",
+      "text": "Programming robot motion in RoboDK",
+      "html": "<a href=\"/projects/robotic-arm-analysis\">Programming robot motion in RoboDK</a>",
+      "bullet": false,
+      "href": "/projects/robotic-arm-analysis"
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I programmed a simulated spray gun to follow a curved panel. On a Kinova Gen3 Lite, I compared our team’s exported Python programs with three recorded pick-and-place trials to check how the arm moved on the bench.",
+      "html": "I programmed a simulated spray gun to follow a curved panel. On a Kinova Gen3 Lite, I compared our team’s exported Python programs with three recorded pick-and-place trials to check how the arm moved on the bench.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "RoboDK, robot programming, Kinova Gen3 Lite",
+      "html": "RoboDK, robot programming, Kinova Gen3 Lite",
       "bullet": false
     },
     {
@@ -106,25 +144,6 @@
       "type": "NORMAL_TEXT",
       "text": "Sheet metal forming, material selection, simulation",
       "html": "<em>Sheet metal forming, material selection, simulation\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Why a robot completed its path empty-handed",
-      "html": "<a href=\"/projects/robotic-arm-analysis\">Why a robot completed its path empty-handed</a>",
-      "href": "/projects/robotic-arm-analysis",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I compared our robot’s programmed targets with video of three pickup attempts. Two different problems caused the first two attempts to fail, and the final recording let me estimate how fast the arm moved the part.",
-      "html": "I compared our robot’s programmed targets with video of three pickup attempts. Two different problems caused the first two attempts to fail, and the final recording let me estimate how fast the arm moved the part.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "RoboDK, motion analysis, testing",
-      "html": "<em>RoboDK, motion analysis, testing\n</em>",
       "bullet": false
     },
     {
