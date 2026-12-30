@@ -14,17 +14,24 @@ const otherSkills = skills.slice(3);
   <header class="portfolio-copy">
     <p class="eyebrow"><strong>SAM ZHANG &nbsp; / &nbsp; VANCOUVER, BC</strong></p>
     <h1>{cv.title}</h1>
-    <p class="intro">{cv.intro}</p>
     <div class="actions">
       <a class="btn btn-primary" href="/Sam_Zhang_Resume.pdf" download>Download résumé (PDF)</a>
       <a class="btn btn-outline" href="/contact/">Get in touch</a>
     </div>
   </header>
   <nav class="jump" aria-label="On this page">
-    {cv.sections.map(s => <a href={'#' + s.id}>{s.label}</a>)}
     <a href="#education">Education</a>
+    {cv.sections.map(s => <a href={'#' + s.id}>{s.label}</a>)}
     <a href="#skills">Skills</a>
   </nav>
+  <section aria-labelledby="education">
+    <h2 id="education">Education and certification</h2>
+    <div class="time-line-container">
+      <TimeLine name={education.school} position={education.degree} dates={education.dates}
+        paragraphs={[education.awards]} />
+      <TimeLine name={education.certification} position="The Council for Six Sigma Certification" dates="May 2026" paragraphs={[]} />
+    </div>
+  </section>
   {cv.sections.map(section => (
     <section aria-labelledby={section.id}>
       <h2 id={section.id}>{section.title}</h2>
@@ -41,14 +48,6 @@ const otherSkills = skills.slice(3);
       )}
     </section>
   ))}
-  <section aria-labelledby="education">
-    <h2 id="education">Education and certification</h2>
-    <div class="time-line-container">
-      <TimeLine name={education.school} position={education.degree} dates={education.dates}
-        paragraphs={[education.awards]} />
-      <TimeLine name={education.certification} position="The Council for Six Sigma Certification" dates="May 2026" paragraphs={[]} />
-    </div>
-  </section>
   <section aria-labelledby="skills">
     <h2 id="skills">Technical skills</h2>
     <dl>
@@ -73,7 +72,6 @@ const otherSkills = skills.slice(3);
   </div>
 </BaseLayout>
 <style>
-  header.portfolio-copy .intro { max-width: 68ch; font-size: 1.1rem; line-height: 1.6; }
   .actions, .jump, .links { display: flex; flex-wrap: wrap; align-items: center; }
   .actions { margin-block: 1.4rem 2rem; gap: .75rem; }
   .portfolio-copy .actions a { text-decoration: none; }
