@@ -9,8 +9,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Kia Ora, I’m Sam Zhang. I’m a Manufacturing Engineering student at the University of British Columbia in Vancouver. I’m originally from China and grew up mostly in New Zealand, where I went to high school. I speak English and Mandarin, and I’m always happy to chat with students about studying engineering at UBC.",
-      "html": "Kia Ora, I’m Sam Zhang. I’m a Manufacturing Engineering student at the University of British Columbia in Vancouver. I’m originally from China and grew up mostly in New Zealand, where I went to high school. I speak English and Mandarin, and I’m always happy to <a href=\"/contact/\">chat with students</a> about studying engineering at UBC.",
+      "text": "Kia Ora, I’m Sam Zhang. I’m a Manufacturing Engineering student at the University of British Columbia in Vancouver. I’m originally from China and grew up mostly in New Zealand, where I stayed through high school before moving to Vancouver for university. I speak English and Mandarin, and I’m always happy to chat with students about studying engineering at UBC.",
+      "html": "Kia Ora, I’m Sam Zhang. I’m a Manufacturing Engineering student at the University of British Columbia in Vancouver. I’m originally from China and grew up mostly in New Zealand, where I stayed through high school before moving to Vancouver for university. I speak English and Mandarin, and I’m always happy to <a href=\"/contact/\">chat with students</a> about studying engineering at UBC.",
       "bullet": false,
       "href": "/contact/"
     },
