@@ -2,7 +2,7 @@
 
 > At Ember Prototypes, Sam Zhang eliminated a recurring defect that affected roughly 30% of units. At UBC Sailbot, he cut wing-sail installation time by 50% without sacrificing encoder resolution. He can design the hardware, build the inspection software and make the business case for production.
 
-**Available for a co-op of 4–8 months starting in May 2027.** Sam studies Manufacturing Engineering at the University of British Columbia (UBC) and will have fourth-year standing by May 2027. He expects to graduate in May 2029. He’s based in Vancouver, open to relocation and fluent in English and Mandarin Chinese.
+**Available for a 4-8 month co-op starting in May 2027.** Sam studies Manufacturing Engineering at the University of British Columbia (UBC) and will have fourth-year standing by May 2027. He expects to graduate in May 2029. He’s based in Vancouver, open to relocation and fluent in English and Mandarin Chinese.
 
 Sam is at his best when a team knows what’s going wrong and needs someone to take ownership of the fix. He’s a strong fit for roles in manufacturing engineering, mechanical design, industrial automation, quality, continuous improvement and technical product development.
 
@@ -24,7 +24,7 @@ Sam is at his best when a team knows what’s going wrong and needs someone to t
 
 ## Automation, robotics and software
 
-- [PLC control and test analysis](https://samzhang.pages.dev/projects/pneumatic-control/): All six moves of a pneumatic cylinder controlled by a CLICK PLC met the ±5 mm tolerance. Sam calculated a mean absolute error of 2.33 mm and proposed varying valve pulse duration with position error, with separate settings for extension and retraction.
+- [PLC control and test analysis](https://samzhang.pages.dev/projects/pneumatic-control/): All six moves of a pneumatic cylinder controlled by a CLICK PLC met the ±5 mm tolerance. Sam calculated a mean absolute error of 2.33 mm for the fixed pulses. His team then tested variable pulses and added a second deadband to handle stalls near the target.
 - [Robot programming and testing](https://samzhang.pages.dev/projects/robotic-arm-analysis/): Sam programmed a simulated spray path over a curved panel in RoboDK. For a team pick-and-place task, he compared exported Python programs with Kinova Gen3 Lite trial footage to identify a pickup height error and a part placement problem.
 - [Local AI for engineering files](https://samzhang.pages.dev/projects/local-ai-file-organisation/): Sam used Llama to organise documents by project and Qwen to make assembly photos searchable by the components they show.
 - [OpenReader](https://samzhang.pages.dev/projects/openreader/): He built an Android reader with offline narration and bookmarks that survive changes to chapter boundaries and page layout.

@@ -15,8 +15,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "We had to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. All six recorded moves passed. What interested me was how to make a smaller correction near the target when I couldn’t open a valve partway.",
-      "html": "We had to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. All six recorded moves passed. What interested me was how to make a smaller correction near the target when I couldn’t open a valve partway.",
+      "text": "We had to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. All six moves we recorded with fixed 25 ms pulses met the tolerance. What interested me was how to make a smaller correction near the target when I couldn’t open a valve partway.",
+      "html": "We had to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. All six moves we recorded with fixed 25 ms pulses met the tolerance. What interested me was how to make a smaller correction near the target when I couldn’t open a valve partway.",
       "bullet": false
     },
     {
@@ -135,8 +135,8 @@
     },
     {
       "type": "HEADING_1",
-      "text": "How I’d adapt proportional control to an on/off valve",
-      "html": "How I’d adapt proportional control to an on/off valve",
+      "text": "Adapting proportional control to on/off valves",
+      "html": "Adapting proportional control to on/off valves",
       "bullet": false
     },
     {
@@ -147,38 +147,38 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "In the version we tested, the sign of the error selected the valve and a timer set a fixed pulse length. My next step would be to use the size of the error to set the timer. With plenty of travel left, I’d give the valve a longer pulse. Close to the target, I’d shorten it, wait for the piston to settle and read the sensor again.",
-      "html": "In the version we tested, the sign of the error selected the valve and a timer set a fixed pulse length. My next step would be to use the <strong>size of the error to set the timer</strong>. With plenty of travel left, I’d give the valve a longer pulse. Close to the target, I’d shorten it, wait for the piston to settle and read the sensor again.",
+      "text": "I proposed using the size of the position error to set the pulse duration. We tried longer pulses when the piston was far from the target and shorter ones as it approached. That gave us a way to vary the size of a correction even though the valve itself had only two states.",
+      "html": "I proposed using the size of the position error to set the pulse duration. We tried longer pulses when the piston was far from the target and shorter ones as it approached. That gave us a way to vary the size of a correction even though the valve itself had only two states.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I’d use different settings for each direction. At the same pressure and pulse length, the piston had travelled 13 mm one way and 8 mm the other. Even with the same error on the display, the cylinder needed a different command depending on which way it was moving.",
-      "html": "I’d use different settings for each direction. At the same pressure and pulse length, the piston had travelled 13 mm one way and 8 mm the other. Even with the same error on the display, the cylinder needed a different command depending on which way it was moving.",
+      "text": "I wanted to tune extension and retraction separately. At the same pressure and pulse length, the rod had travelled 13 mm one way and 8 mm the other. The same position error called for a different pulse depending on the direction of travel.",
+      "html": "I wanted to tune extension and retraction separately. At the same pressure and pulse length, the rod had travelled 13 mm one way and 8 mm the other. The same position error called for a different pulse depending on the direction of travel.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "How small a correction can the cylinder make?",
-      "html": "How small a correction can the cylinder make?",
+      "text": "When the pulse was too short to move the piston",
+      "html": "When the pulse was too short to move the piston",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "There’s a limit to how far I can take that idea. If a pulse is too short to move the piston, the controller can keep asking for a correction that never happens. I’d measure the shortest pulse that reliably moves the rod in each direction before setting the lower limit on the timers.",
-      "html": "There’s a limit to how far I can take that idea. If a pulse is too short to move the piston, the controller can keep asking for a correction that never happens. I’d measure the shortest pulse that reliably moves the rod in each direction before setting the lower limit on the timers.",
+      "text": "We found that the piston could stop just outside the ±5 mm tolerance. The PLC was still calling for a correction, but the error was now so small that the resulting pulse couldn’t move the rod. Each time the PLC checked the position, it saw the same error and issued the same ineffective command.",
+      "html": "We found that the piston could stop just outside the ±5 mm tolerance. The PLC was still calling for a correction, but the error was now so small that the resulting pulse couldn’t move the rod. Each time the PLC checked the position, it saw the same error and issued the same ineffective command.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I also proposed a second, wider band around the target. If the smallest reliable step would take the piston past the acceptable range, a larger pulse could move it away so it could approach again from the opposite direction. I’d want to see whether the gain in accuracy justified that extra travel.",
-      "html": "I also proposed a second, wider band around the target. If the smallest reliable step would take the piston past the acceptable range, a larger pulse could move it away so it could approach again from the opposite direction. I’d want to see whether the gain in accuracy justified that extra travel.",
+      "text": "We added a second deadband around the original one. If the piston settled in this outer band, the controller triggered a fresh approach. We kept the original ±5 mm acceptance criterion, so a stalled piston outside it still needed a correction.",
+      "html": "We added a second deadband around the original one. If the piston settled in this outer band, the controller triggered a fresh approach. We kept the original ±5 mm acceptance criterion, so a stalled piston outside it still needed a correction.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I’d compare the 25 ms and 15 ms settings with the variable pulses over the same distances in both directions. I’d record the time, final error and number of corrections for each move, then repeat the tests with a tighter tolerance to see when the smaller steps actually helped.",
-      "html": "I’d compare the 25 ms and 15 ms settings with the variable pulses over the same distances in both directions. I’d record the time, final error and number of corrections for each move, then repeat the tests with a tighter tolerance to see when the smaller steps actually helped.",
+      "text": "The six recorded endpoints describe the fixed 25 ms trials. To measure the effect of the new logic, I’d repeat the same moves in both directions and compare settling time, final error and the number of corrections.",
+      "html": "The six recorded endpoints describe the fixed 25 ms trials. To measure the effect of the new logic, I’d repeat the same moves in both directions and compare settling time, final error and the number of corrections.",
       "bullet": false
     }
   ]

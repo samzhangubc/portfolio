@@ -3,27 +3,52 @@
   "blocks": [
     {
       "type": "TITLE",
+      "text": "About me",
+      "html": "About me",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Kia Ora, I’m Sam Zhang. I’m a Manufacturing Engineering student at the University of British Columbia in Vancouver. I’m originally from China and grew up mostly in New Zealand, where I went to high school. I speak English and Mandarin, and I’m always happy to chat with students about studying engineering at UBC.",
+      "html": "Kia Ora, I’m Sam Zhang. I’m a Manufacturing Engineering student at the University of British Columbia in Vancouver. I’m originally from China and grew up mostly in New Zealand, where I went to high school. I speak English and Mandarin, and I’m always happy to <a href=\"/contact/\">chat with students</a> about studying engineering at UBC.",
+      "bullet": false,
+      "href": "/contact/"
+    },
+    {
+      "type": "HEADING_1",
       "text": "Why I chose manufacturing engineering",
       "html": "Why I chose manufacturing engineering",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "One of the reasons I chose engineering was the idea that we could use our understanding of the world to make everyday life a little easier. What interests me even more is what happens once we’ve worked out how to make something useful. How do we make it affordable for the people who need it?",
-      "html": "One of the reasons I chose engineering was the idea that we could use our understanding of the world to make everyday life a little easier. What interests me even more is what happens once we’ve worked out how to make something useful. How do we make it affordable for the people who need it?",
+      "text": "One of the reasons I chose engineering was the idea that we could use our understanding of the world to make everyday life a little easier. I’ve always found it fascinating how much of what we consider a reasonable standard of living depends on problems that someone, at some point, took the time to solve.",
+      "html": "One of the reasons I chose engineering was the idea that we could use our understanding of the world to make everyday life a little easier. I’ve always found it fascinating how much of what we consider a reasonable standard of living depends on problems that someone, at some point, took the time to solve.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I think there’s just as much engineering merit in figuring that out as there is in developing the product in the first place. That’s what drew me to Manufacturing Engineering at UBC.",
-      "html": "I think there’s just as much engineering merit in figuring that out as there is in developing the product in the first place. That’s what drew me to Manufacturing Engineering at UBC.",
+      "text": "What interests me even more is how we can extend the benefits of those solutions to as many people as possible. A better product does little for someone who needs it but can’t afford it. I think there’s just as much engineering merit in figuring out how to make it widely accessible as there is in developing it in the first place.",
+      "html": "What interests me even more is how we can extend the benefits of those solutions to as many people as possible. A better product does little for someone who needs it but can’t afford it. I think there’s just as much engineering merit in figuring out how to make it widely accessible as there is in developing it in the first place.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I particularly enjoyed our RC car project for that reason. Once we had a wheel we could cast, we still had to work out how long the die would be occupied, whether the machine shop could keep up and what each finished wheel would cost. At 80,000 wheels a year, those questions had a considerable influence on the design.",
-      "html": "I particularly enjoyed our <a href=\"/projects/a380-wheel-and-die\">RC car project</a> for that reason. Once we had a wheel we could cast, we still had to work out how long the die would be occupied, whether the machine shop could keep up and what each finished wheel would cost. At 80,000 wheels a year, those questions had a considerable influence on the design.",
-      "href": "/projects/a380-wheel-and-die",
+      "text": "When our team designed a wheel for an RC car, I got a sense of what it takes to make a design affordable at scale. We had a wheel we could cast, but could we make 80,000 a year? I had to work out how soon we could open the die, whether the machine shop could keep up and how much each finished wheel would cost. At that volume, saving even one second of machining time per wheel would free up more than 22 hours a year.",
+      "html": "When our team designed <a href=\"/projects/a380-wheel-and-die\">a wheel for an RC car</a>, I got a sense of what it takes to make a design affordable at scale. We had a wheel we could cast, but could we make 80,000 a year? I had to work out how soon we could open the die, whether the machine shop could keep up and how much each finished wheel would cost. At that volume, saving even one second of machining time per wheel would free up more than 22 hours a year.",
+      "bullet": false,
+      "href": "/projects/a380-wheel-and-die"
+    },
+    {
+      "type": "HEADING_1",
+      "text": "I suppose I’m something of an industrial optimist. I’d quite like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
+      "html": "I suppose I’m something of an industrial optimist. I’d quite like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I suppose I’m something of an industrial optimist. I’d quite like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
+      "html": "I suppose I’m something of an industrial optimist. I’d quite like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
       "bullet": false
     },
     {
@@ -34,41 +59,34 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I started writing software largely because I wanted to learn how. During my co-op at Ember Prototypes, I found a particularly good reason to keep going. We already had a way of checking build plate artwork, but there were several steps between identifying a problem and giving an operator a file they could confidently send to production.",
-      "html": "I started writing software largely because I wanted to learn how. During my co-op at Ember Prototypes, I found a particularly good reason to keep going. We already had a way of <a href=\"/projects/custom-plate-validator\">checking build plate artwork</a>, but there were several steps between identifying a problem and giving an operator a file they could confidently send to production.",
-      "href": "/projects/custom-plate-validator",
-      "bullet": false
+      "text": "I started writing software because I was curious about how it worked. During my co-op at Ember Prototypes, I found a practical use for it. Justin Lam had developed an algorithm to flag fine details in custom build plate artwork. I wanted to make it easy for an operator to act on those warnings.",
+      "html": "I started writing software because I was curious about how it worked. During my co-op at Ember Prototypes, I found a practical use for it. Justin Lam had developed an algorithm to flag fine details in <a href=\"/projects/custom-plate-validator\">custom build plate artwork</a>. I wanted to make it easy for an operator to act on those warnings.",
+      "bullet": false,
+      "href": "/projects/custom-plate-validator"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "An AI coding assistant made it practical for me to try several versions of a very specialised tool. What I found most interesting was deciding what a useful warning should look like. If the software tells you a line is too thin, you still need to find it, measure it and check that your correction worked. Working through that sequence taught me a great deal about writing requirements.",
-      "html": "An AI coding assistant made it practical for me to try several versions of a very specialised tool. What I found most interesting was deciding what a useful warning should look like. If the software tells you a line is too thin, you still need to find it, measure it and check that your correction worked. Working through that sequence taught me a great deal about writing requirements.",
+      "text": "If a line is too thin to reproduce, where is it? How wide is it at the size the customer ordered? Once you’ve changed the drawing, how do you know the fix worked? I built those checks into an offline Windows application. An AI coding assistant helped me try several versions quickly, and working through each step as an operator helped me decide what the software actually needed to do.",
+      "html": "If a line is too thin to reproduce, where is it? How wide is it at the size the customer ordered? Once you’ve changed the drawing, how do you know the fix worked? I built those checks into an offline Windows application. An AI coding assistant helped me try several versions quickly, and working through each step as an operator helped me decide what the software actually needed to do.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "Outside engineering",
-      "html": "Outside engineering",
+      "text": "I enjoy hiking, sailing, kayaking, badminton and cooking. I also read quite a bit about industrial history and economic development, particularly about who benefits when we get better at making things.",
+      "html": "I enjoy hiking, sailing, kayaking, badminton and cooking. I also read quite a bit about industrial history and economic development, particularly about who benefits when we get better at making things.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I read quite a bit about industrial history and economic development, particularly about who benefits when we get better at making things. Personally, I’d quite like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
-      "html": "I read quite a bit about industrial history and economic development, particularly about who benefits when we get better at making things. Personally, I’d quite like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
+      "text": "Using different equipment, garments and materials has made me appreciate how much technology and engineering can shape our everyday experiences.",
+      "html": "Using different equipment, garments and materials has made me appreciate how much technology and engineering can shape our everyday experiences.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I also enjoy hiking, sailing, kayaking, badminton and cooking. My interest in sports equipment has led me to explore how lightweight composites are made.",
-      "html": "I also enjoy hiking, sailing, kayaking, badminton and cooking. My interest in sports equipment has led me to explore how lightweight composites are made.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I’m originally from China and spent most of my life in New Zealand, where I went to high school. I now live in Vancouver, Canada. I speak English and Mandarin, and I’m always happy to chat with students about what it’s like to study engineering at UBC.",
-      "html": "I’m originally from China and spent most of my life in New Zealand, where I went to high school. I now live in Vancouver, Canada. I speak English and Mandarin, and I’m always happy to chat with students about what it’s like to study engineering at UBC.",
+      "text": "Using different kinds of equipment, garments and materials in my hobbies has made me appreciate how much technology and engineering can shape our everyday experiences.",
+      "html": "Using different kinds of equipment, garments and materials in my hobbies has made me appreciate how much technology and engineering can shape our everyday experiences.",
       "bullet": false
     }
   ]
 }
-

@@ -21,26 +21,28 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Kia Ora, I’m Sam. I’m originally from China and spent most of my life in New Zealand before moving to Canada.",
-      "html": "Kia Ora, I’m Sam. I’m originally from China and spent most of my life in New Zealand before moving to Canada.",
+      "text": "Kia Ora, I’m Sam. I’m originally from China and spent most of my life in New Zealand before moving to Vancouver to study engineering at UBC.",
+      "html": "Kia Ora, I’m Sam. I’m originally from China and spent most of my life in New Zealand before moving to Vancouver to study engineering at UBC.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I chose engineering because I wanted to make everyday life a little easier. I think it takes just as much ingenuity to make a useful product affordable as it does to invent it. That’s what drew me to manufacturing.",
-      "html": "I chose engineering because I wanted to make everyday life a little easier. I think it takes just as much ingenuity to make a useful product affordable as it does to invent it. That’s <a href=\"/about/\">what drew me to manufacturing</a>.",
-      "bullet": false
+      "text": "I chose engineering because I wanted to make everyday life a little easier. I’ve always been fascinated by how many things we take for granted today were once luxuries. Take the washing machine, for instance. Getting the first one to work was quite an engineering feat, but so was figuring out how to make one an ordinary family could afford. That second problem is what drew me to manufacturing.",
+      "html": "I chose engineering because I wanted to make everyday life a little easier. I’ve always been fascinated by how many things we take for granted today were once luxuries. Take the washing machine, for instance. Getting the first one to work was quite an engineering feat, but so was figuring out how to make one an ordinary family could afford. That second problem is <a href=\"/about/\">what drew me to manufacturing</a>.",
+      "bullet": false,
+      "href": "/about/"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "During my co-op at Ember Prototypes, I saw how much time we could spend fixing products we’d just built. The same fault showed up in roughly three out of every ten units. I tracked down the cause and introduced quality checks that stopped it from recurring.",
-      "html": "During my <a href=\"/cv/\">co-op at Ember Prototypes</a>, I saw how much time we could spend fixing products we’d just built. The same fault showed up in roughly three out of every ten units. I tracked down the cause and introduced quality checks that stopped it from recurring.",
-      "bullet": false
+      "text": "During my co-op at Ember Prototypes, I saw how much the cost of making something depends on getting it right the first time. The same fault showed up in roughly three out of every ten units we built. I tracked down the cause and introduced quality checks that stopped it from recurring. With less time spent on rework, we could build more units in the same shift.",
+      "html": "During my <a href=\"/cv/\">co-op at Ember Prototypes</a>, I saw how much the cost of making something depends on getting it right the first time. The same fault showed up in roughly three out of every ten units we built. I tracked down the cause and introduced quality checks that stopped it from recurring. With less time spent on rework, we could build more units in the same shift.",
+      "bullet": false,
+      "href": "/cv/"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I’m looking for a four- to eight-month co-op in manufacturing, mechanical design or automation starting in May 2027, and I’m open to relocating.",
-      "html": "I’m looking for a four- to eight-month co-op in manufacturing, mechanical design or automation starting in May 2027, and I’m open to relocating.",
+      "text": "I’m looking for a 4-8 month co-op in manufacturing, mechanical design or industrial automation starting in May 2027. I’m based in Vancouver and open to relocating.",
+      "html": "I’m looking for a 4-8 month co-op in manufacturing, mechanical design or industrial automation starting in May 2027. I’m based in Vancouver and open to relocating.",
       "bullet": false
     }
   ],
