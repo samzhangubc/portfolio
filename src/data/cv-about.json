@@ -47,22 +47,21 @@
     },
     {
       "type": "HEADING_1",
-      "text": "How I got into writing software",
-      "html": "How I got into writing software",
+      "text": "Building specialized software with AI",
+      "html": "Building specialized software with AI",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I started programming out of curiosity. During my co-op at Ember Prototypes, I found that I quite enjoyed writing software for people I worked with. One project involved checking artwork for custom 3D printer build plates. Justin Lam had already developed an algorithm that could flag details too fine to reproduce.",
-      "html": "I started programming out of curiosity. During my co-op at Ember Prototypes, I found that I quite enjoyed writing software for people I worked with. One project involved checking artwork for custom 3D printer build plates. Justin Lam had already developed an algorithm that could flag details too fine to reproduce.",
+      "text": "One of the biggest advantages I’ve found with AI is how much easier it is to build software for a very specific task. With an AI coding assistant, I can put together a working version, try it out and refine it much faster than I could on my own.",
+      "html": "One of the biggest advantages I’ve found with AI is how much easier it is to build software for a very specific task. With an AI coding assistant, I can put together a working version, try it out and refine it much faster than I could on my own.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I put myself in the operator’s shoes. If a drawing had hundreds of lines and one was too thin, how would I find it? How wide would it be on the finished plate? I built a Windows application that let operators locate and measure those features at the size the customer ordered, then check their edits before production. An AI coding assistant helped me try several versions quickly.",
-      "html": "I put myself in the operator’s shoes. If a drawing had hundreds of lines and one was too thin, how would I find it? How wide would it be on the finished plate? I built <a href=\"/projects/custom-plate-validator\">a Windows application</a> that let operators locate and measure those features at the size the customer ordered, then check their edits before production. An AI coding assistant helped me try several versions quickly.",
-      "bullet": false,
-      "href": "/projects/custom-plate-validator"
+      "text": "What interests me most is how that changes which tools are worth building. It might be hard to justify weeks of development for a tool that saves a few people on one production line a couple of minutes per inspection. If I can build it in a few days and they use it on every batch, the decision looks quite different.",
+      "html": "What interests me most is how that changes which tools are worth building. It might be hard to justify weeks of development for a tool that saves a few people on one production line a couple of minutes per inspection. If I can build it in a few days and they use it on every batch, the decision looks quite different.",
+      "bullet": false
     },
     {
       "type": "HEADING_1",
