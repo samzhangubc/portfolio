@@ -2,7 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import TimeLine from '../components/cv/TimeLine.astro';
 import cv from '../data/cv.json';
-const { education } = cv;
+const { education, skills } = cv;
+const featuredSkills = skills.slice(0, 3);
+const otherSkills = skills.slice(3);
 ---
 <BaseLayout
   title="Experience | Sam Zhang"
@@ -29,14 +31,16 @@ const { education } = cv;
       <div class="time-line-container">
         {section.entries.map(entry => <TimeLine {...entry} />)}
       </div>
+      {section.more?.length && (
+        <details class="additional">
+          <summary>{section.moreLabel}</summary>
+          <div class="time-line-container">
+            {section.more.map(entry => <TimeLine {...entry} />)}
+          </div>
+        </details>
+      )}
     </section>
   ))}
-  <details class="additional">
-    <summary>More community roles</summary>
-    <div class="time-line-container">
-      {cv.additional.map(entry => <TimeLine {...entry} />)}
-    </div>
-  </details>
   <section aria-labelledby="education">
     <h2 id="education">Education and certification</h2>
     <div class="time-line-container">
@@ -48,10 +52,20 @@ const { education } = cv;
   <section aria-labelledby="skills">
     <h2 id="skills">Technical skills</h2>
     <dl>
-      {cv.skills.map(([name, description]) => (
+      {featuredSkills.map(([name, description]) => (
         <div><dt>{name}</dt><dd set:html={description} /></div>
       ))}
     </dl>
+    {otherSkills.length > 0 && (
+      <details class="additional skills">
+        <summary>More technical skills</summary>
+        <dl>
+          {otherSkills.map(([name, description]) => (
+            <div><dt>{name}</dt><dd set:html={description} /></div>
+          ))}
+        </dl>
+      </details>
+    )}
   </section>
   <div id="about" class="links">
     <a href="/projects/">Browse projects</a>
@@ -68,9 +82,11 @@ const { education } = cv;
   .jump a, .links a, dd :global(a) { text-decoration: underline; text-underline-offset: .2em; }
   .jump a { font-size: .94rem; font-weight: 550; padding-block: .25rem; }
   h2 { margin: 2.35rem 0 1.35rem; font-size: clamp(1.44rem, 3vw, 1.75rem); line-height: 1.25; font-weight: 680; }
-  .additional { margin: 1.6rem 0; border-block: 1px solid #ddd; padding-block: 1rem; }
-  summary { font-weight: 620; cursor: pointer; }
-  .additional[open] summary { margin-bottom: 1.4rem; }
+  .additional { margin: 1.25rem 0; border-block: 1px solid #ddd; }
+  .additional[open] { padding-bottom: 1rem; }
+  .additional.skills { margin: 0; border-bottom: 0; }
+  summary { padding-block: .9rem; font-weight: 620; cursor: pointer; }
+  .additional[open] summary { margin-bottom: .45rem; }
   dl > div { display: grid; grid-template-columns: minmax(11rem, 29%) 1fr; gap: 1rem; padding: .95rem 0; border-top: 1px solid #e2e2e2; line-height: 1.6; }
   dt { font-weight: 620; }
   .links { border-bottom: 0; margin-top: 1rem; padding-top: 1.4rem; }

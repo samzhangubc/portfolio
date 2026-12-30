@@ -4,8 +4,9 @@ interface Props {
   position: string;
   dates: string;
   paragraphs: string[];
+  more?: string[];
 }
-const { name, position, dates, paragraphs } = Astro.props;
+const { name, position, dates, paragraphs, more } = Astro.props;
 ---
 <article>
   <header>
@@ -14,8 +15,17 @@ const { name, position, dates, paragraphs } = Astro.props;
   </header>
   <p class="position">{position}</p>
   {paragraphs.map(text => <p set:html={text} />)}
+  {more?.length && (
+    <details>
+      <summary>More from {name}</summary>
+      {more.map(text => <p set:html={text} />)}
+    </details>
+  )}
 </article>
 <style>
+  details { margin-top: .45rem; }
+  summary { padding-block: .6rem; font-weight: 600; cursor: pointer; }
+  details p:first-of-type { margin-top: 0; }
   article { position: relative; padding-left: 1.55rem; display: flow-root; }
   article:not(:last-child) { padding-bottom: 1.9rem; }
   article:not(:last-child)::before { content: ''; position: absolute; top: .85rem; bottom: -.85rem; left: 5px; border-left: 1px solid #ccc; }

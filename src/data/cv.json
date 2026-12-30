@@ -13,8 +13,11 @@
           "dates": "Jan – Aug 2026",
           "paragraphs": [
             "I identified the cause of a recurring defect that affected about 30% of units. The checks I introduced eliminated that fault, cutting rework and shortening production time.",
+            "For 3D-printed parts, I introduced a <a href=\"/projects/batch-quality-control/\">tooling step that increased batch output</a> by reducing rework."
+          ],
+          "more": [
             "I designed a fixture to catch electronic, optical and mechanical faults. I also assembled, calibrated and tested products through at least seven design iterations and batches totalling over 600 units. That hands-on work helped me judge which tolerances and assembly clearances mattered in my SolidWorks designs.",
-            "For 3D-printed parts, I introduced a <a href=\"/projects/batch-quality-control/\">tooling step that increased batch output</a> by reducing rework. For custom build plates, I built an <a href=\"/projects/custom-plate-validator/\">inspection tool</a> around Justin Lam’s algorithm so operators could correct artwork before production."
+            "For custom build plates, I built an <a href=\"/projects/custom-plate-validator/\">inspection tool</a> around Justin Lam’s algorithm so operators could correct artwork before production."
           ]
         },
         {
@@ -48,7 +51,10 @@
             "I helped our six-person team build a composite chassis extension, thermoformed body shell and aluminium wheels. To assess production at 20,000 cars a year, I combined ANSYS simulations with a <a href=\"/projects/a380-wheel-and-die/\">cost model for three wheel casting processes</a>.",
             "I estimated that high-pressure die casting could save about CA$171,000 a year over the next option. Machining would limit output, so I’d time the finishing cuts first in a production trial."
           ]
-        },
+        }
+      ],
+      "moreLabel": "More robotics roles",
+      "more": [
         {
           "name": "St. Michaels University School",
           "position": "VEX V5 Robotics Design Consultant",
@@ -88,7 +94,10 @@
           "paragraphs": [
             "I use Google Apps Script and AI agents to automate recurring administrative work for business and data analytics competitions. I document the procedures so other organisers can reuse them when coordinating events and communicating with participants."
           ]
-        },
+        }
+      ],
+      "moreLabel": "More community roles",
+      "more": [
         {
           "name": "UBC Esports Association",
           "position": "Internal Relations and Strategy Executive",
@@ -104,33 +113,31 @@
           "paragraphs": [
             "I help prospective students compare engineering programs and understand how UBC’s placement process works after first year. I’ve also developed physics workshops for secondary school students."
           ]
+        },
+        {
+          "name": "IEEE UBC Student Branch",
+          "position": "Events Coordinator",
+          "dates": "Jan 2025 – Aug 2026",
+          "paragraphs": [
+            "I organised technical workshops and networking events with industry partners so students could meet the engineers working in fields they were considering."
+          ]
+        },
+        {
+          "name": "AMS Voice Acting Club of UBC",
+          "position": "Co-founder and VP, HR and Administration",
+          "dates": "Feb 2025 – Apr 2026",
+          "paragraphs": [
+            "I set up the club’s administration and wrote event planning procedures so new organisers could run events without relying on the founders for every step."
+          ]
+        },
+        {
+          "name": "Engineers Without Borders UBC",
+          "position": "Business Development, Smoke-Free Homes",
+          "dates": "Sept 2024 – Apr 2025",
+          "paragraphs": [
+            "I led the redesign of the project website and contributed to outreach that helped the team establish local partnerships."
+          ]
         }
-      ]
-    }
-  ],
-  "additional": [
-    {
-      "name": "IEEE UBC Student Branch",
-      "position": "Events Coordinator",
-      "dates": "Jan 2025 – Aug 2026",
-      "paragraphs": [
-        "I organised technical workshops and networking events with industry partners so students could meet the engineers working in fields they were considering."
-      ]
-    },
-    {
-      "name": "AMS Voice Acting Club of UBC",
-      "position": "Co-founder and VP, HR and Administration",
-      "dates": "Feb 2025 – Apr 2026",
-      "paragraphs": [
-        "I set up the club’s administration and wrote event planning procedures so new organisers could run events without relying on the founders for every step."
-      ]
-    },
-    {
-      "name": "Engineers Without Borders UBC",
-      "position": "Business Development, Smoke-Free Homes",
-      "dates": "Sept 2024 – Apr 2025",
-      "paragraphs": [
-        "I led the redesign of the project website and contributed to outreach that helped the team establish local partnerships."
       ]
     }
   ],
