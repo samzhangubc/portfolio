@@ -12,8 +12,8 @@
           "position": "Manufacturing and Mechanical Engineering Intern",
           "dates": "Jan – Aug 2026",
           "paragraphs": [
-            "I traced a recurring defect that affected <strong>roughly three in ten units</strong> to its root cause. The checks I introduced eliminated that fault, cutting rework and shortening production time.",
-            "I designed a fixture to catch electronic, optical and mechanical faults. I also assembled, calibrated and tested products through at least seven design iterations and batches totalling <strong>over 600 units</strong>. That hands-on work helped me judge which tolerances and assembly clearances mattered in my SolidWorks designs.",
+            "I identified the cause of a recurring defect that affected about 30% of units. The checks I introduced eliminated that fault, cutting rework and shortening production time.",
+            "I designed a fixture to catch electronic, optical and mechanical faults. I also assembled, calibrated and tested products through at least seven design iterations and batches totalling over 600 units. That hands-on work helped me judge which tolerances and assembly clearances mattered in my SolidWorks designs.",
             "For 3D-printed parts, I introduced a <a href=\"/projects/batch-quality-control/\">tooling step that increased batch output</a> by reducing rework. For custom build plates, I built an <a href=\"/projects/custom-plate-validator/\">inspection tool</a> around Justin Lam’s algorithm so operators could correct artwork before production."
           ]
         },
@@ -37,7 +37,7 @@
           "position": "Mechatronics Designer",
           "dates": "Sept 2025 – Present",
           "paragraphs": [
-            "I led four iterations of the <a href=\"/projects/sailbot-encoder-coupling/\">wing-sail encoder coupling</a> on Polaris, UBC’s autonomous sailboat. Moving the pin onto the sensor let the crew connect it while lowering the mast, saving them a difficult reach inside the hull. The change <strong>halved installation time</strong> and preserved the encoder’s angular resolution."
+            "I led four iterations of the <a href=\"/projects/sailbot-encoder-coupling/\">wing-sail encoder coupling</a> on Polaris, UBC’s autonomous sailboat. Moving the pin onto the sensor let the crew connect it while lowering the mast, saving them a difficult reach inside the hull. The change reduced installation time by 50% and preserved the encoder’s angular resolution."
           ]
         },
         {
@@ -46,7 +46,7 @@
           "dates": "Sept 2026 – Present",
           "paragraphs": [
             "I helped our six-person team build a composite chassis extension, thermoformed body shell and aluminium wheels. To assess production at 20,000 cars a year, I combined ANSYS simulations with a <a href=\"/projects/a380-wheel-and-die/\">cost model for three wheel casting processes</a>.",
-            "I estimated that high-pressure die casting could save <strong>about CA$171,000 a year</strong> over the next option. Machining would limit output, so I’d time the finishing cuts first in a production trial."
+            "I estimated that high-pressure die casting could save about CA$171,000 a year over the next option. Machining would limit output, so I’d time the finishing cuts first in a production trial."
           ]
         },
         {
@@ -62,7 +62,7 @@
           "position": "Team Leader",
           "dates": "Jan 2022 – May 2023",
           "paragraphs": [
-            "I led a team of four in New Zealand, taking our competition robots from models in Inventor and Fusion 360 through fabrication and assembly. We finished in the <strong>top eight at the national championships twice</strong>."
+            "I led a team of four in New Zealand, taking our competition robots from models in Inventor and Fusion 360 through fabrication and assembly. We finished in the top eight at the national championships twice."
           ]
         }
       ]
@@ -77,7 +77,7 @@
           "position": "Vice-President Academic",
           "dates": "Aug 2025 – Present",
           "paragraphs": [
-            "I represent <strong>over 200 manufacturing students</strong> on faculty and academic committees. I used survey feedback on workload, scheduling and assessment to develop proposals for restructuring three core courses with students, instructors and program directors.",
+            "I represent over 200 manufacturing students on faculty and academic committees. I used survey feedback on workload, scheduling and assessment to develop proposals for restructuring three core courses with students, instructors and program directors.",
             "I also proposed a <a href=\"/projects/peer-mentorship/\">peer mentorship program</a> for students entering the specialisation and helped organise industry nights and other events with more than 400 participants in total."
           ]
         },
@@ -94,7 +94,7 @@
           "position": "Internal Relations and Strategy Executive",
           "dates": "May 2025 – Present",
           "paragraphs": [
-            "I coordinate events for a community of more than 500 students. I rewrote the procedures for transferring responsibilities between executive teams, <strong>cutting handover time in half</strong>."
+            "I coordinate events for a community of more than 500 students. I rewrote the procedures for transferring responsibilities between executive teams, reducing handover time by 50%."
           ]
         },
         {
