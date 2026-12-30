@@ -28,21 +28,20 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I chose engineering because I wanted to make everyday life a little easier. What drew me to manufacturing was the question of who gets to benefit from a good design. A product can solve a real problem and still be out of reach for most of the people who need it.",
-      "html": "I chose engineering because I wanted to make everyday life a little easier. What drew me to manufacturing was the question of who gets to benefit from a good design. A product can solve a real problem and still be out of reach for most of the people who need it.",
+      "text": "I’ve always found it quite remarkable how much of what we consider a decent standard of living today depends on engineering problems that someone, at some point, took the time to solve. I chose engineering because I wanted to spend my career working on a few of those problems myself.",
+      "html": "I’ve always found it quite remarkable how much of what we consider a decent standard of living today depends on engineering problems that someone, at some point, took the time to solve. I chose engineering because I wanted to spend my career working on a few of those problems myself.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I got a taste of that challenge at UBC when our team designed a wheel for an RC car. Once we had a wheel we could cast, my job was to work out what it would cost to make 80,000 a year. I found myself asking how soon we could open the die and whether the machine shop could keep up. At that volume, even a second of machining time per wheel adds up to more than 22 hours a year.",
-      "html": "I got a taste of that challenge at UBC when our team designed <a href=\"/projects/a380-wheel-and-die\">a wheel for an RC car</a>. Once we had a wheel we could cast, my job was to work out what it would cost to make 80,000 a year. I found myself asking how soon we could open the die and whether the machine shop could keep up. At that volume, even a second of machining time per wheel adds up to more than 22 hours a year.",
-      "bullet": false,
-      "href": "/projects/a380-wheel-and-die"
+      "text": "What drew me to manufacturing in particular was the question of how widely the benefits of an invention are shared. Being able to keep food fresh for longer means a family can make fewer trips to the shops and waste less food. I think there’s just as much engineering merit in figuring out how to make a fridge affordable for millions of households as there is in getting the first one to work.",
+      "html": "What drew me to manufacturing in particular was the question of how widely the benefits of an invention are shared. Being able to keep food fresh for longer means a family can make fewer trips to the shops and waste less food. I think there’s just as much engineering merit in figuring out how to make a fridge affordable for millions of households as there is in getting the first one to work.",
+      "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I suppose I’m something of an industrial optimist. I’d like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
-      "html": "I suppose I’m something of an industrial optimist. I’d like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
+      "text": "I suppose I’m something of an industrial optimist. One way I think about the cost of living is in terms of the hours people have to work to afford the necessities. My hope is that as we get better at making things and use fewer resources to do it, people will have more of that time to spend as they please.",
+      "html": "I suppose I’m something of an industrial optimist. One way I think about the cost of living is in terms of the hours people have to work to afford the necessities. My hope is that as we get better at making things and use fewer resources to do it, people will have more of that time to spend as they please.",
       "bullet": false
     },
     {
