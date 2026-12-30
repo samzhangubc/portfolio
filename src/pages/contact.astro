@@ -31,7 +31,7 @@ import contact from '../data/contact.json';
       <section>
         <h2>Other ways to connect</h2>
         <ul>
-          {([['LinkedIn', contact.linkedin], ['GitHub', contact.github]] as const).map(([name, profile]) => (
+          {([['LinkedIn', contact.linkedin], ['GitHub', contact.github], ['Instagram', contact.instagram]] as const).map(([name, profile]) => (
             <li>
               <a class="row" href={profile.url}>
                 <strong>{name}</strong>
