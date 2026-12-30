@@ -15,8 +15,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I’m always happy to chat about studying engineering at UBC, whether in English or Mandarin.",
-      "html": "I’m always happy to <a href=\"/contact/\">chat about studying engineering at UBC</a>, whether in English or Mandarin.",
+      "text": "I’m always happy to chat in English or Mandarin about any of my experiences.",
+      "html": "I’m always happy to <a href=\"/contact/\">chat</a> in English or Mandarin about any of my experiences.",
       "bullet": false,
       "href": "/contact/"
     },
