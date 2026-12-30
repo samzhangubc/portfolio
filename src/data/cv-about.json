@@ -9,8 +9,14 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Kia Ora, I’m Sam Zhang. I’m a Manufacturing Engineering student at the University of British Columbia in Vancouver. I’m originally from China and grew up mostly in New Zealand, where I stayed through high school before moving to Vancouver for university. I speak English and Mandarin, and I’m always happy to chat with students about studying engineering at UBC.",
-      "html": "Kia Ora, I’m Sam Zhang. I’m a Manufacturing Engineering student at the University of British Columbia in Vancouver. I’m originally from China and grew up mostly in New Zealand, where I stayed through high school before moving to Vancouver for university. I speak English and Mandarin, and I’m always happy to <a href=\"/contact/\">chat with students</a> about studying engineering at UBC.",
+      "text": "Kia Ora, I’m Sam Zhang. I’m originally from China and spent most of my life in New Zealand. After high school, I moved to Vancouver to study Manufacturing Engineering at the University of British Columbia.",
+      "html": "Kia Ora, I’m Sam Zhang. I’m originally from China and spent most of my life in New Zealand. After high school, I moved to Vancouver to study Manufacturing Engineering at the University of British Columbia.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I’m always happy to chat about studying engineering at UBC, whether in English or Mandarin.",
+      "html": "I’m always happy to <a href=\"/contact/\">chat about studying engineering at UBC</a>, whether in English or Mandarin.",
       "bullet": false,
       "href": "/contact/"
     },
@@ -22,33 +28,21 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "One of the reasons I chose engineering was the idea that we could use our understanding of the world to make everyday life a little easier. I’ve always found it fascinating how much of what we consider a reasonable standard of living depends on problems that someone, at some point, took the time to solve.",
-      "html": "One of the reasons I chose engineering was the idea that we could use our understanding of the world to make everyday life a little easier. I’ve always found it fascinating how much of what we consider a reasonable standard of living depends on problems that someone, at some point, took the time to solve.",
+      "text": "I chose engineering because I wanted to make everyday life a little easier. What drew me to manufacturing was the question of who gets to benefit from a good design. A product can solve a real problem and still be out of reach for most of the people who need it.",
+      "html": "I chose engineering because I wanted to make everyday life a little easier. What drew me to manufacturing was the question of who gets to benefit from a good design. A product can solve a real problem and still be out of reach for most of the people who need it.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "What interests me even more is how we can extend the benefits of those solutions to as many people as possible. A better product does little for someone who needs it but can’t afford it. I think there’s just as much engineering merit in figuring out how to make it widely accessible as there is in developing it in the first place.",
-      "html": "What interests me even more is how we can extend the benefits of those solutions to as many people as possible. A better product does little for someone who needs it but can’t afford it. I think there’s just as much engineering merit in figuring out how to make it widely accessible as there is in developing it in the first place.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "When our team designed a wheel for an RC car, I got a sense of what it takes to make a design affordable at scale. We had a wheel we could cast, but could we make 80,000 a year? I had to work out how soon we could open the die, whether the machine shop could keep up and how much each finished wheel would cost. At that volume, saving even one second of machining time per wheel would free up more than 22 hours a year.",
-      "html": "When our team designed <a href=\"/projects/a380-wheel-and-die\">a wheel for an RC car</a>, I got a sense of what it takes to make a design affordable at scale. We had a wheel we could cast, but could we make 80,000 a year? I had to work out how soon we could open the die, whether the machine shop could keep up and how much each finished wheel would cost. At that volume, saving even one second of machining time per wheel would free up more than 22 hours a year.",
+      "text": "I got a taste of that challenge at UBC when our team designed a wheel for an RC car. Once we had a wheel we could cast, my job was to work out what it would cost to make 80,000 a year. I found myself asking how soon we could open the die and whether the machine shop could keep up. At that volume, even a second of machining time per wheel adds up to more than 22 hours a year.",
+      "html": "I got a taste of that challenge at UBC when our team designed <a href=\"/projects/a380-wheel-and-die\">a wheel for an RC car</a>. Once we had a wheel we could cast, my job was to work out what it would cost to make 80,000 a year. I found myself asking how soon we could open the die and whether the machine shop could keep up. At that volume, even a second of machining time per wheel adds up to more than 22 hours a year.",
       "bullet": false,
       "href": "/projects/a380-wheel-and-die"
     },
     {
-      "type": "HEADING_1",
-      "text": "I suppose I’m something of an industrial optimist. I’d quite like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
-      "html": "I suppose I’m something of an industrial optimist. I’d quite like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
-      "bullet": false
-    },
-    {
       "type": "NORMAL_TEXT",
-      "text": "I suppose I’m something of an industrial optimist. I’d quite like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
-      "html": "I suppose I’m something of an industrial optimist. I’d quite like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
+      "text": "I suppose I’m something of an industrial optimist. I’d like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
+      "html": "I suppose I’m something of an industrial optimist. I’d like to see people spend less of their lives working to afford the necessities and have more freedom to decide how they spend the rest.",
       "bullet": false
     },
     {
@@ -59,33 +53,33 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I started writing software because I was curious about how it worked. During my co-op at Ember Prototypes, I found a practical use for it. Justin Lam had developed an algorithm to flag fine details in custom build plate artwork. I wanted to make it easy for an operator to act on those warnings.",
-      "html": "I started writing software because I was curious about how it worked. During my co-op at Ember Prototypes, I found a practical use for it. Justin Lam had developed an algorithm to flag fine details in <a href=\"/projects/custom-plate-validator\">custom build plate artwork</a>. I wanted to make it easy for an operator to act on those warnings.",
+      "text": "I started programming out of curiosity. During my co-op at Ember Prototypes, I found that I quite enjoyed writing software for people I worked with. One project involved checking artwork for custom 3D printer build plates. Justin Lam had already developed an algorithm that could flag details too fine to reproduce.",
+      "html": "I started programming out of curiosity. During my co-op at Ember Prototypes, I found that I quite enjoyed writing software for people I worked with. One project involved checking artwork for custom 3D printer build plates. Justin Lam had already developed an algorithm that could flag details too fine to reproduce.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I put myself in the operator’s shoes. If a drawing had hundreds of lines and one was too thin, how would I find it? How wide would it be on the finished plate? I built a Windows application that let operators locate and measure those features at the size the customer ordered, then check their edits before production. An AI coding assistant helped me try several versions quickly.",
+      "html": "I put myself in the operator’s shoes. If a drawing had hundreds of lines and one was too thin, how would I find it? How wide would it be on the finished plate? I built <a href=\"/projects/custom-plate-validator\">a Windows application</a> that let operators locate and measure those features at the size the customer ordered, then check their edits before production. An AI coding assistant helped me try several versions quickly.",
       "bullet": false,
       "href": "/projects/custom-plate-validator"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "If a line is too thin to reproduce, where is it? How wide is it at the size the customer ordered? Once you’ve changed the drawing, how do you know the fix worked? I built those checks into an offline Windows application. An AI coding assistant helped me try several versions quickly, and working through each step as an operator helped me decide what the software actually needed to do.",
-      "html": "If a line is too thin to reproduce, where is it? How wide is it at the size the customer ordered? Once you’ve changed the drawing, how do you know the fix worked? I built those checks into an offline Windows application. An AI coding assistant helped me try several versions quickly, and working through each step as an operator helped me decide what the software actually needed to do.",
+      "type": "HEADING_1",
+      "text": "Outside engineering",
+      "html": "Outside engineering",
       "bullet": false
     },
     {
-      "type": "HEADING_1",
-      "text": "I enjoy hiking, sailing, kayaking, badminton and cooking. I also read quite a bit about industrial history and economic development, particularly about who benefits when we get better at making things.",
-      "html": "I enjoy hiking, sailing, kayaking, badminton and cooking. I also read quite a bit about industrial history and economic development, particularly about who benefits when we get better at making things.",
+      "type": "NORMAL_TEXT",
+      "text": "I read quite a bit about industrial history and economic development. I also enjoy hiking, sailing, kayaking, playing badminton and cooking.",
+      "html": "I read quite a bit about industrial history and economic development. I also enjoy hiking, sailing, kayaking, playing badminton and cooking.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
       "text": "Using different equipment, garments and materials has made me appreciate how much technology and engineering can shape our everyday experiences.",
       "html": "Using different equipment, garments and materials has made me appreciate how much technology and engineering can shape our everyday experiences.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Using different kinds of equipment, garments and materials in my hobbies has made me appreciate how much technology and engineering can shape our everyday experiences.",
-      "html": "Using different kinds of equipment, garments and materials in my hobbies has made me appreciate how much technology and engineering can shape our everyday experiences.",
       "bullet": false
     }
   ]
