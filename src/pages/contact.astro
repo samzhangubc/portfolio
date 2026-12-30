@@ -1,15 +1,136 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import DocContent from '../components/DocContent.astro';
 import contact from '../data/contact.json';
 ---
-<BaseLayout title="Contact | Sam Zhang" sideBarActiveItemID="contact">
-  <DocContent blocks={contact.blocks.slice(0,3)}/>
-  <div class="flex flex-wrap gap-3 my-6"><a class="btn btn-primary" href="mailto:samzhangsx@gmail.com">Email me</a><a class="btn btn-outline" href="https://calendar.app.google/ppCkFwPwVdTkvko47">Schedule a conversation</a></div>
-  <DocContent blocks={contact.blocks.slice(4,8)}/>
-  <div class="flex gap-2 items-center my-4">WhatsApp <code>@sahmaan0000</code><button class="btn btn-sm btn-outline" id="copy-handle">Copy</button></div>
-  <a class="link" href="/cv">View my résumé</a>
+<BaseLayout
+  title="Contact | Sam Zhang"
+  description="Email Sam Zhang, book a chat or connect on LinkedIn. Based in Vancouver, BC, and happy to chat in English or Mandarin."
+  sideBarActiveItemID="contact"
+>
+  <div class="contact-page">
+    <div class="portfolio-copy">
+      <h1>{contact.title}</h1>
+      <p class="intro">{contact.introduction}</p>
+    </div>
+    <div class="actions">
+      <div class="email">
+        <a href={'mailto:' + contact.email}>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg>
+          <span>{contact.email}</span>
+        </a>
+        <button hidden data-copy={contact.email} aria-label="Copy email address" title="Copy email address" type="button">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg>
+        </button>
+      </div>
+      <a href={contact.calendar} class="calendar">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2v6m8-6v6M8 15h2m4 0h2"/></svg>
+        Book a chat
+      </a>
+    </div>
+    <div class="details">
+      <section>
+        <h2>Other ways to connect</h2>
+        <ul>
+          {([['LinkedIn', contact.linkedin], ['GitHub', contact.github]] as const).map(([name, profile]) => (
+            <li>
+              <a class="row" href={profile.url}>
+                <strong>{name}</strong>
+                <span>{profile.label}</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+              </a>
+            </li>
+          ))}
+          <li class="row">
+            <strong>WhatsApp</strong>
+            <span>{contact.whatsapp}</span>
+            <button hidden type="button" data-copy={contact.whatsapp} aria-label="Copy WhatsApp username" title="Copy WhatsApp username">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg>
+            </button>
+          </li>
+        </ul>
+      </section>
+      <section class="availability">
+        <h2>Co-op availability</h2>
+        <p>{contact.availability}</p>
+        <p>{contact.location}</p>
+        <a href={contact.resume}>View my résumé (PDF)
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+        </a>
+      </section>
+    </div>
+    <div role="status" class="sr-only" id="copy-status"></div>
+  </div>
 </BaseLayout>
+
 <script>
-document.getElementById('copy-handle')?.addEventListener('click',async(e)=>{const button=e.currentTarget as HTMLButtonElement;try{await navigator.clipboard.writeText('@sahmaan0000'); button.textContent='Copied';}catch{button.textContent='Copy manually';}});
+  function enableCopy() {
+    const status = document.getElementById('copy-status');
+    if (!status || !navigator.clipboard?.writeText) return;
+    for (const button of document.querySelectorAll<HTMLButtonElement>('.contact-page button[data-copy]')) {
+      button.hidden = false;
+      let timer: number;
+      button.onclick = async () => {
+        const value = button.dataset.copy!;
+        try {
+          await navigator.clipboard.writeText(value);
+          button.dataset.feedback = 'Copied';
+          status.textContent = button.closest('.email') ? 'Email address copied.' : 'WhatsApp username copied.';
+        } catch {
+          const range = document.createRange();
+          range.selectNodeContents(button.parentElement!.querySelector('span')!);
+          const selection = window.getSelection();
+          selection?.removeAllRanges();
+          selection?.addRange(range);
+          button.dataset.feedback = 'Copy manually';
+          status.textContent = 'Text selected. Use your device’s copy command.';
+        }
+        window.clearTimeout(timer);
+        timer = window.setTimeout(() => {
+          delete button.dataset.feedback;
+          status.textContent = '';
+        }, 2400);
+      };
+    }
+  }
+  document.addEventListener('astro:page-load', enableCopy);
 </script>
+
+<style>
+  .contact-page { max-width: 50rem; }
+  .portfolio-copy .intro { font-size: clamp(1.08rem, 2vw, 1.18rem); line-height: 1.6; max-width: 64ch; }
+  svg { width: 1.15rem; height: 1.15rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+  .actions, .actions a, .email, .availability a { display: flex; align-items: center; gap: .65rem; }
+  .actions { margin: 1.65rem 0 3.3rem; flex-wrap: wrap; gap: .9rem; }
+  .actions a { min-height: 3.1rem; padding-inline: 1.1rem; font-weight: 600; justify-content: center; }
+  .email, .calendar { border: 1px solid #111; border-radius: .35rem; }
+  .email { background: #111; color: white; gap: 0; }
+  .email a { flex: 1; }
+  .email a:hover { text-decoration: underline; text-underline-offset: .2rem; }
+  .email :focus-visible { outline-color: white; outline-offset: -4px; }
+  button:not([hidden]) { position: relative; display: grid; place-items: center; width: 2.8rem; min-height: 2.8rem; }
+  .email button { border-left: 1px solid #555; align-self: stretch; }
+  .email button:hover { background: #333; }
+  .calendar:hover, .row button:hover { background: #f2f2f2; }
+  button[data-feedback]::after { content: attr(data-feedback); position: absolute; bottom: calc(100% + .4rem); right: 0; background: #111; color: white; border-radius: .3rem; padding: .3rem .65rem; font-size: .875rem; white-space: nowrap; }
+  .details { display: grid; grid-template-columns: 1fr 1.12fr; gap: clamp(2rem, 5vw, 4rem); }
+  section { border-top: 1px solid #ccc; padding-top: 1.35rem; }
+  h2 { font-size: 1.4rem; line-height: 1.3; font-weight: 660; margin-bottom: 1rem; }
+  .row { display: grid; grid-template-columns: auto 1fr 2.8rem; gap: .45rem; align-items: center; min-height: 3.35rem; }
+  .row span { text-align: right; color: #444; }
+  .row strong { font-weight: 600; }
+  .row > svg { justify-self: center; }
+  li + li { border-top: 1px solid #e3e3e3; }
+  a.row:hover span, .availability a { text-decoration: underline; text-underline-offset: .2em; }
+  .availability p { margin-bottom: .75rem; line-height: 1.6; text-wrap: pretty; }
+  .availability a { width: fit-content; min-height: 2.75rem; font-weight: 600; }
+  @media (max-width: 740px) {
+    .details { grid-template-columns: 1fr; }
+    .actions { margin-bottom: 2.15rem; }
+    section { padding-top: 1.15rem; }
+  }
+  @media (max-width: 550px) {
+    .actions { flex-direction: column; align-items: stretch; gap: .75rem; }
+    .email a { padding-inline: .4rem; gap: .4rem; }
+    .email span { overflow-wrap: anywhere; }
+  }
+</style>
