@@ -15,8 +15,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Every time we launched Polaris, UBC Sailbot’s autonomous sailboat, we had to connect the wing sail to a rotary encoder that measures its angle. I redesigned that connection so the crew could make it while lowering the mast. That change cut installation time in half.",
-      "html": "Every time we launched Polaris, UBC Sailbot’s autonomous sailboat, we had to connect the wing sail to a rotary encoder that measures its angle. I redesigned that connection so the crew could make it while lowering the mast. That change cut installation time in half.",
+      "text": "On Polaris, UBC Sailbot’s autonomous sailboat, a rotary encoder measures the angle of the wing sail. Before each launch, the crew had to connect the mast to that sensor deep inside the hull. I redesigned the coupling so that lowering the mast also made the connection. Installation time fell by 50%.",
+      "html": "On Polaris, UBC Sailbot’s autonomous sailboat, a rotary encoder measures the angle of the wing sail. Before each launch, the crew had to connect the mast to that sensor deep inside the hull. I redesigned the coupling so that lowering the mast also made the connection. <strong>Installation time fell by 50%.</strong>",
       "bullet": false
     },
     {
@@ -34,8 +34,8 @@
     },
     {
       "type": "HEADING_1",
-      "text": "The last step was the hardest to reach",
-      "html": "The last step was the hardest to reach",
+      "text": "The assembly sequence was working against us",
+      "html": "The assembly sequence was working against us",
       "bullet": false
     },
     {
@@ -46,14 +46,20 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "When we switched from aluminium to carbon fibre, we also wanted to avoid drilling through the new mast. That gave me a reason to reconsider where the pin belonged. If it stayed on the encoder, could we guide the mast onto it from above?",
-      "html": "When we switched from aluminium to carbon fibre, we also wanted to avoid drilling through the new mast. That gave me a reason to reconsider where the pin belonged. If it stayed on the encoder, could we guide the mast onto it from above?",
+      "text": "The move to a carbon fibre mast gave us another constraint. We wanted to keep it intact, so drilling through it to install a pin was no longer an attractive option.",
+      "html": "The move to a carbon fibre mast gave us another constraint. We wanted to keep it intact, so drilling through it to install a pin was no longer an attractive option.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "On the bench I could see the two halves of the coupling and line them up by hand. At launch, the crew could reliably do two things with the mast from above. They could lower it and give it a slight turn. I wanted those movements to be enough to engage the encoder.",
+      "html": "On the bench I could see the two halves of the coupling and line them up by hand. At launch, the crew could reliably do two things with the mast from above. They could lower it and give it a slight turn. I wanted those movements to be enough to engage the encoder.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "Reversing the connection",
-      "html": "Reversing the connection",
+      "text": "Moving the pin to the encoder",
+      "html": "Moving the pin to the encoder",
       "bullet": false
     },
     {
@@ -72,26 +78,20 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "My first design paired a T-shaped pin with an aluminium sleeve bonded inside the mast. The sleeve had to leave enough room for the epoxy while still sitting low enough for the groove to engage. That made the fit between the parts just as important as the shape of the groove.",
-      "html": "My first design paired a T-shaped pin with an aluminium sleeve bonded inside the mast. The sleeve had to leave enough room for the epoxy while still sitting low enough for the groove to engage. That made the fit between the parts just as important as the shape of the groove.",
+      "text": "I put a T-shaped pin on the encoder and designed a grooved aluminium sleeve to bond inside the mast. The crew could turn the mast until the groove dropped over the pin. As the sail rotated, the sleeve would turn the encoder with it.",
+      "html": "I put a T-shaped pin on the encoder and designed a grooved aluminium sleeve to bond inside the mast. The crew could turn the mast until the groove dropped over the pin. As the sail rotated, the sleeve would turn the encoder with it.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I led four design iterations and two design reviews. To compare the different shapes, I 3D-printed prototypes and tried engaging them as we lowered and turned the mast. That gave us a way to judge how easily the crew could make the connection with limited visibility.",
-      "html": "I led four design iterations and two design reviews. To compare the different shapes, I 3D-printed prototypes and tried engaging them as we lowered and turned the mast. That gave us a way to judge how easily the crew could make the connection with limited visibility.",
+      "text": "The sleeve had to leave room for the epoxy and still sit low enough for the groove to engage. I led four design iterations and two reviews, using 3D-printed prototypes to compare the fit and how easily we could engage the coupling by feel.",
+      "html": "The sleeve had to leave room for the epoxy and still sit low enough for the groove to engage. I led four design iterations and two reviews, using 3D-printed prototypes to compare the fit and how easily we could engage the coupling by feel.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "Designing for assembly at launch",
-      "html": "Designing for assembly at launch",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "On a bench I could see both halves of the coupling and line them up by hand. On the boat, the crew could lower the mast and turn it a little. Those were the two movements I had to work with. Moving the pin let us use those same movements to make the connection.",
-      "html": "On a bench I could see both halves of the coupling and line them up by hand. On the boat, the crew could lower the mast and turn it a little. Those were the two movements I had to work with. Moving the pin let us use those same movements to make the connection.",
+      "text": "What changed at launch",
+      "html": "What changed at launch",
       "bullet": false
     },
     {
@@ -108,10 +108,9 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "The coupling is now installed on Polaris. We can leave the carbon fibre mast intact, and the encoder still measures the sail angle at its original resolution. For the crew, the most useful change is that nobody has to reach back into the mast box to finish the job.",
-      "html": "The coupling is now installed on Polaris. We can leave the carbon fibre mast intact, and the encoder still measures the sail angle at its original resolution. For the crew, the most useful change is that nobody has to reach back into the mast box to finish the job.",
+      "text": "The coupling is installed on Polaris. We kept the carbon fibre mast intact and preserved the encoder’s angular resolution. The time saving came from removing the one operation that got harder as the assembly progressed. By the time the mast blocks access to the coupling, the connection is already made.",
+      "html": "The coupling is installed on Polaris. We kept the carbon fibre mast intact and preserved the encoder’s angular resolution. The time saving came from removing the one operation that got harder as the assembly progressed. By the time the mast blocks access to the coupling, the connection is already made.",
       "bullet": false
     }
   ]
 }
-

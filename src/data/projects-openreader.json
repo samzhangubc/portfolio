@@ -9,50 +9,62 @@
     },
     {
       "type": "TITLE",
-      "text": "Keeping your place when the chapters change",
-      "html": "Keeping your place when the chapters change",
+      "text": "OpenReader · Keeping your place between reading and listening",
+      "html": "OpenReader · Keeping your place between reading and listening",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I built OpenReader because I like to switch between reading and listening to a book on my phone. Most of the work went into the simplest-looking format, plain text. An entire novel can arrive as one long file with no table of contents, and the headings aren’t always consistent.",
-      "html": "I built OpenReader because I like to switch between reading and listening to a book on my phone. Most of the work went into the simplest-looking format, plain text. An entire novel can arrive as one long file with no table of contents, and the headings aren’t always consistent.",
+      "text": "I like to read a few pages on my phone, switch to listening and pick up the text again later. I built OpenReader, an offline Android reader, around that handoff. It made me reconsider what a bookmark should remember when a reader can change the font, the chapter list or even the way they’re reading.",
+      "html": "I like to read a few pages on my phone, switch to listening and pick up the text again later. I built OpenReader, an offline Android reader, around that handoff. It made me reconsider what a bookmark should remember when a reader can change the font, the chapter list or even the way they’re reading.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "Turning a text file into a book",
-      "html": "Turning a text file into a book",
+      "text": "Giving a text file the structure of a book",
+      "html": "Giving a text file the structure of a book",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I used Readium to display EPUBs and Android’s own renderer for PDFs. For plain text, I wrote an importer that reads the file in chunks and saves an index on disk. That way, when I reopen a book halfway through, the app can go straight to the section I was reading.",
-      "html": "I used Readium to display EPUBs and Android’s own renderer for PDFs. For plain text, I wrote an importer that reads the file in chunks and saves an index on disk. That way, when I reopen a book halfway through, the app can go straight to the section I was reading.",
+      "text": "An EPUB usually comes with navigation built in. A PDF has fixed pages. A plain text novel can arrive as one enormous file, with no reliable indication of where a chapter starts. I used Readium for EPUBs and Android’s PDF renderer for PDFs, then wrote an importer for plain text.",
+      "html": "An EPUB usually comes with navigation built in. A PDF has fixed pages. A plain text novel can arrive as one enormous file, with no reliable indication of where a chapter starts. I used Readium for EPUBs and Android’s PDF renderer for PDFs, then wrote an importer for plain text.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Deciding where a chapter begins was harder. A line containing just “IV” might mark chapter four in one book and an item in a list in another. I made the detection rules editable and added a way to correct a single match without changing the original file.",
-      "html": "Deciding where a chapter begins was harder. A line containing just “IV” might mark chapter four in one book and an item in a list in another. I made the detection rules editable and added a way to correct a single match without changing the original file.",
+      "text": "I didn’t want someone opening a long novel to wait for the app to find every chapter again. The importer reads the text in chunks and saves an index on disk. When I reopen the book halfway through, the app can go straight to that section.",
+      "html": "I didn’t want someone opening a long novel to wait for the app to find every chapter again. The importer reads the text in chunks and saves an index on disk. When I reopen the book halfway through, the app can go straight to that section.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "A line containing just “IV” could be the start of chapter four or an item in a list. A stricter rule might fix that one mistake and miss every chapter in another book. I made the rules editable and let readers fix an individual match without changing the original file.",
+      "html": "A line containing just “IV” could be the start of chapter four or an item in a list. A stricter rule might fix that one mistake and miss every chapter in another book. I made the rules editable and let readers fix an individual match without changing the original file.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "Finding the same passage again",
-      "html": "Finding the same passage again",
+      "text": "What stays put when the page moves?",
+      "html": "What stays put when the page moves?",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Once readers could edit the chapter list, I couldn’t rely on chapter numbers to save their place. Page numbers were just as awkward because they changed with the font size. I therefore saved the position in the text along with a few nearby words that could help locate the passage again.",
-      "html": "Once readers could edit the chapter list, I couldn’t rely on chapter numbers to save their place. Page numbers were just as awkward because they changed with the font size. I therefore saved the position in the text along with a few nearby words that could help locate the passage again.",
+      "text": "Changing the font size moves words between pages. Correcting a false chapter heading can renumber every subsequent chapter. Either change could invalidate a bookmark if I saved only what the reader saw in the footer.",
+      "html": "Changing the font size moves words between pages. Correcting a false chapter heading can renumber every subsequent chapter. Either change could invalidate a bookmark if I saved only what the reader saw in the footer.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "For listening, I split the text into short passages and connected Samsung’s offline speech engine to a background service. The reader can replay a paragraph, switch voices or set a sleep timer.",
-      "html": "For listening, I split the text into short passages and connected Samsung’s offline speech engine to a background service. The reader can replay a paragraph, switch voices or set a sleep timer.",
+      "text": "For plain text I saved the position in the underlying text and a few nearby words to help locate it again. That lets the reader reorganise the book without giving up their place in it.",
+      "html": "For plain text I saved the position in the underlying text and a few nearby words to help locate it again. That lets the reader reorganise the book without giving up their place in it.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "For narration, I split the text into short passages and connected Samsung’s offline speech engine to a background service. Someone who misses a sentence can replay a paragraph. Keeping the passage as the point of reference also gives the reader somewhere familiar to return to when they switch back to the screen.",
+      "html": "For narration, I split the text into short passages and connected Samsung’s offline speech engine to a background service. Someone who misses a sentence can replay a paragraph. Keeping the passage as the point of reference also gives the reader somewhere familiar to return to when they switch back to the screen.",
       "bullet": false
     },
     {
@@ -64,4 +76,3 @@
     }
   ]
 }
-

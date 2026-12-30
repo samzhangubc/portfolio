@@ -9,46 +9,57 @@
     },
     {
       "type": "TITLE",
-      "text": "Ten keystrokes, three animations",
-      "html": "Ten keystrokes, three animations",
+      "text": "SlimeDesk · Keeping a desktop companion responsive",
+      "html": "SlimeDesk · Keeping a desktop companion responsive",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "SlimeDesk is a design for a small character that sits on my Windows desktop. Each time I press a key, a little hammer taps the character. I soon realised that if I played the full animation for every keystroke, the hammer could still be going long after I’d finished typing.",
-      "html": "SlimeDesk is a design for a small character that sits on my Windows desktop. Each time I press a key, a little hammer taps the character. I soon realised that if I played the full animation for every keystroke, the hammer could still be going long after I’d finished typing.",
+      "text": "I wrote a design specification for a small character that sits over my Windows desktop and reacts when I type or click. I wanted it to feel as though it was keeping up with me, even when I was typing faster than it could finish an animation.",
+      "html": "I wrote a design specification for a small character that sits over my Windows desktop and reacts when I type or click. I wanted it to feel as though it was keeping up with me, even when I was typing faster than it could finish an animation.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "Separating the counter from the animation",
-      "html": "Separating the counter from the animation",
+      "text": "What should happen when I type quickly?",
+      "html": "What should happen when I type quickly?",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I gave the counter and the animation separate rules. Each physical press adds one to the count, while holding a key down adds no repeats. The first two presses each trigger a tap. From the third press onwards, the character builds up a single larger strike for as long as the gaps between presses stay within 100 milliseconds.",
-      "html": "I gave the counter and the animation separate rules. Each physical press adds one to the count, while holding a key down adds no repeats. The first two presses each trigger a tap. From the third press onwards, the character builds up a single larger strike for as long as the gaps between presses stay within 100 milliseconds.",
+      "text": "The character reacts to a keystroke with a tap from a little hammer. Playing every tap in full would leave a queue of animations running after I’d stopped typing. Dropping inputs to let the animation catch up would make the keystroke counter unreliable.",
+      "html": "The character reacts to a keystroke with a tap from a little hammer. Playing every tap in full would leave a queue of animations running after I’d stopped typing. Dropping inputs to let the animation catch up would make the keystroke counter unreliable.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "As soon as I pause, the hammer comes down. Ten rapid presses would therefore give me three strikes and a count of ten. If I hide the character halfway through, the counter keeps going but the pending animation clears, so nothing plays back when I bring it back.",
-      "html": "As soon as I pause, the hammer comes down. Ten rapid presses would therefore give me three strikes and a count of ten. If I hide the character halfway through, the counter keeps going but the pending animation clears, so nothing plays back when I bring it back.",
+      "text": "I gave those two functions different rules. Every physical press counts once, including a mouse click. Holding a key down counts once too, even if Windows keeps repeating the letter.",
+      "html": "I gave those two functions different rules. Every physical press counts once, including a mouse click. Holding a key down counts once too, even if Windows keeps repeating the letter.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "For the animation, the first two presses each get an immediate tap. From the third onwards, the hammer grows as long as the gaps between presses stay within 100 milliseconds. When I pause, it comes down once. Ten rapid presses would give me a count of ten and three visible strikes, with the size of the last one reflecting the burst.",
+      "html": "For the animation, the first two presses each get an immediate tap. From the third onwards, the hammer grows as long as the gaps between presses stay within 100 milliseconds. When I pause, it comes down once. Ten rapid presses would give me a count of ten and three visible strikes, with the size of the last one reflecting the burst.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "The first prototype I’d test",
-      "html": "The first prototype I’d test",
+      "text": "When the character should get out of the way",
+      "html": "When the character should get out of the way",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I’d start with a transparent window on two monitors at different display scales. Ordinary clicks should reach the application underneath. Holding Ctrl should let me grab and throw the character without interrupting typing. I’d test those interactions before adding optional webcam gestures.",
-      "html": "I’d start with a transparent window on two monitors at different display scales. Ordinary clicks should reach the application underneath. Holding Ctrl should let me grab and throw the character without interrupting typing. I’d test those interactions before adding optional webcam gestures.",
+      "text": "I applied the same distinction to hiding the character. Counting continues, but hiding it clears the pending animation. When it comes back, it responds to what I’m doing now.",
+      "html": "I applied the same distinction to hiding the character. Counting continues, but hiding it clears the pending animation. When it comes back, it responds to what I’m doing now.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "The first prototype I’d build would test whether I can work underneath the character without accidentally moving it. Ordinary clicks should pass through to the application below. Holding Ctrl should let me grab the character instead. I’d try both behaviours on two monitors with different display scales before adding optional webcam gestures.",
+      "html": "The first prototype I’d build would test whether I can work underneath the character without accidentally moving it. Ordinary clicks should pass through to the application below. Holding Ctrl should let me grab the character instead. I’d try both behaviours on two monitors with different display scales before adding optional webcam gestures.",
       "bullet": false
     }
   ]
 }
-

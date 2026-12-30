@@ -15,14 +15,26 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I live in a basement in Vancouver, and from my desk it can be surprisingly difficult to tell whether it’s sunny, raining or already getting dark. I had an old laptop sitting around, so I gave it a job. It now runs a weather clock on Linux that I can glance at while I work.",
-      "html": "I live in a basement in Vancouver, and from my desk it can be surprisingly difficult to tell whether it’s sunny, raining or already getting dark. I had an old laptop sitting around, so I gave it a job. It now runs a weather clock on Linux that I can glance at while I work.",
+      "text": "From my basement desk in Vancouver, I can easily lose track of whether it’s bright outside, raining or already getting dark. I had an old laptop sitting around, so I turned it into a weather clock that I could read from across the room.",
+      "html": "From my basement desk in Vancouver, I can easily lose track of whether it’s bright outside, raining or already getting dark. I had an old laptop sitting around, so I turned it into a weather clock that I could read from across the room.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "What I wanted to see at a glance",
+      "html": "What I wanted to see at a glance",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "The same room at different times of day and in different weather conditions.",
-      "html": "<em>The same room at different times of day and in different weather conditions.\n</em>",
+      "text": "On most days I just want a sense of what it’s like outside. When I’m about to leave, I want the temperature and an idea of how much daylight I have left. Those two uses led me to give the picture and the numbers different jobs.",
+      "html": "On most days I just want a sense of what it’s like outside. When I’m about to leave, I want the temperature and an idea of how much daylight I have left. Those two uses led me to give the picture and the numbers different jobs.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I kept the room, desk and sleeping cat in the same place. The light and weather outside the window change with local conditions and the time of day. The clock is the largest piece of text, with the temperature, conditions and next sunrise or sunset in fixed positions.",
+      "html": "I kept the room, desk and sleeping cat in the same place. The light and weather outside the window change with local conditions and the time of day. The clock is the largest piece of text, with the temperature, conditions and next sunrise or sunset in fixed positions.",
       "bullet": false
     },
     {
@@ -30,14 +42,52 @@
       "images": [
         "/project-images/weather-clock-2.png",
         "/project-images/weather-clock-3.png"
+      ],
+      "alts": [
+        "Clear afternoon in Vancouver with the time and temperature overlaid.",
+        "The same afternoon with cloud cover and muted light."
       ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "The same time and temperature under clear and cloudy skies. The view changes while the numbers stay in place.",
+      "html": "<em>The same time and temperature under clear and cloudy skies. The view changes while the numbers stay in place.</em>",
+      "bullet": false
     },
     {
       "type": "images",
       "images": [
         "/project-images/weather-clock-4.png",
         "/project-images/weather-clock-1.png"
+      ],
+      "alts": [
+        "Morning light over Vancouver in the weather clock.",
+        "Night view showing rain and the next sunrise."
       ]
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "In the morning the display shows when the sun will set. At night it shows the next sunrise.",
+      "html": "<em>In the morning the display shows when the sun will set. At night it shows the next sunrise.</em>",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "A clock that starts with the laptop",
+      "html": "A clock that starts with the laptop",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I wanted to be able to turn it on and leave it alone. A Linux service starts at boot and draws directly to the built-in screen, so there’s no desktop or browser to set up each time.",
+      "html": "I wanted to be able to turn it on and leave it alone. A Linux service starts at boot and draws directly to the built-in screen, so there’s no desktop or browser to set up each time.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "The clock uses Open-Meteo for weather and solar times. If the connection drops, the clock keeps running and the last weather reading stays on screen while the app retries every two minutes. That keeps the display useful, although the weather can be out of date until the connection returns.",
+      "html": "The clock uses Open-Meteo for weather and solar times. If the connection drops, the clock keeps running and the last weather reading stays on screen while the app retries every two minutes. That keeps the display useful, although the weather can be out of date until the connection returns.",
+      "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
@@ -48,4 +98,3 @@
     }
   ]
 }
-

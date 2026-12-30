@@ -22,8 +22,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "A printed part kept failing inspection at the same dimension. At Ember Prototypes, I introduced mechanical tooling to set it after printing. We saved more time on rework across the batch than we spent on the extra operation.",
-      "html": "A printed part kept failing inspection at the same dimension. At Ember Prototypes, I introduced mechanical tooling to set it after printing. We saved more time on rework across the batch than we spent on the extra operation.",
+      "text": "A 3D printer couldn’t reliably hold one critical dimension. I introduced a mechanical tool to set it after printing. Every part took an extra step, but the batch finished sooner because we spent less time on rework.",
+      "html": "A 3D printer couldn’t reliably hold one critical dimension. I introduced a mechanical tool to set it after printing. Every part took an extra step, but the batch finished sooner because we spent less time on rework.",
       "bullet": false
     },
     {
@@ -41,8 +41,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "At Ember Prototypes, I built an offline Windows application around Justin Lam’s inspection algorithm. Operators can measure fine details at the customer’s requested size, preview where the pattern might peel and check the final artwork before production.",
-      "html": "At Ember Prototypes, I built an offline Windows application around Justin Lam’s inspection algorithm. Operators can measure fine details at the customer’s requested size, preview where the pattern might peel and check the final artwork before production.",
+      "text": "I built a Windows tool around Justin Lam’s inspection algorithm. It lets operators check a design at the size the customer ordered and correct details that might disappear on the finished print.",
+      "html": "I built a Windows tool around Justin Lam’s inspection algorithm. It lets operators check a design at the size the customer ordered and correct details that might disappear on the finished print.",
       "bullet": false
     },
     {
@@ -55,13 +55,13 @@
       "type": "HEADING_2",
       "text": "Halving wing-sail installation time",
       "html": "<a href=\"/projects/sailbot-encoder-coupling\">Halving wing-sail installation time</a>",
-      "href": "/projects/sailbot-encoder-coupling",
-      "bullet": false
+      "bullet": false,
+      "href": "/projects/sailbot-encoder-coupling"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I led four iterations of the coupling between the wing sail and its encoder on UBC Sailbot’s Polaris. The new assembly cut installation time by 50% while preserving the encoder’s angular resolution.",
-      "html": "I led four iterations of the coupling between the wing sail and its encoder on UBC Sailbot’s Polaris. The new assembly cut installation time by 50% while preserving the encoder’s angular resolution.",
+      "text": "I redesigned the encoder coupling on UBC Sailbot’s Polaris so the crew could connect it by lowering and turning the mast. We kept the carbon fibre intact and preserved the sensor’s angular resolution.",
+      "html": "I redesigned the encoder coupling on UBC Sailbot’s Polaris so the crew could connect it by lowering and turning the mast. We kept the carbon fibre intact and preserved the sensor’s angular resolution.",
       "bullet": false
     },
     {
@@ -74,13 +74,13 @@
       "type": "HEADING_2",
       "text": "Choosing a casting process for 80,000 wheels a year",
       "html": "<a href=\"/projects/a380-wheel-and-die\">Choosing a casting process for 80,000 wheels a year</a>",
-      "href": "/projects/a380-wheel-and-die",
-      "bullet": false
+      "bullet": false,
+      "href": "/projects/a380-wheel-and-die"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "For our RC car project, I compared three casting processes and modelled how long the die would stay occupied on each cycle. I estimated that high-pressure die casting would cost CAD $4.24 per finished wheel, $2.14 less than the next option.",
-      "html": "For our RC car project, I compared three casting processes and modelled how long the die would stay occupied on each cycle. I estimated that high-pressure die casting would cost CAD $4.24 per finished wheel, $2.14 less than the next option.",
+      "text": "I connected the rim’s strength and inertia to a production cost model. High-pressure die casting came out $2.14 cheaper per finished wheel than the next option, but CNC finishing would set the pace of the line.",
+      "html": "I connected the rim’s strength and inertia to a production cost model. High-pressure die casting came out $2.14 cheaper per finished wheel than the next option, but CNC finishing would set the pace of the line.",
       "bullet": false
     },
     {
@@ -93,13 +93,13 @@
       "type": "HEADING_2",
       "text": "Positioning a pneumatic cylinder within ±5 mm",
       "html": "<a href=\"/projects/pneumatic-control\">Positioning a pneumatic cylinder within ±5 mm</a>",
-      "href": "/projects/pneumatic-control",
-      "bullet": false
+      "bullet": false,
+      "href": "/projects/pneumatic-control"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "All six moves met the ±5 mm tolerance. I looked at how to apply proportional control with two on/off valves when a 25 ms pulse moved the piston 13 mm in one direction and just 8 mm in the other.",
-      "html": "All six moves met the ±5 mm tolerance. I looked at how to apply proportional control with two on/off valves when a 25 ms pulse moved the piston 13 mm in one direction and just 8 mm in the other.",
+      "text": "I adapted proportional control to two on/off valves by varying pulse length. Trials exposed a limit near the target, where a pulse could be too short to move the rod even though the controller still needed a correction.",
+      "html": "I adapted proportional control to two on/off valves by varying pulse length. Trials exposed a limit near the target, where a pulse could be too short to move the rod even though the controller still needed a correction.",
       "bullet": false
     },
     {
@@ -117,8 +117,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I programmed a simulated spray gun to follow a curved panel. On a Kinova Gen3 Lite, I compared our team’s exported Python programs with three recorded pick-and-place trials to check how the arm moved on the bench.",
-      "html": "I programmed a simulated spray gun to follow a curved panel. On a Kinova Gen3 Lite, I compared our team’s exported Python programs with three recorded pick-and-place trials to check how the arm moved on the bench.",
+      "text": "I programmed a simulated spray path and compared a Kinova arm’s movements with our Python code. Trial footage showed why the first missed pickup called for a height change and the next one called for better part alignment.",
+      "html": "I programmed a simulated spray path and compared a Kinova arm’s movements with our Python code. Trial footage showed why the first missed pickup called for a height change and the next one called for better part alignment.",
       "bullet": false
     },
     {
@@ -129,15 +129,15 @@
     },
     {
       "type": "HEADING_2",
-      "text": "Finding the weak corner in a hydroformed panel",
-      "html": "<a href=\"/projects/forming-limits\">Finding the weak corner in a hydroformed panel</a>",
-      "href": "/projects/forming-limits",
-      "bullet": false
+      "text": "Where a hydroformed panel could tear",
+      "html": "<a href=\"/projects/forming-limits\">Where a hydroformed panel could tear</a>",
+      "bullet": false,
+      "href": "/projects/forming-limits"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "We ran 23 simulations to see how much the clamp could influence tearing. The two locations still at risk in our best run were both near the fixed edge, so I proposed changing the die radius there.",
-      "html": "We ran 23 simulations to see how much the clamp could influence tearing. The two locations still at risk in our best run were both near the fixed edge, so I proposed changing the die radius there.",
+      "text": "After 23 forming simulations, the two locations still at risk were both beside a fixed flange. Their position explained why I proposed changing the die radius before loosening the clamp any further.",
+      "html": "After 23 forming simulations, the two locations still at risk were both beside a fixed flange. Their position explained why I proposed changing the die radius before loosening the clamp any further.",
       "bullet": false
     },
     {
@@ -154,15 +154,15 @@
     },
     {
       "type": "HEADING_2",
-      "text": "Which flights could NorthByte cut?",
-      "html": "<a href=\"/projects/northbyte-airlines\">Which flights could NorthByte cut?</a>",
-      "href": "/projects/northbyte-airlines",
-      "bullet": false
+      "text": "Which flights could NorthByte afford to cut?",
+      "html": "<a href=\"/projects/northbyte-airlines\">Which flights could NorthByte afford to cut?</a>",
+      "bullet": false,
+      "href": "/projects/northbyte-airlines"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "For this fictional airline, we investigated whether cutting flights could reduce losses while keeping service on every existing travel day. Our model suggested a potential annual gain of CAD $3.25 million, subject to passenger retention and capacity.",
-      "html": "For this fictional airline, we investigated whether cutting flights could reduce losses while keeping service on every existing travel day. Our model suggested a potential annual gain of CAD $3.25 million, subject to passenger retention and capacity.",
+      "text": "Our team modelled how a fictional airline could reduce losses while keeping service on every existing travel day. The potential $3.25 million annual gain depended on how many passengers could still make their connections.",
+      "html": "Our team modelled how a fictional airline could reduce losses while keeping service on every existing travel day. The potential $3.25 million annual gain depended on how many passengers could still make their connections.",
       "bullet": false
     },
     {
@@ -173,15 +173,15 @@
     },
     {
       "type": "HEADING_2",
-      "text": "Spotting a difficult lesson in course data",
-      "html": "<a href=\"/projects/disco-product-sprint\">Spotting a difficult lesson in course data</a>",
-      "href": "/projects/disco-product-sprint",
-      "bullet": false
+      "text": "Helping instructors decide when to intervene",
+      "html": "<a href=\"/projects/disco-product-sprint\">Helping instructors decide when to intervene</a>",
+      "bullet": false,
+      "href": "/projects/disco-product-sprint"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I led a team of four in a product sprint for Disco. We used 61 survey responses and four interviews to design a way for instructors to see when several learners were struggling with the same lesson.",
-      "html": "I led a team of four in a product sprint for Disco. We used 61 survey responses and four interviews to design a way for instructors to see when several learners were struggling with the same lesson.",
+      "text": "I led a four-person team designing a dashboard for Disco. We used learner research to help instructors distinguish a confusing lesson from an individual who might need support.",
+      "html": "I led a four-person team designing a dashboard for Disco. We used learner research to help instructors distinguish a confusing lesson from an individual who might need support.",
       "bullet": false
     },
     {
@@ -194,13 +194,13 @@
       "type": "HEADING_2",
       "text": "Peer mentorship for manufacturing students",
       "html": "<a href=\"/projects/peer-mentorship\">Peer mentorship for manufacturing students</a>",
-      "href": "/projects/peer-mentorship",
-      "bullet": false
+      "bullet": false,
+      "href": "/projects/peer-mentorship"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I proposed a way for second-year students to meet an experienced student they could turn to throughout the year. I wrote the participant handbooks and worked out how Council would match students and handle requests for a change.",
-      "html": "I proposed a way for second-year students to meet an experienced student they could turn to throughout the year. I wrote the participant handbooks and worked out how Council would match students and handle requests for a change.",
+      "text": "I proposed a way for second-year students to build a relationship with an older student before they need advice. The handbooks and operating plan cover boundaries, private rematching and the handover to future Councils.",
+      "html": "I proposed a way for second-year students to build a relationship with an older student before they need advice. The handbooks and operating plan cover boundaries, private rematching and the handover to future Councils.",
       "bullet": false
     },
     {
@@ -217,15 +217,15 @@
     },
     {
       "type": "HEADING_2",
-      "text": "OpenReader",
-      "html": "<a href=\"/projects/openreader\">OpenReader</a>",
-      "href": "/projects/openreader",
-      "bullet": false
+      "text": "OpenReader · Reading and listening offline",
+      "html": "<a href=\"/projects/openreader\">OpenReader · Reading and listening offline</a>",
+      "bullet": false,
+      "href": "/projects/openreader"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I wanted to switch between reading and listening without losing my place. That became an Android app with offline narration, editable chapter headings and bookmarks that survive changes to the layout.",
-      "html": "I wanted to switch between reading and listening without losing my place. That became an Android app with offline narration, editable chapter headings and bookmarks that survive changes to the layout.",
+      "text": "I built an Android reader that lets me correct a book’s chapter list or change the type size without losing my place. The design grew out of switching between text and offline narration.",
+      "html": "I built an Android reader that lets me correct a book’s chapter list or change the type size without losing my place. The design grew out of switching between text and offline narration.",
       "bullet": false
     },
     {
@@ -236,34 +236,34 @@
     },
     {
       "type": "HEADING_2",
-      "text": "Thyme-Me",
-      "html": "<a href=\"/projects/thyme-me\">Thyme-Me</a>",
-      "href": "/projects/thyme-me",
+      "text": "Thyme-Me · Planning study time",
+      "html": "<a href=\"/projects/thyme-me\">Thyme-Me · Planning study time</a>",
+      "bullet": false,
+      "href": "/projects/thyme-me"
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I designed a Windows app to compare the hours I budgeted for each course with the work I actually finished. The challenge was collecting enough detail to explain a busy week without making every study session a chore to record.",
+      "html": "I designed a Windows app to compare the hours I budgeted for each course with the work I actually finished. The challenge was collecting enough detail to explain a busy week without making every study session a chore to record.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I built a study timer to see how closely my plans matched the time I actually spent on each course. The most interesting part was working out how to recover a session if the app closed just as I pressed Stop.",
-      "html": "I built a study timer to see how closely my plans matched the time I actually spent on each course. The most interesting part was working out how to recover a session if the app closed just as I pressed Stop.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "SQLite, Windows, data integrity",
-      "html": "<em>SQLite, Windows, data integrity\n</em>",
+      "text": "Windows, software design, time budgets, SQLite",
+      "html": "<em>Windows, software design, time budgets, SQLite</em>",
       "bullet": false
     },
     {
       "type": "HEADING_2",
-      "text": "Searching photos by the parts they show",
-      "html": "<a href=\"/projects/local-ai-file-organisation\">Searching photos by the parts they show</a>",
-      "href": "/projects/local-ai-file-organisation",
-      "bullet": false
+      "text": "Finding photos by the parts they show",
+      "html": "<a href=\"/projects/local-ai-file-organisation\">Finding photos by the parts they show</a>",
+      "bullet": false,
+      "href": "/projects/local-ai-file-organisation"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I tend to remember what a part looks like long after I’ve forgotten the project name. I used two local AI models to organise documents by project and make photographs searchable by what they show.",
-      "html": "I tend to remember what a part looks like long after I’ve forgotten the project name. I used two local AI models to organise documents by project and make photographs searchable by what they show.",
+      "text": "I organised engineering documents by project and made assembly photos searchable by component. A single photo can help me find a connector or revisit a cable route even when I’ve forgotten the project name.",
+      "html": "I organised engineering documents by project and made assembly photos searchable by component. A single photo can help me find a connector or revisit a cable route even when I’ve forgotten the project name.",
       "bullet": false
     },
     {
@@ -276,13 +276,13 @@
       "type": "HEADING_2",
       "text": "A window for my basement",
       "html": "<a href=\"/projects/weather-clock\">A window for my basement</a>",
-      "href": "/projects/weather-clock",
-      "bullet": false
+      "bullet": false,
+      "href": "/projects/weather-clock"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I turned an old Linux laptop into a weather clock so I could see the daylight and weather outside from my desk in Vancouver.",
-      "html": "I turned an old Linux laptop into a weather clock so I could see the daylight and weather outside from my desk in Vancouver.",
+      "text": "I turned an old Linux laptop into a weather clock. The scene gives me a sense of daylight and weather from across the room, with precise readings for when I’m heading out.",
+      "html": "I turned an old Linux laptop into a weather clock. The scene gives me a sense of daylight and weather from across the room, with precise readings for when I’m heading out.",
       "bullet": false
     },
     {
@@ -299,15 +299,15 @@
     },
     {
       "type": "HEADING_2",
-      "text": "Estresso",
-      "html": "<a href=\"/projects/estresso\">Estresso</a>",
-      "href": "/projects/estresso",
-      "bullet": false
+      "text": "Estresso · Making sense of split sleep records",
+      "html": "<a href=\"/projects/estresso\">Estresso · Making sense of split sleep records</a>",
+      "bullet": false,
+      "href": "/projects/estresso"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "My watch sometimes records one night’s sleep as two sessions. I built an Android prototype that can update the morning report when the second record arrives, leaving out the time I spent awake.",
-      "html": "My watch sometimes records one night’s sleep as two sessions. I built an Android prototype that can update the morning report when the second record arrives, leaving out the time I spent awake.",
+      "text": "My Android prototype compares a night’s sleep with the previous 28 days. I designed it to handle late records consistently on both sides of that comparison and leave out time spent awake.",
+      "html": "My Android prototype compares a night’s sleep with the previous 28 days. I designed it to handle late records consistently on both sides of that comparison and leave out time spent awake.",
       "bullet": false
     },
     {
@@ -318,15 +318,15 @@
     },
     {
       "type": "HEADING_2",
-      "text": "SlimeDesk",
-      "html": "<a href=\"/projects/slimedesk\">SlimeDesk</a>",
-      "href": "/projects/slimedesk",
-      "bullet": false
+      "text": "SlimeDesk · Designing for bursts of input",
+      "html": "<a href=\"/projects/slimedesk\">SlimeDesk · Designing for bursts of input</a>",
+      "bullet": false,
+      "href": "/projects/slimedesk"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I worked out how a desktop character could react to a burst of typing without falling behind. The design counts each keystroke while combining several of them into one animation.",
-      "html": "I worked out how a desktop character could react to a burst of typing without falling behind. The design counts each keystroke while combining several of them into one animation.",
+      "text": "I specified how a desktop character could respond to rapid typing without falling behind. The counter preserves every press while the animation combines a burst into a single larger reaction.",
+      "html": "I specified how a desktop character could respond to rapid typing without falling behind. The counter preserves every press while the animation combines a burst into a single larger reaction.",
       "bullet": false
     },
     {
@@ -337,4 +337,3 @@
     }
   ]
 }
-

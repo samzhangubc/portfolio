@@ -9,40 +9,51 @@
     },
     {
       "type": "TITLE",
-      "text": "Finding a photo when I forget the filename",
-      "html": "Finding a photo when I forget the filename",
+      "text": "Finding engineering files by what I remember",
+      "html": "Finding engineering files by what I remember",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I have a habit of taking photos of assemblies so I can remember how they fit together. Months later, I can picture the connector I was interested in, but I’ve usually forgotten which project it belonged to. When I started organising my network storage, I realised that the way I look for photos is quite different from the way I look for drawings.",
-      "html": "I have a habit of taking photos of assemblies so I can remember how they fit together. Months later, I can picture the connector I was interested in, but I’ve usually forgotten which project it belonged to. When I started organising my network storage, I realised that the way I look for photos is quite different from the way I look for drawings.",
+      "text": "Months after I’ve taken a photograph of an assembly, I can often picture the connector or remember how the cable ran around a bracket. I’m much less likely to remember the filename. When organising my network storage, I realised a perfectly tidy set of project folders would still leave me opening photos one at a time.",
+      "html": "Months after I’ve taken a photograph of an assembly, I can often picture the connector or remember how the cable ran around a bracket. I’m much less likely to remember the filename. When organising my network storage, I realised a perfectly tidy set of project folders would still leave me opening photos one at a time.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "One assembly, two ways to find it",
-      "html": "One assembly, two ways to find it",
+      "text": "When a project folder is enough",
+      "html": "When a project folder is enough",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "When I need a drawing, I usually know the project name, and I’ll probably want the other drawings and reports from that project as well. I used Llama to sort those files into project folders.",
-      "html": "When I need a drawing, I usually know the project name, and I’ll probably want the other drawings and reports from that project as well. I used Llama to sort those files into project folders.",
+      "text": "If I’m looking for a drawing, I usually know which project it belongs to. Once I find it, I’ll probably want the reports and related drawings as well. I used Llama to sort those documents into project folders, keeping the files I use together in the same place.",
+      "html": "If I’m looking for a drawing, I usually know which project it belongs to. Once I find it, I’ll probably want the reports and related drawings as well. I used Llama to sort those documents into project folders, keeping the files I use together in the same place.",
+      "bullet": false
+    },
+    {
+      "type": "HEADING_1",
+      "text": "Why a photograph needs more than one label",
+      "html": "Why a photograph needs more than one label",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "A photograph of the same assembly might be useful because of the connector, the bracket beside it or the way the cable was routed. I used Qwen to describe the visible parts with tags, so I can get back to that photograph from several starting points without keeping multiple copies.",
-      "html": "A photograph of the same assembly might be useful because of the connector, the bracket beside it or the way the cable was routed. I used Qwen to describe the visible parts with tags, so I can get back to that photograph from several starting points without keeping multiple copies.",
+      "text": "The same assembly photo might help me choose a connector today and work out a cable route six months from now. Filing it under either component would mean guessing which detail I’d care about later.",
+      "html": "The same assembly photo might help me choose a connector today and work out a cable route six months from now. Filing it under either component would mean guessing which detail I’d care about later.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Both models run on a computer with an RTX 3060 and 12 GB of video memory. That lets me keep one copy of each photograph and process the collection locally.",
-      "html": "Both models run on a computer with an RTX 3060 and 12 GB of video memory. That lets me keep one copy of each photograph and process the collection locally.",
+      "text": "I used Qwen to tag the visible parts in each image. A photograph can now turn up in several searches while I keep a single copy. The tags give me a shortlist of images to inspect, and I can check the actual assembly against the original photograph.",
+      "html": "I used Qwen to tag the visible parts in each image. A photograph can now turn up in several searches while I keep a single copy. The tags give me a shortlist of images to inspect, and I can check the actual assembly against the original photograph.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Both models ran locally on a computer with an RTX 3060 and 12 GB of video memory. I could process the collection on hardware I already had and keep the photographs and drawings on my own network.",
+      "html": "Both models ran locally on a computer with an RTX 3060 and 12 GB of video memory. I could process the collection on hardware I already had and keep the photographs and drawings on my own network.",
       "bullet": false
     }
   ]
 }
-

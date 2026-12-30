@@ -28,7 +28,7 @@ Sam is at his best when a team knows what’s going wrong and needs someone to t
 - [Robot programming and testing](https://samzhang.pages.dev/projects/robotic-arm-analysis/): Sam programmed a simulated spray path over a curved panel in RoboDK. For a team pick-and-place task, he compared exported Python programs with Kinova Gen3 Lite trial footage to identify a pickup height error and a part placement problem.
 - [Local AI for engineering files](https://samzhang.pages.dev/projects/local-ai-file-organisation/): Sam used Llama to organise documents by project and Qwen to make assembly photos searchable by the components they show.
 - [OpenReader](https://samzhang.pages.dev/projects/openreader/): He built an Android reader with offline narration and bookmarks that survive changes to chapter boundaries and page layout.
-- [Thyme-Me](https://samzhang.pages.dev/projects/thyme-me/): He used SQLite to recover interrupted study sessions without counting the same time twice.
+- [Thyme-Me](https://samzhang.pages.dev/projects/thyme-me/): He designed a Windows time tracker around weekly planning. It lets students compare course and project budgets with the sessions behind them, while counting each hour once in the weekly total.
 
 ## Operations, product management and leadership
 

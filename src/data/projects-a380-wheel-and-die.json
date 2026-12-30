@@ -15,20 +15,29 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Our six-person team needed four wheels for each of 20,000 RC cars a year. I ran the ANSYS simulations and built the cost model behind our choice of high-pressure die casting in A380 aluminium. I estimated CAD $4.24 per finished wheel, with CNC machining setting the pace of production.",
-      "html": "Our six-person team needed four wheels for each of 20,000 RC cars a year. I ran the ANSYS simulations and built the cost model behind our choice of high-pressure die casting in A380 aluminium. I estimated <strong>CAD $4.24 per finished wheel</strong>, with CNC machining setting the pace of production.",
+      "text": "Our six-person team needed four wheels for each of 20,000 RC cars a year. A lighter rim would help the wheel accelerate, but removing more metal would also reduce its strength and take up machining time. I used ANSYS and a cost model to weigh those trade-offs. I estimated that high-pressure die casting in A380 aluminium would give us the lowest cost at CAD $4.24 per finished wheel.",
+      "html": "Our six-person team needed four wheels for each of 20,000 RC cars a year. A lighter rim would help the wheel accelerate, but removing more metal would also reduce its strength and take up machining time. I used ANSYS and a cost model to weigh those trade-offs. I estimated that high-pressure die casting in A380 aluminium would give us the lowest cost at <strong>CAD $4.24 per finished wheel</strong>.",
       "bullet": false
     },
     {
       "type": "images",
       "images": [
         "/project-images/a380-wheel-and-die-4.png"
+      ],
+      "alts": [
+        "Estimated cost per finished wheel in CAD. High-pressure die casting $4.24, spray-cooled low-pressure casting $6.38 and gravity casting $6.53."
       ]
     },
     {
+      "type": "NORMAL_TEXT",
+      "text": "At the proposed volume, the $2.14 gap between the two lowest estimates amounts to about $171,000 a year. That made it worth checking how sensitive the comparison was to our assumptions.",
+      "html": "<em>At the proposed volume, the $2.14 gap between the two lowest estimates amounts to about $171,000 a year. That made it worth checking how sensitive the comparison was to our assumptions.</em>",
+      "bullet": false
+    },
+    {
       "type": "HEADING_1",
-      "text": "What we learned from the first castings",
-      "html": "What we learned from the first castings",
+      "text": "From a sand casting to a production design",
+      "html": "From a sand casting to a production design",
       "bullet": false
     },
     {
@@ -39,8 +48,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "One of the first questions I had about manufacturability was which features to cast close to their final shape and which to machine afterwards. The rim was a good place to start. Changing its diameter affected the wheel’s inertia, the load it could carry and the time it might spend on a CNC machine.",
-      "html": "One of the first questions I had about manufacturability was which features to cast close to their final shape and which to machine afterwards. The rim was a good place to start. Changing its diameter affected the wheel’s inertia, the load it could carry and the time it might spend on a CNC machine.",
+      "text": "Casting the hub, spokes and rim in one piece removed the need to assemble those parts. It also meant that metal had to reach the ends of all three spokes and fill the rim before it solidified. We could finish the rim on a CNC machine, which gave us some freedom to change its diameter after casting.",
+      "html": "Casting the hub, spokes and rim in one piece removed the need to assemble those parts. It also meant that metal had to reach the ends of all three spokes and fill the rim before it solidified. We could finish the rim on a CNC machine, which gave us some freedom to change its diameter after casting.",
       "bullet": false
     },
     {
@@ -76,8 +85,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "When I refined the mesh around the highest stresses in the 52 mm A380 model, the predicted load at first yield fell from 480–490 N to 350–360 N. At a load of 250 N, however, the maximum deflection changed by only 0.0013%.",
-      "html": "When I refined the mesh around the highest stresses in the 52 mm A380 model, the predicted load at first yield fell from 480–490 N to 350–360 N. At a load of 250 N, however, the maximum deflection changed by only 0.0013%.",
+      "text": "I refined the mesh around the highest stresses in the 52 mm A380 model four times. The predicted load at first yield fell from 480–490 N before settling at 350–360 N. At a load of 250 N, the maximum deflection changed by only 0.0013%.",
+      "html": "I refined the mesh around the highest stresses in the 52 mm A380 model four times. The predicted load at first yield fell from 480–490 N before settling at <strong>350–360 N</strong>. At a load of 250 N, the maximum deflection changed by only 0.0013%.",
       "bullet": false
     },
     {
@@ -95,14 +104,14 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Had I checked only how far the wheel deflected, I would have missed a substantial change in the load it could carry before yielding. That’s why I looked at the local stress separately.",
-      "html": "Had I checked only how far the wheel deflected, I would have missed a substantial change in the load it could carry before yielding. That’s why I looked at the local stress separately.",
+      "text": "If I’d stopped refining the mesh when the deflection settled, I’d have been far too optimistic about the load the wheel could carry. The first place a rim starts to yield can be a very small region. I needed to check that the stress prediction there had settled as well.",
+      "html": "If I’d stopped refining the mesh when the deflection settled, I’d have been far too optimistic about the load the wheel could carry. The first place a rim starts to yield can be a very small region. I needed to check that the stress prediction there had settled as well.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "How the rim design affected manufacturing and assembly",
-      "html": "How the rim design affected manufacturing and assembly",
+      "text": "How the lighter rim affected machining",
+      "html": "How the lighter rim affected machining",
       "bullet": false
     },
     {
@@ -118,15 +127,9 @@
       "bullet": false
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "Casting the hub, spokes and rim in one piece meant there were no joints to assemble between them. It also meant we needed to get metal into all three spokes and around the rim before it solidified. That’s what I wanted to check with a filling simulation.",
-      "html": "Casting the hub, spokes and rim in one piece meant there were no joints to assemble between them. It also meant we needed to get metal into all three spokes and around the rim before it solidified. That’s what I wanted to check with a filling simulation.",
-      "bullet": false
-    },
-    {
       "type": "HEADING_1",
-      "text": "The wheel cooled in 5.64 seconds. The die stayed occupied.",
-      "html": "The wheel cooled in 5.64 seconds. The die stayed occupied.",
+      "text": "Which part of the casting sets the cycle time?",
+      "html": "Which part of the casting sets the cycle time?",
       "bullet": false
     },
     {
@@ -161,14 +164,20 @@
     },
     {
       "type": "HEADING_1",
-      "text": "Machining set the production rate",
-      "html": "Machining set the production rate",
+      "text": "Which machine would limit output?",
+      "html": "Which machine would limit output?",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
       "text": "With 2,000 scheduled hours a year, we needed 40 finished wheels per hour. I estimated that the casting cell could supply about 109 acceptable wheels per hour, while one CNC machine could finish 51–68. Machining would therefore set the pace of the line. Even at the slower end of that range, it could still meet our target.",
       "html": "With 2,000 scheduled hours a year, we needed 40 finished wheels per hour. I estimated that the casting cell could supply about 109 acceptable wheels per hour, while one CNC machine could finish 51–68. Machining would therefore set the pace of the line. Even at the slower end of that range, it could still meet our target.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "This changed how I interpreted the cooling result. A shorter casting cycle could free up the die casting machine for other work. To increase output from this line, though, I’d have to look at the finishing operation first.",
+      "html": "This changed how I interpreted the cooling result. A shorter casting cycle could free up the die casting machine for other work. To increase output from this line, though, I’d have to look at the finishing operation first.",
       "bullet": false
     },
     {
@@ -279,14 +288,14 @@
     },
     {
       "type": "HEADING_1",
-      "text": "What I’d check on the shop floor",
-      "html": "What I’d check on the shop floor",
+      "text": "What I’d measure before committing to tooling",
+      "html": "What I’d measure before committing to tooling",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I’d time the finishing operation on both rim sizes first. If the 52 mm wheel took longer to machine, that would affect the cost of every wheel and the capacity of the slowest operation on the line. Shortening the casting cycle further wouldn’t get us any more finished wheels while the CNC machine was busy.",
-      "html": "I’d time the finishing operation on both rim sizes first. If the 52 mm wheel took longer to machine, that would affect the cost of every wheel and the capacity of the slowest operation on the line. Shortening the casting cycle further wouldn’t get us any more finished wheels while the CNC machine was busy.",
+      "text": "I’d time the finishing operation on both rim sizes and check the yield and cycle time in a casting trial. The cost advantage survived a much slower casting cycle in my model. The question I’d most want to settle on the shop floor is how much of the CNC machine’s spare capacity the lighter rim uses up.",
+      "html": "I’d time the finishing operation on both rim sizes and check the yield and cycle time in a casting trial. The cost advantage survived a much slower casting cycle in my model. The question I’d most want to settle on the shop floor is how much of the CNC machine’s spare capacity the lighter rim uses up.",
       "bullet": false
     },
     {
@@ -297,4 +306,3 @@
     }
   ]
 }
-

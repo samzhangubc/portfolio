@@ -82,16 +82,16 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I built a Windows application that lets operators measure fine details and preview where a customer’s pattern might peel before it goes into production.",
-      "html": "I built a Windows application that lets operators measure fine details and preview where a customer’s pattern might peel before it goes into production.",
+      "text": "I built a tool that lets operators spot details likely to peel or wash away while they can still change the artwork. It checks the design at the size the customer ordered.",
+      "html": "I built a tool that lets operators spot details likely to peel or wash away while they can still change the artwork. It checks the design at the size the customer ordered.",
       "bullet": false
     },
     {
       "type": "HEADING_2",
       "text": "Halving wing-sail installation time",
       "html": "<a href=\"/projects/sailbot-encoder-coupling\">Halving wing-sail installation time</a>",
-      "href": "/projects/sailbot-encoder-coupling",
-      "bullet": false
+      "bullet": false,
+      "href": "/projects/sailbot-encoder-coupling"
     },
     {
       "type": "NORMAL_TEXT",
@@ -103,26 +103,26 @@
       "type": "HEADING_2",
       "text": "Choosing a casting process for 80,000 wheels a year",
       "html": "<a href=\"/projects/a380-wheel-and-die\">Choosing a casting process for 80,000 wheels a year</a>",
-      "href": "/projects/a380-wheel-and-die",
-      "bullet": false
+      "bullet": false,
+      "href": "/projects/a380-wheel-and-die"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "My ANSYS model showed why a wheel that cooled in under six seconds still needed over 26 seconds in the die. I used that difference to estimate the cost of a finished wheel.",
-      "html": "My ANSYS model showed why a wheel that cooled in under six seconds still needed over 26 seconds in the die. I used that difference to estimate the cost of a finished wheel.",
+      "text": "The wheels cooled in under six seconds, but the full casting took over 26. I used that difference to estimate production costs and found that machining would set the pace of the line.",
+      "html": "The wheels cooled in under six seconds, but the full casting took over 26. I used that difference to estimate production costs and found that machining would set the pace of the line.",
       "bullet": false
     },
     {
       "type": "HEADING_2",
       "text": "Positioning a pneumatic cylinder within ±5 mm",
       "html": "<a href=\"/projects/pneumatic-control\">Positioning a pneumatic cylinder within ±5 mm</a>",
-      "href": "/projects/pneumatic-control",
-      "bullet": false
+      "bullet": false,
+      "href": "/projects/pneumatic-control"
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "A 25 ms pulse moved the rod 13 mm out and only 8 mm back. I explored how to adapt proportional control to two on/off valves.",
-      "html": "A 25 ms pulse moved the rod 13 mm out and only 8 mm back. I explored how to adapt proportional control to two on/off valves.",
+      "text": "Our fixed pulses met the tolerance. I tried varying their length to approach the target faster and found where the commands became too short to move the piston.",
+      "html": "Our fixed pulses met the tolerance. I tried varying their length to approach the target faster and found where the commands became too short to move the piston.",
       "bullet": false
     },
     {
@@ -134,8 +134,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I programmed a simulated spray gun to follow a curved panel, then compared our team’s pick-and-place program with footage of a Kinova arm on the bench.",
-      "html": "I programmed a simulated spray gun to follow a curved panel, then compared our team’s pick-and-place program with footage of a Kinova arm on the bench.",
+      "text": "I programmed a spray gun to follow a curved panel and compared a robot arm’s code with trial footage to diagnose two different reasons the gripper missed its pickup.",
+      "html": "I programmed a spray gun to follow a curved panel and compared a robot arm’s code with trial footage to diagnose two different reasons the gripper missed its pickup.",
       "bullet": false
     },
     {

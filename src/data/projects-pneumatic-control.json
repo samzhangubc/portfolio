@@ -15,20 +15,26 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "We had to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. All six moves we recorded with fixed 25 ms pulses met the tolerance. What interested me was how to make a smaller correction near the target when I couldn’t open a valve partway.",
-      "html": "We had to stop a pneumatic cylinder within 5 mm of a target using two on/off valves, an ultrasonic sensor and a CLICK PLC. All six moves we recorded with fixed 25 ms pulses met the tolerance. What interested me was how to make a smaller correction near the target when I couldn’t open a valve partway.",
+      "text": "Our pneumatic cylinder had to stop within ±5 mm of a target. We met that requirement on all six recorded moves. I wanted to see whether we could get there faster by taking large steps at first and smaller ones near the target. The catch was that our valves could only open or close.",
+      "html": "Our pneumatic cylinder had to stop within <strong>±5 mm</strong> of a target. We met that requirement on all six recorded moves. I wanted to see whether we could get there faster by taking large steps at first and smaller ones near the target. The catch was that our valves could only open or close.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "What we programmed and tested",
-      "html": "What we programmed and tested",
+      "text": "What did a passing result tell us?",
+      "html": "What did a passing result tell us?",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "We programmed the PLC to compare the measured position with the target, pulse the appropriate valve and check again. I organised the test results and wrote the technical report. With a fixed pulse of 25 ms, the mean absolute error was 2.33 mm.",
-      "html": "We programmed the PLC to compare the measured position with the target, pulse the appropriate valve and check again. I organised the test results and wrote the technical report. With a fixed pulse of 25 ms, the mean absolute error was <strong>2.33 mm</strong>.",
+      "text": "We programmed a CLICK programmable logic controller (PLC) to read an ultrasonic position sensor, compare the reading with the target and open the valve that would move the piston in the right direction. After each pulse it waited, measured again and decided whether another move was needed.",
+      "html": "We programmed a CLICK programmable logic controller (PLC) to read an ultrasonic position sensor, compare the reading with the target and open the valve that would move the piston in the right direction. After each pulse it waited, measured again and decided whether another move was needed.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I organised the results and wrote the technical report. With fixed 25 ms pulses, the mean absolute error across six moves was 2.33 mm. The worst error was 4 mm in either direction.",
+      "html": "I organised the results and wrote the technical report. With fixed 25 ms pulses, the mean absolute error across six moves was <strong>2.33 mm</strong>. The worst error was 4 mm in either direction.",
       "bullet": false
     },
     {
@@ -93,8 +99,8 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "Our two largest errors were both 4 mm. On the way out, the piston stopped at 196 mm against a 200 mm target. On the way back, it stopped at 184 mm against a 180 mm target. In both cases, the controller had done exactly what we’d asked it to do. As soon as the piston was within 5 mm of the target, it stopped making corrections.",
-      "html": "Our two largest errors were both 4 mm. On the way out, the piston stopped at 196 mm against a 200 mm target. On the way back, it stopped at 184 mm against a 180 mm target. In both cases, the controller had done exactly what we’d asked it to do. As soon as the piston was within 5 mm of the target, it stopped making corrections.",
+      "text": "On one move the piston stopped at 196 mm on the way to 200 mm. The PLC could still see the 4 mm error. We’d programmed it to accept anything from 195 to 205 mm, so it had no reason to make another correction. That interval is the controller’s deadband.",
+      "html": "On one move the piston stopped at 196 mm on the way to 200 mm. The PLC could still see the 4 mm error. We’d programmed it to accept anything from 195 to 205 mm, so it had no reason to make another correction. That interval is the controller’s deadband.",
       "bullet": false
     },
     {
@@ -117,8 +123,8 @@
     },
     {
       "type": "HEADING_1",
-      "text": "Would a shorter pulse bring us closer?",
-      "html": "Would a shorter pulse bring us closer?",
+      "text": "Why smaller steps might leave the same error",
+      "html": "Why smaller steps might leave the same error",
       "bullet": false
     },
     {
@@ -129,44 +135,38 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "We’d overlooked one thing, though. The controller still accepted the same range of final positions. We also hadn’t recorded individual endpoints or travel times for the shorter pulses, so we couldn’t tell whether the final positions were more accurate or how much longer each move took.",
-      "html": "We’d overlooked one thing, though. The controller still accepted the same range of final positions. We also hadn’t recorded individual endpoints or travel times for the shorter pulses, so we couldn’t tell whether the final positions were more accurate or how much longer each move took.",
+      "text": "The first thing I’d changed was how far the piston moved in one step. I’d left the stopping rule alone. A piston that reached 196 mm would still stop there. We hadn’t recorded endpoints or travel times at 15 ms, so the smaller steps alone couldn’t tell us whether accuracy or speed had improved.",
+      "html": "The first thing I’d changed was how far the piston moved in one step. I’d left the stopping rule alone. A piston that reached 196 mm would still stop there. We hadn’t recorded endpoints or travel times at 15 ms, so the smaller steps alone couldn’t tell us whether accuracy or speed had improved.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "Adapting proportional control to on/off valves",
-      "html": "Adapting proportional control to on/off valves",
+      "text": "Applying proportional control through timing",
+      "html": "Applying proportional control through timing",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "The part of PID control I wanted to borrow was the proportional term. As the position error gets smaller, so should the correction. With these valves, I could vary the time each valve stayed open.",
-      "html": "The part of PID control I wanted to borrow was the proportional term. As the position error gets smaller, so should the correction. With these valves, I could vary the time each valve stayed open.",
+      "text": "The idea I borrowed from PID control was to make the correction proportional to the remaining error. I couldn’t open a valve halfway, but I could vary how long it stayed open. I proposed using longer pulses far from the target and shortening them as the piston approached.",
+      "html": "The idea I borrowed from PID control was to make the correction proportional to the remaining error. I couldn’t open a valve halfway, but I could vary how long it stayed open. I proposed using longer pulses far from the target and shortening them as the piston approached.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I proposed using the size of the position error to set the pulse duration. We tried longer pulses when the piston was far from the target and shorter ones as it approached. That gave us a way to vary the size of a correction even though the valve itself had only two states.",
-      "html": "I proposed using the size of the position error to set the pulse duration. We tried longer pulses when the piston was far from the target and shorter ones as it approached. That gave us a way to vary the size of a correction even though the valve itself had only two states.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I wanted to tune extension and retraction separately. At the same pressure and pulse length, the rod had travelled 13 mm one way and 8 mm the other. The same position error called for a different pulse depending on the direction of travel.",
-      "html": "I wanted to tune extension and retraction separately. At the same pressure and pulse length, the rod had travelled 13 mm one way and 8 mm the other. The same position error called for a different pulse depending on the direction of travel.",
+      "text": "The 13 mm and 8 mm measurements gave me a reason to tune the two directions separately. If I used the same timing for both, the controller would make a much larger correction on extension than on retraction for the same error.",
+      "html": "The 13 mm and 8 mm measurements gave me a reason to tune the two directions separately. If I used the same timing for both, the controller would make a much larger correction on extension than on retraction for the same error.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "When the pulse was too short to move the piston",
-      "html": "When the pulse was too short to move the piston",
+      "text": "What happened when the command got too small",
+      "html": "What happened when the command got too small",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "We found that the piston could stop just outside the ±5 mm tolerance. The PLC was still calling for a correction, but the error was now so small that the resulting pulse couldn’t move the rod. Each time the PLC checked the position, it saw the same error and issued the same ineffective command.",
-      "html": "We found that the piston could stop just outside the ±5 mm tolerance. The PLC was still calling for a correction, but the error was now so small that the resulting pulse couldn’t move the rod. Each time the PLC checked the position, it saw the same error and issued the same ineffective command.",
+      "text": "When we tried variable pulses, the piston sometimes settled just outside tolerance. The error was small enough that the next pulse couldn’t move the rod. The PLC saw the same error again and kept asking for the same ineffective correction.",
+      "html": "When we tried variable pulses, the piston sometimes settled just outside tolerance. The error was small enough that the next pulse couldn’t move the rod. The PLC saw the same error again and kept asking for the same ineffective correction.",
       "bullet": false
     },
     {
@@ -177,10 +177,9 @@
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "The six recorded endpoints describe the fixed 25 ms trials. To measure the effect of the new logic, I’d repeat the same moves in both directions and compare settling time, final error and the number of corrections.",
-      "html": "The six recorded endpoints describe the fixed 25 ms trials. To measure the effect of the new logic, I’d repeat the same moves in both directions and compare settling time, final error and the number of corrections.",
+      "text": "This was the physical limit I’d missed when translating the control idea into ladder logic. A shorter pulse can make a smaller correction only down to the point where the piston stops responding. I’d measure the shortest reliable pulse in each direction, then repeat the original six moves and compare settling time, final error and the number of corrections. The fixed-pulse results give us a baseline for that test.",
+      "html": "This was the physical limit I’d missed when translating the control idea into ladder logic. A shorter pulse can make a smaller correction only down to the point where the piston stops responding. I’d measure the shortest reliable pulse in each direction, then repeat the original six moves and compare settling time, final error and the number of corrections. The fixed-pulse results give us a baseline for that test.",
       "bullet": false
     }
   ]
 }
-

@@ -9,20 +9,20 @@
     },
     {
       "type": "TITLE",
-      "text": "Where was the panel most likely to tear?",
-      "html": "Where was the panel most likely to tear?",
+      "text": "Tracing the risk of tearing in a hydroformed panel",
+      "html": "Tracing the risk of tearing in a hydroformed panel",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "We were trying to form a 2 mm aluminium body panel by pressing the sheet into a die with fluid pressure. Because the clamp controls how much material can slide in from the edges, we wanted to see whether adjusting it would keep the sheet from tearing. After 23 simulations, the most useful clue was where the two remaining problem areas appeared.",
-      "html": "We were trying to form a 2 mm aluminium body panel by pressing the sheet into a die with fluid pressure. Because the clamp controls how much material can slide in from the edges, we wanted to see whether adjusting it would keep the sheet from tearing. After 23 simulations, the most useful clue was where the two remaining problem areas appeared.",
+      "text": "Our team had to form a 2 mm aluminium automotive body panel by using fluid pressure to push the sheet into a die. After 23 simulations, two areas still exceeded our conservative forming limit. Both were beside the same fixed edge. That pointed me towards a change in the die itself after we’d spent most of the study adjusting the clamp.",
+      "html": "Our team had to form a 2 mm aluminium automotive body panel by using fluid pressure to push the sheet into a die. After <strong>23 simulations</strong>, two areas still exceeded our conservative forming limit. Both were beside the same fixed edge. That pointed me towards a change in the die itself after we’d spent most of the study adjusting the clamp.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "Choosing the sheet material",
-      "html": "Choosing the sheet material",
+      "text": "Selecting an alloy that could take the shape",
+      "html": "Selecting an alloy that could take the shape",
       "bullet": false
     },
     {
@@ -33,20 +33,38 @@
     },
     {
       "type": "NORMAL_TEXT",
+      "text": "As a patch of sheet stretches and hardens, it becomes harder to stretch it further. That helps spread the deformation across the rest of the sheet and delays local thinning. Lower flow stress also reduces the force the press needs to supply.",
+      "html": "As a patch of sheet stretches and hardens, it becomes harder to stretch it further. That helps spread the deformation across the rest of the sheet and delays local thinning. Lower flow stress also reduces the force the press needs to supply.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
       "text": "We fitted a hardening curve to each set of tensile data. Aluminium 1100 had the highest strain-hardening exponent and the greatest uniform elongation at 14.49%. We therefore chose it for the forming simulations.",
       "html": "We fitted a hardening curve to each set of tensile data. Aluminium 1100 had the highest strain-hardening exponent and the greatest uniform elongation at 14.49%. We therefore chose it for the forming simulations.",
       "bullet": false
     },
     {
       "type": "HEADING_1",
-      "text": "How tightly should we hold the sheet?",
-      "html": "How tightly should we hold the sheet?",
+      "text": "Letting material into the die without losing the seal",
+      "html": "Letting material into the die without losing the seal",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "The pressure pushes the sheet into the cavity. Some of the material needed to cover that extra surface can slide in from the edge. Whatever can’t slide in has to come from stretching the sheet itself.",
+      "html": "The pressure pushes the sheet into the cavity. Some of the material needed to cover that extra surface can slide in from the edge. Whatever can’t slide in has to come from stretching the sheet itself.",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
       "text": "With too much friction at the clamp, the sheet couldn’t slide into the die easily and had to stretch further to take its shape. Loosening the clamp allowed more material to feed in, although it also increased the risk of wrinkles and a poor pressure seal.",
       "html": "With too much friction at the clamp, the sheet couldn’t slide into the die easily and had to stretch further to take its shape. Loosening the clamp allowed more material to feed in, although it also increased the risk of wrinkles and a poor pressure seal.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "Starting from a clamp pressure of 50 MPa and a friction coefficient of 0.57, we varied both in ANSYS. I compared the strains along the two principal directions at ten points on the panel with a conservative forming limit. A point above the limit indicated a risk of local failure.",
+      "html": "Starting from a clamp pressure of 50 MPa and a friction coefficient of 0.57, we varied both in ANSYS. I compared the strains along the two principal directions at ten points on the panel with a conservative forming limit. A point above the limit indicated a risk of local failure.",
       "bullet": false
     },
     {
@@ -62,29 +80,28 @@
       "bullet": false
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "In our best run, the clamp pressure was 25 MPa and the friction coefficient was 0.05. The left flange moved inwards by 27.4 mm, and eight of the ten locations passed our check. Both remaining problem areas were around the lower right corner, where the model held the flange fixed.",
-      "html": "In our best run, the clamp pressure was 25 MPa and the friction coefficient was 0.05. The left flange moved inwards by 27.4 mm, and eight of the ten locations passed our check. Both remaining problem areas were around the lower right corner, where the model held the flange fixed.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I found it useful to look at those two points on the panel as well as on the forming-limit plot. A score of eight out of ten told us how many locations passed. Seeing both failures beside the fixed flange told us which part of the tooling was worth changing.",
-      "html": "I found it useful to look at those two points on the panel as well as on the forming-limit plot. A score of eight out of ten told us how many locations passed. Seeing both failures beside the fixed flange told us which part of the tooling was worth changing.",
-      "bullet": false
-    },
-    {
       "type": "HEADING_1",
-      "text": "Why I’d change the die next",
-      "html": "Why I’d change the die next",
+      "text": "Why the locations mattered more than the pass count",
+      "html": "Why the locations mattered more than the pass count",
       "bullet": false
     },
     {
       "type": "NORMAL_TEXT",
-      "text": "I could see a downside to loosening the left clamp further. We’d risk losing the seal, and the material beside the fixed edge would still have to stretch around the same tight corner. I’d increase the radius there and compare the strains at those two locations while keeping the clamp settings unchanged.",
-      "html": "I could see a downside to loosening the left clamp further. We’d risk losing the seal, and the material beside the fixed edge would still have to stretch around the same tight corner. I’d increase the radius there and compare the strains at those two locations while keeping the clamp settings unchanged.",
+      "text": "In run 19, at 25 MPa and a friction coefficient of 0.05, the left flange drew in by 27.4 mm. Eight of the ten points fell within our limit. Both exceptions were at the lower right corner, next to the flange that the model held fixed.",
+      "html": "In run 19, at <strong>25 MPa</strong> and a friction coefficient of <strong>0.05</strong>, the left flange drew in by 27.4 mm. Eight of the ten points fell within our limit. Both exceptions were at the lower right corner, next to the flange that the model held fixed.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "If the two points had been near the sliding edge, I’d have had a reason to keep working on the clamp. Instead, loosening it further on the left would put the seal at risk while leaving the tight bend on the right in place.",
+      "html": "If the two points had been near the sliding edge, I’d have had a reason to keep working on the clamp. Instead, loosening it further on the left would put the seal at risk while leaving the tight bend on the right in place.",
+      "bullet": false
+    },
+    {
+      "type": "NORMAL_TEXT",
+      "text": "I proposed increasing the die radius at that corner so the sheet could take the bend more gradually. I’d rerun the model at the same clamp settings and compare all ten points. That would show whether the change relieved the two critical locations or shifted the strain somewhere else.",
+      "html": "I proposed increasing the die radius at that corner so the sheet could take the bend more gradually. I’d rerun the model at the same clamp settings and compare all ten points. That would show whether the change relieved the two critical locations or shifted the strain somewhere else.",
       "bullet": false
     }
   ]
 }
-
