@@ -1,26 +1,83 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import DocContent from '../components/DocContent.astro';
 import TimeLine from '../components/cv/TimeLine.astro';
 import cv from '../data/cv.json';
-const groups=[];
-for(const b of cv.blocks.slice(3)){
- if(b.type==="HEADING_1") groups.push({title:b.text,items:[],blocks:[]});
- else if(b.type==="HEADING_2") groups.at(-1).items.push({title:b.text,blocks:[]});
- else if(b.href!=="/about/") {
-  const g=groups.at(-1);
-  if(g.items.length) g.items.at(-1).blocks.push(b); else g.blocks.push(b);
- }
-}
-const main=groups.filter(g=>g.title!=="Robotics and community roles");
-const other=groups.find(g=>g.title==="Robotics and community roles");
+const { education } = cv;
 ---
-<BaseLayout title="Experience | Sam Zhang" sideBarActiveItemID="cv">
-  <DocContent blocks={cv.blocks.slice(0,2)} />
-  <div class="flex flex-wrap gap-3 my-6"><a class="btn btn-primary" href="/Sam_Zhang_Resume.pdf">Download résumé (PDF)</a><a class="btn btn-outline" href="/contact">Get in touch</a></div>
-  {main.map(g=><section class="mt-8"><h2 class="text-2xl font-bold mb-4">{g.title}</h2><DocContent blocks={g.blocks}/><div class="time-line-container grid gap-5">{g.items.map(i=><TimeLine title={i.title} subtitle={i.blocks[0]?.text}><DocContent blocks={i.blocks.slice(1)}/></TimeLine>)}</div></section>)}
-  {other&&<details class="calculation my-8"><summary>{other.title}</summary><div class="time-line-container grid gap-5 mt-5">{other.items.map(i=><TimeLine title={i.title} subtitle={i.blocks[0]?.text}><DocContent blocks={i.blocks.slice(1)}/></TimeLine>)}</div></details>}
-  <div id="about" class="mt-10 border-t border-base-300 pt-5">
-    <a class="link" href="/about/">Why I chose manufacturing engineering</a>
+<BaseLayout
+  title="Experience | Sam Zhang"
+  description="Sam Zhang’s manufacturing and mechanical engineering work at Ember Prototypes, UBC Sailbot, design teams and student organisations."
+  sideBarActiveItemID="cv"
+>
+  <header class="portfolio-copy">
+    <p class="eyebrow"><strong>SAM ZHANG &nbsp; / &nbsp; VANCOUVER, BC</strong></p>
+    <h1>{cv.title}</h1>
+    <p class="intro">{cv.intro}</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="/Sam_Zhang_Resume.pdf" download>Download résumé (PDF)</a>
+      <a class="btn btn-outline" href="/contact/">Get in touch</a>
+    </div>
+  </header>
+  <nav class="jump" aria-label="On this page">
+    {cv.sections.map(s => <a href={'#' + s.id}>{s.label}</a>)}
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+  </nav>
+  {cv.sections.map(section => (
+    <section aria-labelledby={section.id}>
+      <h2 id={section.id}>{section.title}</h2>
+      <div class="time-line-container">
+        {section.entries.map(entry => <TimeLine {...entry} />)}
+      </div>
+    </section>
+  ))}
+  <details class="additional">
+    <summary>More community roles</summary>
+    <div class="time-line-container">
+      {cv.additional.map(entry => <TimeLine {...entry} />)}
+    </div>
+  </details>
+  <section aria-labelledby="education">
+    <h2 id="education">Education and certification</h2>
+    <div class="time-line-container">
+      <TimeLine name={education.school} position={education.degree} dates={education.dates}
+        paragraphs={[education.awards]} />
+      <TimeLine name={education.certification} position="The Council for Six Sigma Certification" dates="May 2026" paragraphs={[]} />
+    </div>
+  </section>
+  <section aria-labelledby="skills">
+    <h2 id="skills">Technical skills</h2>
+    <dl>
+      {cv.skills.map(([name, description]) => (
+        <div><dt>{name}</dt><dd set:html={description} /></div>
+      ))}
+    </dl>
+  </section>
+  <div id="about" class="links">
+    <a href="/projects/">Browse projects</a>
+    <a href="/about/">Why I chose manufacturing engineering</a>
   </div>
 </BaseLayout>
+<style>
+  header.portfolio-copy .intro { max-width: 68ch; font-size: 1.1rem; line-height: 1.6; }
+  .actions, .jump, .links { display: flex; flex-wrap: wrap; align-items: center; }
+  .actions { margin-block: 1.4rem 2rem; gap: .75rem; }
+  .portfolio-copy .actions a { text-decoration: none; }
+  .portfolio-copy .actions a.btn-primary, .portfolio-copy .actions a.btn-outline:hover { color: white; }
+  .jump, .links { gap: .45rem 1.5rem; padding-block: .9rem; border-block: 1px solid #ddd; }
+  .jump a, .links a, dd :global(a) { text-decoration: underline; text-underline-offset: .2em; }
+  .jump a { font-size: .94rem; font-weight: 550; padding-block: .25rem; }
+  h2 { margin: 2.35rem 0 1.35rem; font-size: clamp(1.44rem, 3vw, 1.75rem); line-height: 1.25; font-weight: 680; }
+  .additional { margin: 1.6rem 0; border-block: 1px solid #ddd; padding-block: 1rem; }
+  summary { font-weight: 620; cursor: pointer; }
+  .additional[open] summary { margin-bottom: 1.4rem; }
+  dl > div { display: grid; grid-template-columns: minmax(11rem, 29%) 1fr; gap: 1rem; padding: .95rem 0; border-top: 1px solid #e2e2e2; line-height: 1.6; }
+  dt { font-weight: 620; }
+  .links { border-bottom: 0; margin-top: 1rem; padding-top: 1.4rem; }
+  @media (max-width: 640px) {
+    .actions { margin-bottom: 1.5rem; }
+    .jump { gap: .3rem 1.15rem; }
+    dl > div { display: block; }
+    dt { margin-bottom: .4rem; }
+  }
+</style>
