@@ -1,11 +1,19 @@
 ---
-const { title, img, desc, url, tags } = Astro.props;
+import { Image } from 'astro:assets';
+import type { Project } from '../data/projects';
+import { asset, widthsFor } from '../data/images';
+
+type Props = Pick<Project, 'title' | 'cardTitle' | 'cover' | 'url' | 'description' | 'status' | 'methods'>;
+const { title, cardTitle, cover, description, url, status, methods } = Astro.props;
+const src = cover && asset(cover.file);
 ---
 <a href={url} class="project-card">
-  {img && <img src={img} alt="" width="320" height="220" class="project-thumbnail" loading="lazy" />}
+  {cover && src && <Image src={src} alt="" width={Math.min(src.width, 1040)} widths={widthsFor(src, [260, 400, 520, 800, 1040])}
+    sizes="(max-width: 640px) 95vw, 250px" format="webp" loading="lazy"
+    class:list={['project-thumbnail', !cover.file.endsWith('.png') && 'photo']} />}
   <div class="grow">
-    <h3 class="text-xl font-bold">{title}</h3>
-    <p class="mt-2 mb-3 leading-relaxed">{desc}</p>
-    {tags && <p class="methods">{tags}</p>}
+    <h3 class="text-xl font-bold">{cardTitle ?? title}</h3>
+    <p class="mt-2 mb-3 leading-relaxed">{description}</p>
+    <p class="methods">{status && <strong>{status} · </strong>}{methods.join(', ')}</p>
   </div>
 </a>

@@ -1,10 +1,12 @@
 ---
+import Inline from '../Inline.astro';
+import { richText, type RichText } from '../../data/content';
 interface Props {
   name: string;
   position: string;
   dates: string;
-  paragraphs: string[];
-  more?: string[];
+  paragraphs: RichText[];
+  more?: RichText[];
 }
 const { name, position, dates, paragraphs, more } = Astro.props;
 ---
@@ -14,11 +16,11 @@ const { name, position, dates, paragraphs, more } = Astro.props;
     <span>{dates}</span>
   </header>
   <p class="position">{position}</p>
-  {paragraphs.map(text => <p set:html={text} />)}
+  {paragraphs.map(text => <p><Inline content={richText.parse(text)} /></p>)}
   {more?.length && (
     <details>
       <summary>More from {name}</summary>
-      {more.map(text => <p set:html={text} />)}
+      {more.map(text => <p><Inline content={richText.parse(text)} /></p>)}
     </details>
   )}
 </article>
@@ -28,11 +30,11 @@ const { name, position, dates, paragraphs, more } = Astro.props;
   details p:first-of-type { margin-top: 0; }
   article { position: relative; padding-left: 1.55rem; display: flow-root; }
   article:not(:last-child) { padding-bottom: 1.9rem; }
-  article:not(:last-child)::before { content: ''; position: absolute; top: .85rem; bottom: -.85rem; left: 5px; border-left: 1px solid #ccc; }
-  article::after { content: ''; position: absolute; top: .5rem; left: 0; height: 11px; width: 11px; border-radius: 50%; background: #151515; }
+  article:not(:last-child)::before { content: ''; position: absolute; top: .85rem; bottom: -.85rem; left: 5px; border-left: 1px solid var(--rule); }
+  article::after { content: ''; position: absolute; top: .5rem; left: 0; height: 11px; width: 11px; border-radius: 50%; background: var(--ink); }
   header { display: flex; align-items: baseline; gap: .2rem 1rem; justify-content: space-between; }
   h3 { font-size: 1.22rem; font-weight: 660; line-height: 1.34; }
-  header span, .position { font-size: .95rem; color: #505050; font-weight: 500; }
+  header span, .position { font-size: .95rem; color: var(--muted); font-weight: 500; }
   header span { flex: none; font-variant-numeric: tabular-nums; }
   .position { margin: .15rem 0 0; line-height: 1.5; }
   p { max-width: 73ch; line-height: 1.65; margin-top: .75rem; text-wrap: pretty; }

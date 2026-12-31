@@ -7,11 +7,19 @@ import { ViewTransitions } from "astro:transitions";
 
 import { SITE_TITLE, SITE_DESCRIPTION, TRANSITION_API } from "../config";
 
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  imageAlt?: string;
+  ogType?: string;
+  sideBarActiveItemID?: string;
+}
 const {
   image,
+  imageAlt,
   title = SITE_TITLE,
   description = SITE_DESCRIPTION,
-  includeSidebar = true,
   sideBarActiveItemID,
   ogType,
 } = Astro.props;
@@ -20,7 +28,7 @@ const {
 <!doctype html>
 <html lang="en" data-theme="lofi">
   <head>
-    <BaseHead title={title} description={description} image={image} ogType={ogType} />
+    <BaseHead title={title} description={description} image={image} imageAlt={imageAlt} ogType={ogType} />
     {TRANSITION_API && <ViewTransitions />}
   </head>
   <body>
@@ -28,7 +36,7 @@ const {
     <div class="bg-base-100 drawer lg:drawer-open">
       <input aria-label="Toggle navigation" id="my-drawer" type="checkbox" class="drawer-toggle" />
       <div class="drawer-content bg-base-100">
-        <Header title={SITE_TITLE} />
+        <Header />
         <div class="md:flex md:justify-center min-h-[85vh]">
           <main id="main" tabindex="-1" class="p-6 pt-10 w-full max-w-[900px] min-w-0">
             <slot />
@@ -36,8 +44,7 @@ const {
         </div>
         <Footer />
       </div>
-      {includeSidebar && <SideBar sideBarActiveItemID={sideBarActiveItemID} />}
+      <SideBar sideBarActiveItemID={sideBarActiveItemID} />
     </div>
   </body>
 </html>
-

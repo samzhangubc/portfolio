@@ -1,86 +1,77 @@
 {
-  "name": "Batch quality control",
+  "title": "How an extra step increased batch output",
+  "context": "EMBER PROTOTYPES",
+  "role": "Manufacturing and Mechanical Engineering Intern",
+  "outcome": "A tooling step after printing saved more time in rework than it added to each batch.",
+  "methods": [
+    "Process improvement",
+    "mechanical tooling",
+    "quality control"
+  ],
+  "period": "Jan – Aug 2026",
+  "description": "A 3D printer couldn’t reliably hold one critical dimension. I introduced a mechanical tool to set it after printing. Every part took an extra step, but the batch finished sooner because we spent less time on rework.",
+  "cover": "ember-printer.webp",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "EMBER PROTOTYPES   /   MANUFACTURING ENGINEERING CO-OP",
-      "html": "<strong>EMBER PROTOTYPES   /   MANUFACTURING ENGINEERING CO-OP\n</strong>",
-      "bullet": false
-    },
-    {
-      "type": "TITLE",
-      "text": "How an extra step increased batch output",
-      "html": "How an extra step increased batch output",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "At Ember Prototypes, I added a mechanical operation to every part in a batch of 3D prints. Even the parts that would have passed inspection took longer to make. Yet by the end of the day, more finished parts were getting through inspection. The difference came from how much time we were spending on rework.",
-      "html": "At Ember Prototypes, I added a mechanical operation to every part in a batch of 3D prints. Even the parts that would have passed inspection took longer to make. Yet by the end of the day, <strong>more finished parts were getting through inspection</strong>. The difference came from how much time we were spending on rework.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "Which operation should control the dimension?",
-      "html": "Which operation should control the dimension?",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "One dimension accounted for more inspection failures than any other feature. It had a tighter tolerance than the printer could reliably hold. Checking every part would tell us which ones had missed it, but we’d still have to do something about each failed part.",
-      "html": "One dimension accounted for more inspection failures than any other feature. It had a tighter tolerance than the printer could reliably hold. Checking every part would tell us which ones had missed it, but we’d still have to do something about each failed part.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I wanted to keep the advantage of printing a whole batch together. The printer could already produce the rest of the geometry reliably, so I introduced mechanical tooling to set just the critical dimension after printing. That gave us control over the dimension independently of the printer’s positioning accuracy.",
-      "html": "I wanted to keep the advantage of printing a whole batch together. The printer could already produce the rest of the geometry reliably, so I introduced mechanical tooling to set just the critical dimension after printing. That gave us control over the dimension independently of the printer’s positioning accuracy.",
-      "bullet": false
-    },
-    {
-      "type": "images",
-      "images": [
-        "/project-images/ember-printer.webp"
-      ],
-      "alts": [
-        "A hand positioning an illuminated assembly beneath a printer head."
+      "type": "paragraph",
+      "content": [
+        "At Ember Prototypes, I added a mechanical operation to every part in a batch of 3D prints. Even the parts that would have passed inspection took longer to make. Yet by the end of the day, ",
+        {
+          "text": "more finished parts were getting through inspection",
+          "strong": true
+        },
+        ". The difference came from how much time we were spending on rework."
       ]
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "A printer setup I worked on at Ember Prototypes.",
-      "html": "A printer setup I worked on at Ember Prototypes.",
-      "bullet": false
+      "type": "heading",
+      "text": "Which operation should control the dimension?"
     },
     {
-      "type": "HEADING_1",
-      "text": "How much extra work could we afford?",
-      "html": "How much extra work could we afford?",
-      "bullet": false
+      "type": "paragraph",
+      "content": "One dimension accounted for more inspection failures than any other feature. It had a tighter tolerance than the printer could reliably hold. Checking every part would tell us which ones had missed it, but we’d still have to do something about each failed part."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "If I compared two good parts, one made each way, I’d choose the original process. That comparison would leave out all the time it took to get the failed parts through inspection.",
-      "html": "If I compared two good parts, one made each way, I’d choose the original process. That comparison would leave out all the time it took to get the failed parts through inspection.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I wanted to keep the advantage of printing a whole batch together. The printer could already produce the rest of the geometry reliably, so I introduced mechanical tooling to set just the critical dimension after printing. That gave us control over the dimension independently of the printer’s positioning accuracy."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The useful comparison was the time needed to finish an entire batch. The new operation cost us time on every part. Its benefit came only from the rework we avoided. To work out how long the operation could take before we lost that benefit, I’d divide the rework time saved by the total number of parts in the batch.",
-      "html": "The useful comparison was the time needed to finish an entire batch. The new operation cost us time on every part. Its benefit came only from the rework we avoided. To work out how long the operation could take before we lost that benefit, I’d divide the rework time saved by the total number of parts in the batch.",
-      "bullet": false
+      "type": "figure",
+      "images": [
+        {
+          "file": "ember-printer.webp",
+          "alt": "A hand positioning an illuminated assembly beneath a printer head."
+        }
+      ],
+      "compact": true,
+      "caption": "A printer setup I worked on at Ember Prototypes."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "In production, the time we saved on rework exceeded the time we spent setting the dimension. That’s what made this a capacity improvement as well as a quality improvement. It also changed what I look for when I time an operation. I want to know how often a part has to come back through it.",
-      "html": "In production, the time we saved on rework exceeded the time we spent setting the dimension. That’s what made this a capacity improvement as well as a quality improvement. It also changed what I look for when I time an operation. I want to know how often a part has to come back through it.",
-      "bullet": false
+      "type": "heading",
+      "text": "How much extra work could we afford?"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "On another project at Ember, I had the chance to catch a manufacturing problem even earlier, while the customer’s artwork was still on screen.",
-      "html": "On another project at Ember, I had the chance to catch a manufacturing problem even earlier, <a href=\"/projects/custom-plate-validator\">while the customer’s artwork was still on screen</a>.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "If I compared two good parts, one made each way, I’d choose the original process. That comparison would leave out all the time it took to get the failed parts through inspection."
+    },
+    {
+      "type": "paragraph",
+      "content": "The useful comparison was the time needed to finish an entire batch. The new operation cost us time on every part. Its benefit came only from the rework we avoided. To work out how long the operation could take before we lost that benefit, I’d divide the rework time saved by the total number of parts in the batch."
+    },
+    {
+      "type": "paragraph",
+      "content": "In production, the time we saved on rework exceeded the time we spent setting the dimension. That’s what made this a capacity improvement as well as a quality improvement. It also changed what I look for when I time an operation. I want to know how often a part has to come back through it."
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        "On another project at Ember, I had the chance to catch a manufacturing problem even earlier, ",
+        {
+          "text": "while the customer’s artwork was still on screen",
+          "href": "/projects/custom-plate-validator/"
+        },
+        "."
+      ]
     }
   ]
 }

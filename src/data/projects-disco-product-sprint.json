@@ -1,71 +1,51 @@
 {
-  "name": "Product Sprint",
+  "title": "Helping instructors decide when to intervene",
+  "context": "DISCO PRODUCT SPRINT",
+  "role": "Team lead",
+  "outcome": "Our instructor dashboard design reached the semifinals of the Disco product sprint.",
+  "methods": [
+    "User research",
+    "product requirements"
+  ],
+  "teamSize": 4,
+  "description": "I led a four-person team designing a dashboard for Disco. We used learner research to help instructors distinguish a confusing lesson from an individual who might need support.",
+  "status": "Semifinalist",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "DISCO PRODUCT SPRINT   /   TEAM LEAD   /   SEMIFINALIST",
-      "html": "<strong>DISCO PRODUCT SPRINT   /   TEAM LEAD   /   SEMIFINALIST\n</strong>",
-      "bullet": false
+      "type": "paragraph",
+      "content": "When several students fall behind, an instructor has to decide whether to reach out to individuals or revisit the lesson. I led a team of four in a product sprint for Disco, an online learning platform. We designed a dashboard around that decision and reached the semifinals."
     },
     {
-      "type": "TITLE",
-      "text": "Helping instructors decide when to intervene",
-      "html": "Helping instructors decide when to intervene",
-      "bullet": false
+      "type": "heading",
+      "text": "The trouble with a list of grades"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "When several students fall behind, an instructor has to decide whether to reach out to individuals or revisit the lesson. I led a team of four in a product sprint for Disco, an online learning platform. We designed a dashboard around that decision and reached the semifinals.",
-      "html": "When several students fall behind, an instructor has to decide whether to reach out to individuals or revisit the lesson. I led a team of four in a product sprint for Disco, an online learning platform. We designed a dashboard around that decision and reached the semifinals.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "Six learners could miss the same quiz question and still be scattered across a class list sorted by overall grade. An instructor working down that list might write six messages before noticing that everyone had struggled in the same place."
     },
     {
-      "type": "HEADING_1",
-      "text": "The trouble with a list of grades",
-      "html": "The trouble with a list of grades",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I summarised 61 survey responses and four interviews. In the survey, 69% of respondents rated ease of use above the platform’s ability to check understanding. In interviews we heard that learners could get a grade and still be unsure where they’d gone wrong."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "Six learners could miss the same quiz question and still be scattered across a class list sorted by overall grade. An instructor working down that list might write six messages before noticing that everyone had struggled in the same place.",
-      "html": "Six learners could miss the same quiz question and still be scattered across a class list sorted by overall grade. An instructor working down that list might write six messages before noticing that everyone had struggled in the same place.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "When I co-wrote the dashboard requirements, I wanted the first screen to help an instructor decide what to investigate. We grouped the results by lesson. Several learners returning to the same instructions before missing a question would give the instructor a reason to review the wording. One learner struggling across otherwise successful lessons would suggest a private check-in."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I summarised 61 survey responses and four interviews. In the survey, 69% of respondents rated ease of use above the platform’s ability to check understanding. In interviews we heard that learners could get a grade and still be unsure where they’d gone wrong.",
-      "html": "I summarised 61 survey responses and four interviews. In the survey, 69% of respondents rated ease of use above the platform’s ability to check understanding. In interviews we heard that learners could get a grade and still be unsure where they’d gone wrong.",
-      "bullet": false
+      "type": "heading",
+      "text": "How much evidence should trigger an alert?"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "When I co-wrote the dashboard requirements, I wanted the first screen to help an instructor decide what to investigate. We grouped the results by lesson. Several learners returning to the same instructions before missing a question would give the instructor a reason to review the wording. One learner struggling across otherwise successful lessons would suggest a private check-in.",
-      "html": "When I co-wrote the dashboard requirements, I wanted the first screen to help an instructor decide what to investigate. We grouped the results by lesson. Several learners returning to the same instructions before missing a question would give the instructor a reason to review the wording. One learner struggling across otherwise successful lessons would suggest a private check-in.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "Twenty minutes on a page could mean someone was reading carefully or that they’d gone to lunch. An alert based on that alone could send an instructor chasing someone who didn’t need help."
     },
     {
-      "type": "HEADING_1",
-      "text": "How much evidence should trigger an alert?",
-      "html": "How much evidence should trigger an alert?",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I worked through the rules for when to flag a learner. We excluded idle sessions and proposed requiring both a delay against the course schedule and at least two indications of difficulty across pace, assessment results or navigation. The instructor would see the reasons behind each flag."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "Twenty minutes on a page could mean someone was reading carefully or that they’d gone to lunch. An alert based on that alone could send an instructor chasing someone who didn’t need help.",
-      "html": "Twenty minutes on a page could mean someone was reading carefully or that they’d gone to lunch. An alert based on that alone could send an instructor chasing someone who didn’t need help.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I worked through the rules for when to flag a learner. We excluded idle sessions and proposed requiring both a delay against the course schedule and at least two indications of difficulty across pace, assessment results or navigation. The instructor would see the reasons behind each flag.",
-      "html": "I worked through the rules for when to flag a learner. We excluded idle sessions and proposed requiring both a delay against the course schedule and at least two indications of difficulty across pace, assessment results or navigation. The instructor would see the reasons behind each flag.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "That rule could miss an early problem while a learner was still on schedule. I’d check those cases alongside our target of fewer than 10% false alarms. For a lesson an instructor revised, we proposed comparing the share of learners who fell behind at that point in successive cohorts.",
-      "html": "That rule could miss an early problem while a learner was still on schedule. I’d check those cases alongside our target of fewer than 10% false alarms. For a lesson an instructor revised, we proposed comparing the share of learners who fell behind at that point in successive cohorts.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "That rule could miss an early problem while a learner was still on schedule. I’d check those cases alongside our target of fewer than 10% false alarms. For a lesson an instructor revised, we proposed comparing the share of learners who fell behind at that point in successive cohorts."
     }
   ]
 }

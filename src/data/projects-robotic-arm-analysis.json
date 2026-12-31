@@ -1,134 +1,105 @@
 {
-  "name": "Robot programming and motion analysis",
+  "title": "Programming robot motion in RoboDK",
+  "context": "UBC MANU 386",
+  "role": "Robot programming and trial analysis",
+  "outcome": "I programmed a curved spray path and traced two missed pickups to gripper height and part alignment.",
+  "methods": [
+    "RoboDK",
+    "robotics",
+    "Kinova Gen3 Lite",
+    "Python"
+  ],
+  "description": "I programmed a simulated spray path and compared a Kinova arm’s movements with our Python code. Trial footage showed why the first missed pickup called for a height change and the next one called for better part alignment.",
+  "cover": "robotic-arm-analysis-1.jpg",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "UBC MANU 386   /   ROBOT PROGRAMMING AND TESTING",
-      "html": "UBC MANU 386   /   ROBOT PROGRAMMING AND TESTING",
-      "bullet": false
+      "type": "paragraph",
+      "content": "We programmed a Kinova Gen3 Lite robot arm to pick up a 3D-printed boat and put it in a box. On the first run, the arm travelled to the box and opened its gripper. The boat was still on the bench. I compared two versions of our Python program with three trial recordings to work out why the robot could follow the path and still miss the pickup."
     },
     {
-      "type": "TITLE",
-      "text": "Programming robot motion in RoboDK",
-      "html": "Programming robot motion in RoboDK",
-      "bullet": false
+      "type": "heading",
+      "text": "Controlling the position and angle of a spray gun"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "We programmed a Kinova Gen3 Lite robot arm to pick up a 3D-printed boat and put it in a box. On the first run, the arm travelled to the box and opened its gripper. The boat was still on the bench. I compared two versions of our Python program with three trial recordings to work out why the robot could follow the path and still miss the pickup.",
-      "html": "We programmed a Kinova Gen3 Lite robot arm to pick up a 3D-printed boat and put it in a box. On the first run, the arm travelled to the box and opened its gripper. The boat was still on the bench. I compared two versions of our Python program with three trial recordings to work out why the robot could follow the path and still miss the pickup.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "My first exercise in RoboDK was to program a simulated spray gun to follow a curved panel. I set up a reference frame on the panel and defined the targets relative to it. That let me describe the path in terms of where I wanted the spray to land."
     },
     {
-      "type": "HEADING_1",
-      "text": "Controlling the position and angle of a spray gun",
-      "html": "Controlling the position and angle of a spray gun",
-      "bullet": false
+      "type": "paragraph",
+      "content": "As the panel curved away, the nozzle had to turn as well as move. I set the position and orientation at each target, split the passes into subprograms and programmed when the spray switched on and off. I could then check that the gun stopped spraying while it travelled between passes."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "My first exercise in RoboDK was to program a simulated spray gun to follow a curved panel. I set up a reference frame on the panel and defined the targets relative to it. That let me describe the path in terms of where I wanted the spray to land.",
-      "html": "My first exercise in RoboDK was to program a simulated spray gun to follow a curved panel. I set up a reference frame on the panel and defined the targets relative to it. That let me describe the path in terms of where I wanted the spray to land.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "As the panel curved away, the nozzle had to turn as well as move. I set the position and orientation at each target, split the passes into subprograms and programmed when the spray switched on and off. I could then check that the gun stopped spraying while it travelled between passes.",
-      "html": "As the panel curved away, the nozzle had to turn as well as move. I set the position and orientation at each target, split the passes into subprograms and programmed when the spray switched on and off. I could then check that the gun stopped spraying while it travelled between passes.",
-      "bullet": false
-    },
-    {
-      "type": "images",
+      "type": "figure",
       "images": [
-        "/project-images/robodk-spray.png"
+        {
+          "file": "robodk-spray.png",
+          "alt": "RoboDK simulation of a spray tool following a curved workpiece."
+        }
       ],
-      "alts": [
-        "RoboDK simulation of a spray tool following a curved workpiece."
+      "caption": "I programmed the nozzle position and orientation together so the gun followed the curve of the panel."
+    },
+    {
+      "type": "heading",
+      "text": "Setting the pickup point on a physical arm"
+    },
+    {
+      "type": "paragraph",
+      "content": "For the boat, the equivalent of the nozzle was the point between the gripper fingers. That point sits some distance from the robot’s mounting flange. We also had to account for the support under the 3D-printed hull when setting the pickup height."
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        "Our team used five targets and eight linear moves (",
+        {
+          "text": "MoveL",
+          "code": true
+        },
+        "). We approached the boat vertically, closed the gripper and lifted clear of the support before travelling across the bench. We used the Kinova post-processor to turn the RoboDK program into Python for the arm."
       ]
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I programmed the nozzle position and orientation together so the gun followed the curve of the panel.",
-      "html": "I programmed the nozzle position and orientation together so the gun followed the curve of the panel.",
-      "bullet": false
+      "type": "heading",
+      "text": "Two failed pickups, two different corrections"
     },
     {
-      "type": "HEADING_1",
-      "text": "Setting the pickup point on a physical arm",
-      "html": "Setting the pickup point on a physical arm",
-      "bullet": false
+      "type": "paragraph",
+      "content": "In the first recording, we could see a gap between the closed fingers and the top of the boat. The gripper was closing too high. We lowered the pickup and release targets by 50 mm and turned the gripper roughly a quarter turn so its fingers would come down on either side of the hull."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "For the boat, the equivalent of the nozzle was the point between the gripper fingers. That point sits some distance from the robot’s mounting flange. We also had to account for the support under the 3D-printed hull when setting the pickup height.",
-      "html": "For the boat, the equivalent of the nozzle was the point between the gripper fingers. That point sits some distance from the robot’s mounting flange. We also had to account for the support under the 3D-printed hull when setting the pickup height.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "In the next recording, the gripper reached the boat, but the boat was sitting off-centre. One finger touched it before the other and tipped it off the support. Lowering the target again wouldn’t have helped, because this time we needed to control where the boat sat."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "Our team used five targets and eight linear moves (MoveL). We approached the boat vertically, closed the gripper and lifted clear of the support before travelling across the bench. We used the Kinova post-processor to turn the RoboDK program into Python for the arm.",
-      "html": "Our team used five targets and eight linear moves (<code>MoveL</code>). We approached the boat vertically, closed the gripper and lifted clear of the support before travelling across the bench. We used the Kinova post-processor to turn the RoboDK program into Python for the arm.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "Two failed pickups, two different corrections",
-      "html": "Two failed pickups, two different corrections",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "In the first recording, we could see a gap between the closed fingers and the top of the boat. The gripper was closing too high. We lowered the pickup and release targets by 50 mm and turned the gripper roughly a quarter turn so its fingers would come down on either side of the hull.",
-      "html": "In the first recording, we could see a gap between the closed fingers and the top of the boat. The gripper was closing too high. We lowered the pickup and release targets by 50 mm and turned the gripper roughly a quarter turn so its fingers would come down on either side of the hull.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "In the next recording, the gripper reached the boat, but the boat was sitting off-centre. One finger touched it before the other and tipped it off the support. Lowering the target again wouldn’t have helped, because this time we needed to control where the boat sat.",
-      "html": "In the next recording, the gripper reached the boat, but the boat was sitting off-centre. One finger touched it before the other and tipped it off the support. Lowering the target again wouldn’t have helped, because this time we needed to control where the boat sat.",
-      "bullet": false
-    },
-    {
-      "type": "images",
+      "type": "figure",
       "images": [
-        "/project-images/robotic-arm-analysis-2.jpg"
-      ]
+        {
+          "file": "robotic-arm-analysis-2.jpg",
+          "alt": "Two close-ups show a gap between gripper and boat on the first attempt and the tilted boat on the second."
+        }
+      ],
+      "caption": "In trial A, the fingers closed above the boat. In trial B, one finger knocked it off the support."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "In trial A, the fingers closed above the boat. In trial B, one finger knocked it off the support.",
-      "html": "<em>In trial A, the fingers closed above the boat. In trial B, one finger knocked it off the support.\n</em>",
-      "bullet": false
+      "type": "heading",
+      "text": "Checking the transfer against the program"
     },
     {
-      "type": "HEADING_1",
-      "text": "Checking the transfer against the program",
-      "html": "Checking the transfer against the program",
-      "bullet": false
+      "type": "paragraph",
+      "content": "In trial C, the boat stayed between the fingers for about six seconds. I used the programmed distances and the video timestamps to estimate the speed of the transfer. The arm lifted the boat 115 mm, carried it 400 mm across the bench and lowered it another 115 mm. That works out to 630 mm in about 5.8 seconds, or 0.11 m/s on average."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "In trial C, the boat stayed between the fingers for about six seconds. I used the programmed distances and the video timestamps to estimate the speed of the transfer. The arm lifted the boat 115 mm, carried it 400 mm across the bench and lowered it another 115 mm. That works out to 630 mm in about 5.8 seconds, or 0.11 m/s on average.",
-      "html": "In trial C, the boat stayed between the fingers for about six seconds. I used the programmed distances and the video timestamps to estimate the speed of the transfer. The arm lifted the boat 115 mm, carried it 400 mm across the bench and lowered it another 115 mm. That works out to 630 mm in about 5.8 seconds, or 0.11 m/s on average.",
-      "bullet": false
-    },
-    {
-      "type": "images",
+      "type": "figure",
       "images": [
-        "/project-images/robotic-arm-analysis-1.jpg"
-      ]
+        {
+          "file": "robotic-arm-analysis-1.jpg",
+          "alt": "Four frames show the gripper picking up a yellow boat, moving it sideways, releasing it in a green box and lifting away."
+        }
+      ],
+      "caption": "The final recording shows the boat clearing the support, travelling across the bench and staying inside the box as the gripper withdraws."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The final recording shows the boat clearing the support, travelling across the bench and staying inside the box as the gripper withdraws.",
-      "html": "<em>The final recording shows the boat clearing the support, travelling across the bench and staying inside the box as the gripper withdraws.\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Trial C confirmed that the arm could complete the transfer with the boat in that position. To check how reliably it could repeat the task, I’d use a fixture to locate the hull and try measured offsets. I’d also check the finger spacing after closing. If the fingers close as far as they do when empty, the program could pause before carrying an empty gripper across the bench.",
-      "html": "Trial C confirmed that the arm could complete the transfer with the boat in that position. To check how reliably it could repeat the task, I’d use a fixture to locate the hull and try measured offsets. I’d also check the finger spacing after closing. If the fingers close as far as they do when empty, the program could pause before carrying an empty gripper across the bench.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "Trial C confirmed that the arm could complete the transfer with the boat in that position. To check how reliably it could repeat the task, I’d use a fixture to locate the hull and try measured offsets. I’d also check the finger spacing after closing. If the fingers close as far as they do when empty, the program could pause before carrying an empty gripper across the bench."
     }
   ]
 }

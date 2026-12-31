@@ -1,13 +1,47 @@
 ---
+import { Image } from 'astro:assets';
+import Inline from './Inline.astro';
+import { asset, widthsFor } from '../data/images';
+import type { Block } from '../data/content';
+
+interface Props { blocks: Block[] }
 const { blocks } = Astro.props;
 ---
 <div class="portfolio-copy">
-{blocks.map((b, index) => {
-  if (b.type === "TITLE") return <h1>{b.text}</h1>;
-  if (b.type === "HEADING_1") return <h2>{b.text}</h2>;
-  if (b.type === "HEADING_2") return index===2 && blocks[1]?.type==="TITLE" ? <p class="degree">{b.text}</p> : <h3>{b.text}</h3>;
-  if (b.type === "images") return <div class:list={["figure-grid", b.images.length > 1 && "multiple"]}>{b.images.map((src,i) => <a href={src} target="_blank" rel="noopener" aria-label={`Enlarge project figure ${index+1}.${i+1}`}><img src={src} alt={b.alts?.[i] || (blocks[index+1]?.type==="NORMAL_TEXT" ? blocks[index+1].text : "Project illustration")} loading="lazy" /></a>)}</div>;
-  if (b.type === "table") return <details class="calculation"><summary>{b.summary || "View detailed calculations and results"}</summary><div class="table-scroll" tabindex="0" role="region" aria-label={b.summary || "Calculation details"}><table><thead><tr>{b.rows[0].map(c=><th scope="col">{c}</th>)}</tr></thead><tbody>{b.rows.slice(1).map(r=><tr>{r.map(c=><td>{c}</td>)}</tr>)}</tbody></table></div></details>;
-  return <p class:list={[b.bullet && "bullet", index===0 && blocks[1]?.type==="TITLE" && "eyebrow", blocks[index-1]?.type === "images" && "figure-caption"]} set:html={b.html}/>;
-})}
+  {blocks.map(block => {
+    if (block.type === 'heading') return <h2>{block.text}</h2>;
+    if (block.type === 'paragraph') return <p><Inline content={block.content} /></p>;
+    if (block.type === 'figure') {
+      const multiple = block.images.length > 1;
+      return (
+        <figure class:list={[block.compact && 'compact']}>
+          <div class:list={['figure-grid', multiple && 'multiple']}>
+            {block.images.map(image => {
+              const src = asset(image.file);
+              return (
+                <a href={src.src} target="_blank" rel="noopener">
+                  <span class="sr-only">Open full size in a new tab. </span>
+                  <Image src={src} alt={image.alt} widths={widthsFor(src, [400, 640, 880, 1280, 1760])}
+                    sizes={multiple ? '(max-width: 640px) 95vw, 420px' : '(max-width: 900px) 95vw, 852px'}
+                    format="webp" quality={85} loading="lazy" />
+                </a>
+              );
+            })}
+          </div>
+          {block.caption && <figcaption class="figure-caption">{block.caption}</figcaption>}
+        </figure>
+      );
+    }
+    return (
+      <details class="calculation">
+        <summary>{block.summary}</summary>
+        <div class="table-scroll" tabindex="0" role="region" aria-label={block.summary}>
+          <table>
+            <thead><tr>{block.columns.map(cell => <th scope="col">{cell}</th>)}</tr></thead>
+            <tbody>{block.rows.map(row => <tr>{row.map(cell => <td>{cell}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+      </details>
+    );
+  })}
 </div>

@@ -1,205 +1,179 @@
 {
-  "name": "A380 wheel and die",
+  "title": "Choosing a casting process for 80,000 wheels a year",
+  "context": "UBC MANU 330",
+  "role": "Structural and thermal analysis, cost modelling",
+  "outcome": "At 80,000 wheels a year, I estimated CAD $4.24 per wheel for high-pressure die casting. CNC finishing would limit output.",
+  "methods": [
+    "CAD",
+    "DFMA",
+    "ANSYS Mechanical and Fluent",
+    "cost modelling"
+  ],
+  "period": "Sept 2026 – present",
+  "teamSize": 6,
+  "description": "I connected the rim’s strength and inertia to a production cost model. High-pressure die casting came out $2.14 cheaper per finished wheel than the next option, but CNC finishing would set the pace of the line.",
+  "cover": "a380-wheel-and-die-2.jpg",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "UBC MANU 330   /   STRUCTURAL ANALYSIS AND MANUFACTURING COSTS",
-      "html": "<strong>UBC MANU 330   /   STRUCTURAL ANALYSIS AND MANUFACTURING COSTS\n</strong>",
-      "bullet": false
+      "type": "paragraph",
+      "content": [
+        "Our six-person team needed four wheels for each of 20,000 RC cars a year. A lighter rim would help the wheel accelerate, but removing more metal would also reduce its strength and take up machining time. I used ANSYS and a cost model to weigh those trade-offs. I estimated that high-pressure die casting in A380 aluminium would give us the lowest cost at ",
+        {
+          "text": "CAD $4.24 per finished wheel",
+          "strong": true
+        },
+        "."
+      ]
     },
     {
-      "type": "TITLE",
-      "text": "Choosing a casting process for 80,000 wheels a year",
-      "html": "Choosing a casting process for 80,000 wheels a year",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Our six-person team needed four wheels for each of 20,000 RC cars a year. A lighter rim would help the wheel accelerate, but removing more metal would also reduce its strength and take up machining time. I used ANSYS and a cost model to weigh those trade-offs. I estimated that high-pressure die casting in A380 aluminium would give us the lowest cost at CAD $4.24 per finished wheel.",
-      "html": "Our six-person team needed four wheels for each of 20,000 RC cars a year. A lighter rim would help the wheel accelerate, but removing more metal would also reduce its strength and take up machining time. I used ANSYS and a cost model to weigh those trade-offs. I estimated that high-pressure die casting in A380 aluminium would give us the lowest cost at <strong>CAD $4.24 per finished wheel</strong>.",
-      "bullet": false
-    },
-    {
-      "type": "images",
+      "type": "figure",
       "images": [
-        "/project-images/a380-wheel-and-die-4.png"
+        {
+          "file": "a380-wheel-and-die-4.png",
+          "alt": "Estimated cost per finished wheel in CAD. High-pressure die casting $4.24, spray-cooled low-pressure casting $6.38 and gravity casting $6.53."
+        }
       ],
-      "alts": [
-        "Estimated cost per finished wheel in CAD. High-pressure die casting $4.24, spray-cooled low-pressure casting $6.38 and gravity casting $6.53."
-      ]
+      "caption": "At the proposed volume, the $2.14 gap between the two lowest estimates amounts to about $171,000 a year. That made it worth checking how sensitive the comparison was to our assumptions."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "At the proposed volume, the $2.14 gap between the two lowest estimates amounts to about $171,000 a year. That made it worth checking how sensitive the comparison was to our assumptions.",
-      "html": "<em>At the proposed volume, the $2.14 gap between the two lowest estimates amounts to about $171,000 a year. That made it worth checking how sensitive the comparison was to our assumptions.</em>",
-      "bullet": false
+      "type": "heading",
+      "text": "From a sand casting to a production design"
     },
     {
-      "type": "HEADING_1",
-      "text": "From a sand casting to a production design",
-      "html": "From a sand casting to a production design",
-      "bullet": false
+      "type": "paragraph",
+      "content": "We started by casting the wheels in sand. That gave us a physical part to inspect and a chance to see where the geometry made it hard to release the pattern from the mould. For production, we compared gravity, low-pressure and high-pressure die casting."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "We started by casting the wheels in sand. That gave us a physical part to inspect and a chance to see where the geometry made it hard to release the pattern from the mould. For production, we compared gravity, low-pressure and high-pressure die casting.",
-      "html": "We started by casting the wheels in sand. That gave us a physical part to inspect and a chance to see where the geometry made it hard to release the pattern from the mould. For production, we compared gravity, low-pressure and high-pressure die casting.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "Casting the hub, spokes and rim in one piece removed the need to assemble those parts. It also meant that metal had to reach the ends of all three spokes and fill the rim before it solidified. We could finish the rim on a CNC machine, which gave us some freedom to change its diameter after casting."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "Casting the hub, spokes and rim in one piece removed the need to assemble those parts. It also meant that metal had to reach the ends of all three spokes and fill the rim before it solidified. We could finish the rim on a CNC machine, which gave us some freedom to change its diameter after casting.",
-      "html": "Casting the hub, spokes and rim in one piece removed the need to assemble those parts. It also meant that metal had to reach the ends of all three spokes and fill the rim before it solidified. We could finish the rim on a CNC machine, which gave us some freedom to change its diameter after casting.",
-      "bullet": false
-    },
-    {
-      "type": "images",
+      "type": "figure",
       "images": [
-        "/project-images/a380-wheel-and-die-2.jpg",
-        "/project-images/a380-wheel-and-die-5.jpg"
+        {
+          "file": "a380-wheel-and-die-2.jpg",
+          "alt": "Two three-spoke castings side by side, with small tabs of metal still attached to the rims."
+        },
+        {
+          "file": "a380-wheel-and-die-5.jpg",
+          "alt": "Close-up of the rough cast surfaces and the metal left on the edges of the two wheel blanks."
+        }
+      ],
+      "caption": "Our sand-cast prototypes gave us a first look at how the three spokes and rim came out of the mould."
+    },
+    {
+      "type": "heading",
+      "text": "How much could we take off the rim?"
+    },
+    {
+      "type": "paragraph",
+      "content": "I compared three machined rim diameters in ANSYS Mechanical. Going from 54 to 52 mm reduced mass by 30.2% and the polar moment of inertia by 37.7%. The larger reduction in inertia made sense because we were removing material near the outside of the wheel, where it has the greatest effect on resistance to rotation."
+    },
+    {
+      "type": "paragraph",
+      "content": "The trade-off was that the lighter A356 wheel began to yield at a lower load. I wanted to see how much strength we could recover by switching to A380, but first I needed to know how sensitive the prediction was to the mesh."
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        "I refined the mesh around the highest stresses in the 52 mm A380 model four times. The predicted load at first yield fell from 480–490 N before settling at ",
+        {
+          "text": "350–360 N",
+          "strong": true
+        },
+        ". At a load of 250 N, the maximum deflection changed by only 0.0013%."
       ]
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "Our sand-cast prototypes gave us a first look at how the three spokes and rim came out of the mould.",
-      "html": "<em>Our sand-cast prototypes gave us a first look at how the three spokes and rim came out of the mould.\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "How much could we take off the rim?",
-      "html": "How much could we take off the rim?",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I compared three machined rim diameters in ANSYS Mechanical. Going from 54 to 52 mm reduced mass by 30.2% and the polar moment of inertia by 37.7%. The larger reduction in inertia made sense because we were removing material near the outside of the wheel, where it has the greatest effect on resistance to rotation.",
-      "html": "I compared three machined rim diameters in ANSYS Mechanical. Going from 54 to 52 mm reduced mass by 30.2% and the polar moment of inertia by 37.7%. The larger reduction in inertia made sense because we were removing material near the outside of the wheel, where it has the greatest effect on resistance to rotation.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "The trade-off was that the lighter A356 wheel began to yield at a lower load. I wanted to see how much strength we could recover by switching to A380, but first I needed to know how sensitive the prediction was to the mesh.",
-      "html": "The trade-off was that the lighter A356 wheel began to yield at a lower load. I wanted to see how much strength we could recover by switching to A380, but first I needed to know how sensitive the prediction was to the mesh.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I refined the mesh around the highest stresses in the 52 mm A380 model four times. The predicted load at first yield fell from 480–490 N before settling at 350–360 N. At a load of 250 N, the maximum deflection changed by only 0.0013%.",
-      "html": "I refined the mesh around the highest stresses in the 52 mm A380 model four times. The predicted load at first yield fell from 480–490 N before settling at <strong>350–360 N</strong>. At a load of 250 N, the maximum deflection changed by only 0.0013%.",
-      "bullet": false
-    },
-    {
-      "type": "images",
+      "type": "figure",
       "images": [
-        "/project-images/a380-wheel-and-die-3.png",
-        "/project-images/a380-wheel-and-die-1.png"
-      ]
+        {
+          "file": "a380-wheel-and-die-3.png",
+          "alt": "ANSYS stress plot with concentrations at the roots of the two lower spokes near the hub."
+        },
+        {
+          "file": "a380-wheel-and-die-1.png",
+          "alt": "Dimensioned wheel drawing with front, section and isometric views of the hub, spokes and rim."
+        }
+      ],
+      "caption": "The stress contour comes from the A356 comparison. The drawing shows the 52 mm rim geometry I also evaluated in A380."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The stress contour comes from the A356 comparison. The drawing shows the 52 mm rim geometry I also evaluated in A380.",
-      "html": "<em>The stress contour comes from the A356 comparison. The drawing shows the 52 mm rim geometry I also evaluated in A380.\n</em>",
-      "bullet": false
+      "type": "paragraph",
+      "content": "If I’d stopped refining the mesh when the deflection settled, I’d have been far too optimistic about the load the wheel could carry. The first place a rim starts to yield can be a very small region. I needed to check that the stress prediction there had settled as well."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "If I’d stopped refining the mesh when the deflection settled, I’d have been far too optimistic about the load the wheel could carry. The first place a rim starts to yield can be a very small region. I needed to check that the stress prediction there had settled as well.",
-      "html": "If I’d stopped refining the mesh when the deflection settled, I’d have been far too optimistic about the load the wheel could carry. The first place a rim starts to yield can be a very small region. I needed to check that the stress prediction there had settled as well.",
-      "bullet": false
+      "type": "heading",
+      "text": "How the lighter rim affected machining"
     },
     {
-      "type": "HEADING_1",
-      "text": "How the lighter rim affected machining",
-      "html": "How the lighter rim affected machining",
-      "bullet": false
+      "type": "paragraph",
+      "content": "We could machine either rim diameter from the same cast blank. That made it easy to compare designs, but the 52 mm wheel required about 46% more material removal than the 54 mm wheel. We’d be paying to cast metal that we’d then spend machine time turning into chips."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "We could machine either rim diameter from the same cast blank. That made it easy to compare designs, but the 52 mm wheel required about 46% more material removal than the 54 mm wheel. We’d be paying to cast metal that we’d then spend machine time turning into chips.",
-      "html": "We could machine either rim diameter from the same cast blank. That made it easy to compare designs, but the 52 mm wheel required about 46% more material removal than the 54 mm wheel. We’d be paying to cast metal that we’d then spend machine time turning into chips.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I couldn’t infer a 46% increase in cycle time from that alone. The toolpath, depth of cut and number of passes would determine how much longer it took. I carried a range of machining times through the capacity calculation so I could see how much room we had."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I couldn’t infer a 46% increase in cycle time from that alone. The toolpath, depth of cut and number of passes would determine how much longer it took. I carried a range of machining times through the capacity calculation so I could see how much room we had.",
-      "html": "I couldn’t infer a 46% increase in cycle time from that alone. The toolpath, depth of cut and number of passes would determine how much longer it took. I carried a range of machining times through the capacity calculation so I could see how much room we had.",
-      "bullet": false
+      "type": "heading",
+      "text": "Which part of the casting sets the cycle time?"
     },
     {
-      "type": "HEADING_1",
-      "text": "Which part of the casting sets the cycle time?",
-      "html": "Which part of the casting sets the cycle time?",
-      "bullet": false
+      "type": "paragraph",
+      "content": "For the low-pressure die, I used ANSYS Fluent to compare two vent layouts. Both cavities filled at similar rates, although neither layout achieved complete filling in the simulation. A separate thermal model suggested that spray cooling could reduce the cooling interval by 42% under ideal conditions."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "For the low-pressure die, I used ANSYS Fluent to compare two vent layouts. Both cavities filled at similar rates, although neither layout achieved complete filling in the simulation. A separate thermal model suggested that spray cooling could reduce the cooling interval by 42% under ideal conditions.",
-      "html": "For the low-pressure die, I used ANSYS Fluent to compare two vent layouts. Both cavities filled at similar rates, although neither layout achieved complete filling in the simulation. A separate thermal model suggested that spray cooling could reduce the cooling interval by 42% under ideal conditions.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I had to be careful comparing that result with the high-pressure die. The low-pressure thermal model didn’t account for the feed metal separately. For the production estimate, I needed to know when we could open the die and start the next shot, even if the wheels themselves had already cooled enough."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I had to be careful comparing that result with the high-pressure die. The low-pressure thermal model didn’t account for the feed metal separately. For the production estimate, I needed to know when we could open the die and start the next shot, even if the wheels themselves had already cooled enough.",
-      "html": "I had to be careful comparing that result with the high-pressure die. The low-pressure thermal model didn’t account for the feed metal separately. For the production estimate, I needed to know when we could open the die and start the next shot, even if the wheels themselves had already cooled enough.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "For the high-pressure process, I included the metal in the feed system as well as both wheels. The wheel reached our screening temperature of 450 °C in 5.64 seconds, but the full shot took 26.16 seconds. I therefore used the longer time in the cost model. Adding 27 seconds for the remaining operations brought the estimated cycle to 53.16 seconds."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "For the high-pressure process, I included the metal in the feed system as well as both wheels. The wheel reached our screening temperature of 450 °C in 5.64 seconds, but the full shot took 26.16 seconds. I therefore used the longer time in the cost model. Adding 27 seconds for the remaining operations brought the estimated cycle to 53.16 seconds.",
-      "html": "For the high-pressure process, I included the metal in the feed system as well as both wheels. The wheel reached our screening temperature of 450 °C in 5.64 seconds, but the full shot took 26.16 seconds. I therefore used the longer time in the cost model. Adding 27 seconds for the remaining operations brought the estimated cycle to 53.16 seconds.",
-      "bullet": false
-    },
-    {
-      "type": "images",
+      "type": "figure",
       "images": [
-        "/project-images/a380-wheel-and-die-6.png"
+        {
+          "file": "a380-wheel-and-die-6.png",
+          "alt": "Thermal simulation with a red central biscuit and two much cooler blue wheel cavities on either side."
+        }
+      ],
+      "caption": "At 26 seconds, the thick plug of metal known as the biscuit was still holding heat. Mesh and time-step checks changed the cooling estimate by less than 2%."
+    },
+    {
+      "type": "heading",
+      "text": "Which machine would limit output?"
+    },
+    {
+      "type": "paragraph",
+      "content": "With 2,000 scheduled hours a year, we needed 40 finished wheels per hour. I estimated that the casting cell could supply about 109 acceptable wheels per hour, while one CNC machine could finish 51–68. Machining would therefore set the pace of the line. Even at the slower end of that range, it could still meet our target."
+    },
+    {
+      "type": "paragraph",
+      "content": "This changed how I interpreted the cooling result. A shorter casting cycle could free up the die casting machine for other work. To increase output from this line, though, I’d have to look at the finishing operation first."
+    },
+    {
+      "type": "heading",
+      "text": "What went into the $4.24 estimate"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Two-cavity high-pressure die casting over five years. Costs are in Canadian dollars unless otherwise indicated.",
+          "em": true
+        }
       ]
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "At 26 seconds, the thick plug of metal known as the biscuit was still holding heat. Mesh and time-step checks changed the cooling estimate by less than 2%.",
-      "html": "<em>At 26 seconds, the thick plug of metal known as the biscuit was still holding heat. Mesh and time-step checks changed the cooling estimate by less than 2%.\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "Which machine would limit output?",
-      "html": "Which machine would limit output?",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "With 2,000 scheduled hours a year, we needed 40 finished wheels per hour. I estimated that the casting cell could supply about 109 acceptable wheels per hour, while one CNC machine could finish 51–68. Machining would therefore set the pace of the line. Even at the slower end of that range, it could still meet our target.",
-      "html": "With 2,000 scheduled hours a year, we needed 40 finished wheels per hour. I estimated that the casting cell could supply about 109 acceptable wheels per hour, while one CNC machine could finish 51–68. Machining would therefore set the pace of the line. Even at the slower end of that range, it could still meet our target.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "This changed how I interpreted the cooling result. A shorter casting cycle could free up the die casting machine for other work. To increase output from this line, though, I’d have to look at the finishing operation first.",
-      "html": "This changed how I interpreted the cooling result. A shorter casting cycle could free up the die casting machine for other work. To increase output from this line, though, I’d have to look at the finishing operation first.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "What went into the $4.24 estimate",
-      "html": "What went into the $4.24 estimate",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Two-cavity high-pressure die casting over five years. Costs are in Canadian dollars unless otherwise indicated.",
-      "html": "<em>Two-cavity high-pressure die casting over five years. Costs are in Canadian dollars unless otherwise indicated.\n</em>",
-      "bullet": false
     },
     {
       "type": "table",
+      "summary": "See the cycle time, capacity and unit cost calculations",
+      "columns": [
+        "Model component",
+        "Calculation / engineering basis",
+        "Estimated result"
+      ],
       "rows": [
-        [
-          "Model component",
-          "Calculation / engineering basis",
-          "Estimated result"
-        ],
         [
           "Program demand",
           "20,000 vehicles/yr × 4 wheels × 5 years",
@@ -265,44 +239,45 @@
           "C1 + C2 + C3 + C4 + finishing",
           "$4.24/wheel"
         ]
-      ],
-      "summary": "See the cycle time, capacity and unit cost calculations"
+      ]
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "My estimate of CAD $4.24 per finished wheel included $1.50 for machining and finishing. I assumed we could share the casting cell with other jobs, since this one would occupy it for only about 731 of the 2,000 scheduled hours each year.",
-      "html": "My estimate of <strong>CAD $4.24 per finished wheel</strong> included $1.50 for machining and finishing. I assumed we could share the casting cell with other jobs, since this one would occupy it for only about 731 of the 2,000 scheduled hours each year.",
-      "bullet": false
+      "type": "paragraph",
+      "content": [
+        "My estimate of ",
+        {
+          "text": "CAD $4.24 per finished wheel",
+          "strong": true
+        },
+        " included $1.50 for machining and finishing. I assumed we could share the casting cell with other jobs, since this one would occupy it for only about 731 of the 2,000 scheduled hours each year."
+      ]
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "How much did that assumption matter? If this project had to pay for the entire $130,736 installation over 400,000 wheels, the equipment cost alone would rise from $0.12 to about $0.33 per wheel. Holding the other costs constant, that would bring the estimate to about $4.45.",
-      "html": "How much did that assumption matter? If this project had to pay for the entire $130,736 installation over 400,000 wheels, the equipment cost alone would rise from $0.12 to about $0.33 per wheel. Holding the other costs constant, that would bring the estimate to about $4.45.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "How much did that assumption matter? If this project had to pay for the entire $130,736 installation over 400,000 wheels, the equipment cost alone would rise from $0.12 to about $0.33 per wheel. Holding the other costs constant, that would bring the estimate to about $4.45."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I also checked whether a slower casting cycle would change our choice. At 75–90 seconds per shot, high-pressure casting came to $4.94–$5.41 per finished wheel. That was still below the $6.38 estimate for spray-cooled low-pressure casting. The base case suggested a potential saving of about $171,000 a year, although we’d need a production trial to confirm the cycle time, yield and cost.",
-      "html": "I also checked whether a slower casting cycle would change our choice. At 75–90 seconds per shot, high-pressure casting came to $4.94–$5.41 per finished wheel. That was still below the $6.38 estimate for spray-cooled low-pressure casting. The base case suggested a potential saving of about $171,000 a year, although we’d need a production trial to confirm the cycle time, yield and cost.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I also checked whether a slower casting cycle would change our choice. At 75–90 seconds per shot, high-pressure casting came to $4.94–$5.41 per finished wheel. That was still below the $6.38 estimate for spray-cooled low-pressure casting. The base case suggested a potential saving of about $171,000 a year, although we’d need a production trial to confirm the cycle time, yield and cost."
     },
     {
-      "type": "HEADING_1",
-      "text": "What I’d measure before committing to tooling",
-      "html": "What I’d measure before committing to tooling",
-      "bullet": false
+      "type": "heading",
+      "text": "What I’d measure before committing to tooling"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I’d time the finishing operation on both rim sizes and check the yield and cycle time in a casting trial. The cost advantage survived a much slower casting cycle in my model. The question I’d most want to settle on the shop floor is how much of the CNC machine’s spare capacity the lighter rim uses up.",
-      "html": "I’d time the finishing operation on both rim sizes and check the yield and cycle time in a casting trial. The cost advantage survived a much slower casting cycle in my model. The question I’d most want to settle on the shop floor is how much of the CNC machine’s spare capacity the lighter rim uses up.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I’d time the finishing operation on both rim sizes and check the yield and cycle time in a casting trial. The cost advantage survived a much slower casting cycle in my model. The question I’d most want to settle on the shop floor is how much of the CNC machine’s spare capacity the lighter rim uses up."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The same question came up in a different form at Ember Prototypes, where adding an operation actually increased the number of finished parts we could produce.",
-      "html": "The same question came up in a different form at <a href=\"/projects/batch-quality-control\">Ember Prototypes</a>, where adding an operation actually increased the number of finished parts we could produce.",
-      "bullet": false
+      "type": "paragraph",
+      "content": [
+        "The same question came up in a different form at ",
+        {
+          "text": "Ember Prototypes",
+          "href": "/projects/batch-quality-control/"
+        },
+        ", where adding an operation actually increased the number of finished parts we could produce."
+      ]
     }
   ]
 }

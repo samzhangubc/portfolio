@@ -1,110 +1,100 @@
 {
-  "name": "Custom Plate Validator",
+  "title": "Checking build plate artwork before production",
+  "context": "EMBER PROTOTYPES",
+  "role": "Manufacturing and Mechanical Engineering Intern",
+  "outcome": "I checked the OpenCV inspection tool against over 100 accepted patterns and kept 18 for regression testing.",
+  "methods": [
+    "OpenCV",
+    "machine vision",
+    "production tooling"
+  ],
+  "period": "Jan – Aug 2026",
+  "cardTitle": "Checking artwork for custom PEI build plates",
+  "description": "I built a Windows tool around Justin Lam’s inspection algorithm. It lets operators check a design at the size the customer ordered and correct details that might disappear on the finished print.",
+  "cover": "pei-plate.webp",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "EMBER PROTOTYPES   /   MANUFACTURING ENGINEERING CO-OP",
-      "html": "<strong>EMBER PROTOTYPES   /   MANUFACTURING ENGINEERING CO-OP\n</strong>",
-      "bullet": false
+      "type": "paragraph",
+      "content": "A custom polyetherimide (PEI) build plate transfers a pattern onto the bottom of a 3D print. A customer can send a perfectly sharp logo and still lose part of a letter on the finished print. At Ember Prototypes, I built an offline Windows application to help operators find those details while the artwork was still easy to change."
     },
     {
-      "type": "TITLE",
-      "text": "Checking build plate artwork before production",
-      "html": "Checking build plate artwork before production",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "A custom polyetherimide (PEI) build plate transfers a pattern onto the bottom of a 3D print. A customer can send a perfectly sharp logo and still lose part of a letter on the finished print. At Ember Prototypes, I built an offline Windows application to help operators find those details while the artwork was still easy to change.",
-      "html": "A custom polyetherimide (PEI) build plate transfers a pattern onto the bottom of a 3D print. A customer can send a perfectly sharp logo and still lose part of a letter on the finished print. At Ember Prototypes, I built an offline Windows application to help operators find those details while the artwork was still easy to change.",
-      "bullet": false
-    },
-    {
-      "type": "images",
+      "type": "figure",
       "images": [
-        "/project-images/pei-plate.webp"
+        {
+          "file": "pei-plate.webp",
+          "alt": "A mirrored Ember Prototypes pattern on the build plate and the transferred logo on a printed surface."
+        }
       ],
-      "alts": [
-        "A mirrored Ember Prototypes pattern on the build plate and the transferred logo on a printed surface."
+      "compact": true,
+      "caption": "The pattern appears in reverse on the plate. In the foreground, you can see the detail it leaves on the print."
+    },
+    {
+      "type": "heading",
+      "text": "The missing dimension in an image file"
+    },
+    {
+      "type": "paragraph",
+      "content": "On screen, a logo looks much the same at almost any size if you zoom in far enough. On a build plate, shrinking an 80 mm logo to 40 mm also shrinks a 0.6 mm gap between two letters to 0.3 mm. Increasing the image resolution won’t make that gap wider."
+    },
+    {
+      "type": "paragraph",
+      "content": "The production gantry can only reproduce features down to a certain size. Fine tapers, isolated dots and narrow lines can also peel away or wash out during flushing. The first thing the application needed from an operator was the size the customer had ordered."
+    },
+    {
+      "type": "heading",
+      "text": "What should an operator do with a warning?"
+    },
+    {
+      "type": "paragraph",
+      "content": "Justin Lam had developed the original inspection algorithm. I built Custom Plate Validator around it and worked through the decisions an operator would need to make between receiving a file and sending it to production."
+    },
+    {
+      "type": "paragraph",
+      "content": "The application uses OpenCV to flag narrow lines and gaps. Operators can go straight to the feature, measure it in millimetres and check the revised artwork at the same physical size. A peeling preview puts the detail back in context. Losing a tiny dot in a background texture might be acceptable. Losing the dot in a customer’s lettering could change how the logo reads."
+    },
+    {
+      "type": "paragraph",
+      "content": "The inspection also introduced a risk of its own. The plate outline and coloured warnings are helpful on screen, but they could spoil a plate if they made it into the production file. I added a separate preview of the traced SVG so an operator could check exactly what would be exported."
+    },
+    {
+      "type": "heading",
+      "text": "Checking the software against production experience"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        "I documented the manufacturing constraints, defined the requirements and used an AI coding assistant to implement one feature at a time. I compared the results with the original inspection method and checked the detection logic against ",
+        {
+          "text": "more than 100 previously accepted patterns",
+          "strong": true
+        },
+        "."
       ]
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The pattern appears in reverse on the plate. In the foreground, you can see the detail it leaves on the print.",
-      "html": "The pattern appears in reverse on the plate. In the foreground, you can see the detail it leaves on the print.",
-      "bullet": false
+      "type": "paragraph",
+      "content": [
+        "I kept ",
+        {
+          "text": "18 reference images",
+          "strong": true
+        },
+        " for regression testing. A change that helped with one pattern could also start flagging features we’d produced successfully before. Running the same images after each change helped me catch those regressions."
+      ]
     },
     {
-      "type": "HEADING_1",
-      "text": "The missing dimension in an image file",
-      "html": "The missing dimension in an image file",
-      "bullet": false
+      "type": "paragraph",
+      "content": "The accepted patterns gave me a useful check on unnecessary warnings. They couldn’t tell me how many defects the software might miss. That distinction matters when an operator is deciding whether to proceed with a customer’s order."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "On screen, a logo looks much the same at almost any size if you zoom in far enough. On a build plate, shrinking an 80 mm logo to 40 mm also shrinks a 0.6 mm gap between two letters to 0.3 mm. Increasing the image resolution won’t make that gap wider.",
-      "html": "On screen, a logo looks much the same at almost any size if you zoom in far enough. On a build plate, shrinking an 80 mm logo to 40 mm also shrinks a 0.6 mm gap between two letters to 0.3 mm. Increasing the image resolution won’t make that gap wider.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "The production gantry can only reproduce features down to a certain size. Fine tapers, isolated dots and narrow lines can also peel away or wash out during flushing. The first thing the application needed from an operator was the size the customer had ordered.",
-      "html": "The production gantry can only reproduce features down to a certain size. Fine tapers, isolated dots and narrow lines can also peel away or wash out during flushing. The first thing the application needed from an operator was the size the customer had ordered.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "What should an operator do with a warning?",
-      "html": "What should an operator do with a warning?",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Justin Lam had developed the original inspection algorithm. I built Custom Plate Validator around it and worked through the decisions an operator would need to make between receiving a file and sending it to production.",
-      "html": "Justin Lam had developed the original inspection algorithm. I built Custom Plate Validator around it and worked through the decisions an operator would need to make between receiving a file and sending it to production.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "The application uses OpenCV to flag narrow lines and gaps. Operators can go straight to the feature, measure it in millimetres and check the revised artwork at the same physical size. A peeling preview puts the detail back in context. Losing a tiny dot in a background texture might be acceptable. Losing the dot in a customer’s lettering could change how the logo reads.",
-      "html": "The application uses OpenCV to flag narrow lines and gaps. Operators can go straight to the feature, measure it in millimetres and check the revised artwork at the same physical size. A peeling preview puts the detail back in context. Losing a tiny dot in a background texture might be acceptable. Losing the dot in a customer’s lettering could change how the logo reads.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "The inspection also introduced a risk of its own. The plate outline and coloured warnings are helpful on screen, but they could spoil a plate if they made it into the production file. I added a separate preview of the traced SVG so an operator could check exactly what would be exported.",
-      "html": "The inspection also introduced a risk of its own. The plate outline and coloured warnings are helpful on screen, but they could spoil a plate if they made it into the production file. I added a separate preview of the traced SVG so an operator could check exactly what would be exported.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "Checking the software against production experience",
-      "html": "Checking the software against production experience",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I documented the manufacturing constraints, defined the requirements and used an AI coding assistant to implement one feature at a time. I compared the results with the original inspection method and checked the detection logic against more than 100 previously accepted patterns.",
-      "html": "I documented the manufacturing constraints, defined the requirements and used an AI coding assistant to implement one feature at a time. I compared the results with the original inspection method and checked the detection logic against <strong>more than 100 previously accepted patterns</strong>.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I kept 18 reference images for regression testing. A change that helped with one pattern could also start flagging features we’d produced successfully before. Running the same images after each change helped me catch those regressions.",
-      "html": "I kept <strong>18 reference images</strong> for regression testing. A change that helped with one pattern could also start flagging features we’d produced successfully before. Running the same images after each change helped me catch those regressions.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "The accepted patterns gave me a useful check on unnecessary warnings. They couldn’t tell me how many defects the software might miss. That distinction matters when an operator is deciding whether to proceed with a customer’s order.",
-      "html": "The accepted patterns gave me a useful check on unnecessary warnings. They couldn’t tell me how many defects the software might miss. That distinction matters when an operator is deciding whether to proceed with a customer’s order.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "More from Ember Prototypes · How an extra step increased batch output",
-      "html": "More from Ember Prototypes · <a href=\"/projects/batch-quality-control\">How an extra step increased batch output</a>",
-      "bullet": false
+      "type": "paragraph",
+      "content": [
+        "More from Ember Prototypes · ",
+        {
+          "text": "How an extra step increased batch output",
+          "href": "/projects/batch-quality-control/"
+        }
+      ]
     }
   ]
 }

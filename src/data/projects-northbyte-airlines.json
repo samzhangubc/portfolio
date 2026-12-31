@@ -1,89 +1,86 @@
 {
-  "name": "NorthByte Airlines",
+  "title": "Which flights could NorthByte afford to cut?",
+  "context": "BOLT UBC FIRSTBYTE 2026",
+  "role": "Network and revenue analysis",
+  "outcome": "Our top-eight proposal projected a CAD $3.25 million annual gain, conditional on passenger retention.",
+  "methods": [
+    "Operations analysis",
+    "network planning"
+  ],
+  "period": "2026",
+  "description": "Our team modelled how a fictional airline could reduce losses while keeping service on every existing travel day. The potential $3.25 million annual gain depended on how many passengers could still make their connections.",
+  "status": "Top 8",
+  "presentation": {
+    "file": "/northbyte-presentation.pdf",
+    "page": 11,
+    "preview": {
+      "file": "northbyte-slide-11.png",
+      "alt": "Network map of six proposed route pairs. The scenario removes 1,466 annual departures while preserving all existing service days."
+    }
+  },
+  "cover": "northbyte-slide-11.png",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "BOLT UBC FIRSTBYTE 2026   /   DATA ANALYTICS   /   TOP 8",
-      "html": "<strong>BOLT UBC FIRSTBYTE 2026   /   DATA ANALYTICS   /   TOP 8\n</strong>",
-      "bullet": false
+      "type": "paragraph",
+      "content": [
+        "In BOLT UBC’s FirstByte competition, our team had to explain why a fictional airline was losing more money in a year of record revenue. We found departures NorthByte could consider combining while keeping every route open on its existing travel days. Our model put the potential annual improvement at ",
+        {
+          "text": "CAD $3.25 million",
+          "strong": true
+        },
+        "."
+      ]
     },
     {
-      "type": "TITLE",
-      "text": "Which flights could NorthByte afford to cut?",
-      "html": "Which flights could NorthByte afford to cut?",
-      "bullet": false
+      "type": "heading",
+      "text": "Where the losses were growing"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "In BOLT UBC’s FirstByte competition, our team had to explain why a fictional airline was losing more money in a year of record revenue. We found departures NorthByte could consider combining while keeping every route open on its existing travel days. Our model put the potential annual improvement at CAD $3.25 million.",
-      "html": "In BOLT UBC’s FirstByte competition, our team had to explain why a fictional airline was losing more money in a year of record revenue. We found departures NorthByte could consider combining while keeping every route open on its existing travel days. Our model put the potential annual improvement at <strong>CAD $3.25 million</strong>.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "NorthByte’s deficit had grown from $22.16 million to $58.40 million. Five route pairs accounted for almost 78% of that increase. That gave us a place to start looking at where the airline had added flights, but it didn’t tell us which departures we could afford to lose."
     },
     {
-      "type": "HEADING_1",
-      "text": "Where the losses were growing",
-      "html": "Where the losses were growing",
-      "bullet": false
+      "type": "paragraph",
+      "content": "A flight with poor ticket revenue might still deliver passengers to a profitable onward service. Cut the feeder flight and NorthByte could lose both fares. I wanted to know how much of the saving would survive once we accounted for those connections."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "NorthByte’s deficit had grown from $22.16 million to $58.40 million. Five route pairs accounted for almost 78% of that increase. That gave us a place to start looking at where the airline had added flights, but it didn’t tell us which departures we could afford to lose.",
-      "html": "NorthByte’s deficit had grown from $22.16 million to $58.40 million. Five route pairs accounted for almost 78% of that increase. That gave us a place to start looking at where the airline had added flights, but it didn’t tell us which departures we could afford to lose.",
-      "bullet": false
+      "type": "heading",
+      "text": "Keeping the network usable"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "A flight with poor ticket revenue might still deliver passengers to a profitable onward service. Cut the feeder flight and NorthByte could lose both fares. I wanted to know how much of the saving would survive once we accounted for those connections.",
-      "html": "A flight with poor ticket revenue might still deliver passengers to a profitable onward service. Cut the feeder flight and NorthByte could lose both fares. I wanted to know how much of the saving would survive once we accounted for those connections.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "We looked for days with enough departures to reduce frequency while keeping service in both directions. We also balanced daily arrivals and departures at each airport to keep aircraft from accumulating at one end of a route."
     },
     {
-      "type": "HEADING_1",
-      "text": "Keeping the network usable",
-      "html": "Keeping the network usable",
-      "bullet": false
+      "type": "paragraph",
+      "content": [
+        "Across six route pairs, ",
+        {
+          "text": "1,466 departures a year",
+          "strong": true
+        },
+        " met those conditions. That was a shortlist for a timetable review. A passenger connecting at noon gets little benefit from a replacement flight that arrives in the evening."
+      ]
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "We looked for days with enough departures to reduce frequency while keeping service in both directions. We also balanced daily arrivals and departures at each airport to keep aircraft from accumulating at one end of a route.",
-      "html": "We looked for days with enough departures to reduce frequency while keeping service in both directions. We also balanced daily arrivals and departures at each airport to keep aircraft from accumulating at one end of a route.",
-      "bullet": false
+      "type": "heading",
+      "text": "What the $3.25 million depends on"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "Across six route pairs, 1,466 departures a year met those conditions. That was a shortlist for a timetable review. A passenger connecting at noon gets little benefit from a replacement flight that arrives in the evening.",
-      "html": "Across six route pairs, <strong>1,466 departures a year</strong> met those conditions. That was a shortlist for a timetable review. A passenger connecting at noon gets little benefit from a replacement flight that arrives in the evening.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "We assumed NorthByte could retain half the affected routes’ own revenue and 60% of connecting revenue. Under those assumptions, avoided costs exceeded lost revenue by $3.25 million a year. That would narrow the deficit, though a large part of it would remain."
     },
     {
-      "type": "HEADING_1",
-      "text": "What the $3.25 million depends on",
-      "html": "What the $3.25 million depends on",
-      "bullet": false
+      "type": "paragraph",
+      "content": "The first figures I’d ask for are seat availability and passenger itineraries. I’d try moving the affected passengers onto the remaining flights, check which connections still work and recalculate the gain before recommending a timetable change."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "We assumed NorthByte could retain half the affected routes’ own revenue and 60% of connecting revenue. Under those assumptions, avoided costs exceeded lost revenue by $3.25 million a year. That would narrow the deficit, though a large part of it would remain.",
-      "html": "We assumed NorthByte could retain half the affected routes’ own revenue and 60% of connecting revenue. Under those assumptions, avoided costs exceeded lost revenue by $3.25 million a year. That would narrow the deficit, though a large part of it would remain.",
-      "bullet": false
+      "type": "heading",
+      "text": "Our 180-day recovery plan"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The first figures I’d ask for are seat availability and passenger itineraries. I’d try moving the affected passengers onto the remaining flights, check which connections still work and recalculate the gain before recommending a timetable change.",
-      "html": "The first figures I’d ask for are seat availability and passenger itineraries. I’d try moving the affected passengers onto the remaining flights, check which connections still work and recalculate the gain before recommending a timetable change.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "Our 180-day recovery plan",
-      "html": "Our 180-day recovery plan",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Our entry placed in the top eight among more than 30 teams. Slides 11 and 12 show which services we kept and how much each route contributed to the estimate.",
-      "html": "Our entry placed in the top eight among more than 30 teams. Slides 11 and 12 show which services we kept and how much each route contributed to the estimate.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "Our entry placed in the top eight among more than 30 teams. Slides 11 and 12 show which services we kept and how much each route contributed to the estimate."
     }
   ]
 }

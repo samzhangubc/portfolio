@@ -1,339 +1,38 @@
-{
-  "name": "All projects",
-  "blocks": [
-    {
-      "type": "TITLE",
-      "text": "Projects",
-      "html": "Projects",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "Manufacturing, mechanical design and controls",
-      "html": "Manufacturing, mechanical design and controls",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "How an extra step increased batch output",
-      "html": "<a href=\"/projects/batch-quality-control\">How an extra step increased batch output</a>",
-      "bullet": false,
-      "href": "/projects/batch-quality-control"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "A 3D printer couldn’t reliably hold one critical dimension. I introduced a mechanical tool to set it after printing. Every part took an extra step, but the batch finished sooner because we spent less time on rework.",
-      "html": "A 3D printer couldn’t reliably hold one critical dimension. I introduced a mechanical tool to set it after printing. Every part took an extra step, but the batch finished sooner because we spent less time on rework.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Process improvement, mechanical tooling, quality control",
-      "html": "Process improvement, mechanical tooling, quality control",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Checking artwork for custom PEI build plates",
-      "html": "<a href=\"/projects/custom-plate-validator\">Checking artwork for custom PEI build plates</a>",
-      "bullet": false,
-      "href": "/projects/custom-plate-validator"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I built a Windows tool around Justin Lam’s inspection algorithm. It lets operators check a design at the size the customer ordered and correct details that might disappear on the finished print.",
-      "html": "I built a Windows tool around Justin Lam’s inspection algorithm. It lets operators check a design at the size the customer ordered and correct details that might disappear on the finished print.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "OpenCV, machine vision, production tooling",
-      "html": "OpenCV, machine vision, production tooling",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Halving wing-sail installation time",
-      "html": "<a href=\"/projects/sailbot-encoder-coupling\">Halving wing-sail installation time</a>",
-      "bullet": false,
-      "href": "/projects/sailbot-encoder-coupling"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I redesigned the encoder coupling on UBC Sailbot’s Polaris so the crew could connect it by lowering and turning the mast. We kept the carbon fibre intact and preserved the sensor’s angular resolution.",
-      "html": "I redesigned the encoder coupling on UBC Sailbot’s Polaris so the crew could connect it by lowering and turning the mast. We kept the carbon fibre intact and preserved the sensor’s angular resolution.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Mechanical design, prototyping, assembly",
-      "html": "<em>Mechanical design, prototyping, assembly\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Choosing a casting process for 80,000 wheels a year",
-      "html": "<a href=\"/projects/a380-wheel-and-die\">Choosing a casting process for 80,000 wheels a year</a>",
-      "bullet": false,
-      "href": "/projects/a380-wheel-and-die"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I connected the rim’s strength and inertia to a production cost model. High-pressure die casting came out $2.14 cheaper per finished wheel than the next option, but CNC finishing would set the pace of the line.",
-      "html": "I connected the rim’s strength and inertia to a production cost model. High-pressure die casting came out $2.14 cheaper per finished wheel than the next option, but CNC finishing would set the pace of the line.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "DFMA, ANSYS Mechanical and Fluent, cost modelling",
-      "html": "DFMA, ANSYS Mechanical and Fluent, cost modelling",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Positioning a pneumatic cylinder within ±5 mm",
-      "html": "<a href=\"/projects/pneumatic-control\">Positioning a pneumatic cylinder within ±5 mm</a>",
-      "bullet": false,
-      "href": "/projects/pneumatic-control"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I adapted proportional control to two on/off valves by varying pulse length. Trials exposed a limit near the target, where a pulse could be too short to move the rod even though the controller still needed a correction.",
-      "html": "I adapted proportional control to two on/off valves by varying pulse length. Trials exposed a limit near the target, where a pulse could be too short to move the rod even though the controller still needed a correction.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "CLICK PLC, ladder logic, feedback control",
-      "html": "CLICK PLC, ladder logic, feedback control",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Programming robot motion in RoboDK",
-      "html": "<a href=\"/projects/robotic-arm-analysis\">Programming robot motion in RoboDK</a>",
-      "bullet": false,
-      "href": "/projects/robotic-arm-analysis"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I programmed a simulated spray path and compared a Kinova arm’s movements with our Python code. Trial footage showed why the first missed pickup called for a height change and the next one called for better part alignment.",
-      "html": "I programmed a simulated spray path and compared a Kinova arm’s movements with our Python code. Trial footage showed why the first missed pickup called for a height change and the next one called for better part alignment.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "RoboDK, robot programming, Kinova Gen3 Lite",
-      "html": "RoboDK, robot programming, Kinova Gen3 Lite",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Where a hydroformed panel could tear",
-      "html": "<a href=\"/projects/forming-limits\">Where a hydroformed panel could tear</a>",
-      "bullet": false,
-      "href": "/projects/forming-limits"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "After 23 forming simulations, the two locations still at risk were both beside a fixed flange. Their position explained why I proposed changing the die radius before loosening the clamp any further.",
-      "html": "After 23 forming simulations, the two locations still at risk were both beside a fixed flange. Their position explained why I proposed changing the die radius before loosening the clamp any further.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Sheet metal forming, material selection, simulation",
-      "html": "<em>Sheet metal forming, material selection, simulation\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "Operations, product design and leadership",
-      "html": "Operations, product design and leadership",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Which flights could NorthByte afford to cut?",
-      "html": "<a href=\"/projects/northbyte-airlines\">Which flights could NorthByte afford to cut?</a>",
-      "bullet": false,
-      "href": "/projects/northbyte-airlines"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Our team modelled how a fictional airline could reduce losses while keeping service on every existing travel day. The potential $3.25 million annual gain depended on how many passengers could still make their connections.",
-      "html": "Our team modelled how a fictional airline could reduce losses while keeping service on every existing travel day. The potential $3.25 million annual gain depended on how many passengers could still make their connections.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Top 8   /   Operations analysis, network planning",
-      "html": "<em>Top 8   /   Operations analysis, network planning\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Helping instructors decide when to intervene",
-      "html": "<a href=\"/projects/disco-product-sprint\">Helping instructors decide when to intervene</a>",
-      "bullet": false,
-      "href": "/projects/disco-product-sprint"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I led a four-person team designing a dashboard for Disco. We used learner research to help instructors distinguish a confusing lesson from an individual who might need support.",
-      "html": "I led a four-person team designing a dashboard for Disco. We used learner research to help instructors distinguish a confusing lesson from an individual who might need support.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Semifinalist   /   User research, product requirements",
-      "html": "<em>Semifinalist   /   User research, product requirements\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Peer mentorship for manufacturing students",
-      "html": "<a href=\"/projects/peer-mentorship\">Peer mentorship for manufacturing students</a>",
-      "bullet": false,
-      "href": "/projects/peer-mentorship"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I proposed a way for second-year students to build a relationship with an older student before they need advice. The handbooks and operating plan cover boundaries, private rematching and the handover to future Councils.",
-      "html": "I proposed a way for second-year students to build a relationship with an older student before they need advice. The handbooks and operating plan cover boundaries, private rematching and the handover to future Councils.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Proposal   /   Program design, leadership",
-      "html": "<em>Proposal   /   Program design, leadership\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "Personal software projects",
-      "html": "Personal software projects",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "OpenReader · Reading and listening offline",
-      "html": "<a href=\"/projects/openreader\">OpenReader · Reading and listening offline</a>",
-      "bullet": false,
-      "href": "/projects/openreader"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I built an Android reader that lets me correct a book’s chapter list or change the type size without losing my place. The design grew out of switching between text and offline narration.",
-      "html": "I built an Android reader that lets me correct a book’s chapter list or change the type size without losing my place. The design grew out of switching between text and offline narration.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Beta   /   Android, Readium, offline speech",
-      "html": "<em>Beta   /   Android, Readium, offline speech\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Thyme-Me · Planning study time",
-      "html": "<a href=\"/projects/thyme-me\">Thyme-Me · Planning study time</a>",
-      "bullet": false,
-      "href": "/projects/thyme-me"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I designed a Windows app to compare the hours I budgeted for each course with the work I actually finished. The challenge was collecting enough detail to explain a busy week without making every study session a chore to record.",
-      "html": "I designed a Windows app to compare the hours I budgeted for each course with the work I actually finished. The challenge was collecting enough detail to explain a busy week without making every study session a chore to record.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Windows, software design, time budgets, SQLite",
-      "html": "<em>Windows, software design, time budgets, SQLite</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Finding photos by the parts they show",
-      "html": "<a href=\"/projects/local-ai-file-organisation\">Finding photos by the parts they show</a>",
-      "bullet": false,
-      "href": "/projects/local-ai-file-organisation"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I organised engineering documents by project and made assembly photos searchable by component. A single photo can help me find a connector or revisit a cable route even when I’ve forgotten the project name.",
-      "html": "I organised engineering documents by project and made assembly photos searchable by component. A single photo can help me find a connector or revisit a cable route even when I’ve forgotten the project name.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Local AI, network storage",
-      "html": "<em>Local AI, network storage\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "A window for my basement",
-      "html": "<a href=\"/projects/weather-clock\">A window for my basement</a>",
-      "bullet": false,
-      "href": "/projects/weather-clock"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I turned an old Linux laptop into a weather clock. The scene gives me a sense of daylight and weather from across the room, with precise readings for when I’m heading out.",
-      "html": "I turned an old Linux laptop into a weather clock. The scene gives me a sense of daylight and weather from across the room, with precise readings for when I’m heading out.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Linux, interface design",
-      "html": "<em>Linux, interface design\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "Prototypes and specifications",
-      "html": "Prototypes and specifications",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Estresso · Making sense of split sleep records",
-      "html": "<a href=\"/projects/estresso\">Estresso · Making sense of split sleep records</a>",
-      "bullet": false,
-      "href": "/projects/estresso"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "My Android prototype compares a night’s sleep with the previous 28 days. I designed it to handle late records consistently on both sides of that comparison and leave out time spent awake.",
-      "html": "My Android prototype compares a night’s sleep with the previous 28 days. I designed it to handle late records consistently on both sides of that comparison and leave out time spent awake.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Prototype   /   Android, data processing",
-      "html": "<em>Prototype   /   Android, data processing\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "SlimeDesk · Designing for bursts of input",
-      "html": "<a href=\"/projects/slimedesk\">SlimeDesk · Designing for bursts of input</a>",
-      "bullet": false,
-      "href": "/projects/slimedesk"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I specified how a desktop character could respond to rapid typing without falling behind. The counter preserves every press while the animation combines a burst into a single larger reaction.",
-      "html": "I specified how a desktop character could respond to rapid typing without falling behind. The counter preserves every press while the animation combines a burst into a single larger reaction.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Specification   /   Interaction design, event handling",
-      "html": "<em>Specification   /   Interaction design, event handling\n</em>",
-      "bullet": false
-    }
-  ]
-}
+[
+  {
+    "title": "Manufacturing, mechanical design and controls",
+    "projects": [
+      "batch-quality-control",
+      "custom-plate-validator",
+      "sailbot-encoder-coupling",
+      "a380-wheel-and-die",
+      "pneumatic-control",
+      "robotic-arm-analysis",
+      "forming-limits"
+    ]
+  },
+  {
+    "title": "Operations, product design and leadership",
+    "projects": [
+      "northbyte-airlines",
+      "disco-product-sprint",
+      "peer-mentorship"
+    ]
+  },
+  {
+    "title": "Personal software projects",
+    "projects": [
+      "openreader",
+      "thyme-me",
+      "local-ai-file-organisation",
+      "weather-clock"
+    ]
+  },
+  {
+    "title": "Prototypes and specifications",
+    "projects": [
+      "estresso",
+      "slimedesk"
+    ]
+  }
+]

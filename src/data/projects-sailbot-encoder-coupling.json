@@ -1,116 +1,106 @@
 {
-  "name": "Sailbot | Encoder coupling",
+  "title": "Cutting wing-sail installation time in half",
+  "context": "UBC SAILBOT",
+  "role": "Mechatronics Designer",
+  "outcome": "The crew installed the wing sail in half the time while preserving encoder resolution and leaving the carbon fibre mast intact.",
+  "methods": [
+    "CAD",
+    "Mechanical design",
+    "prototyping",
+    "assembly"
+  ],
+  "period": "Sept 2025 – present",
+  "cardTitle": "Halving wing-sail installation time",
+  "description": "I redesigned the encoder coupling on UBC Sailbot’s Polaris so the crew could connect it by lowering and turning the mast. We kept the carbon fibre intact and preserved the sensor’s angular resolution.",
+  "cover": "sailbot-encoder-coupling-1.jpg",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "UBC SAILBOT   /   MECHATRONICS DESIGNER",
-      "html": "<strong>UBC SAILBOT   /   MECHATRONICS DESIGNER\n</strong>",
-      "bullet": false
-    },
-    {
-      "type": "TITLE",
-      "text": "Cutting wing-sail installation time in half",
-      "html": "Cutting wing-sail installation time in half",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "On Polaris, UBC Sailbot’s autonomous sailboat, a rotary encoder measures the angle of the wing sail. Before each launch, the crew had to connect the mast to that sensor deep inside the hull. I redesigned the coupling so that lowering the mast also made the connection. Installation time fell by 50%.",
-      "html": "On Polaris, UBC Sailbot’s autonomous sailboat, a rotary encoder measures the angle of the wing sail. Before each launch, the crew had to connect the mast to that sensor deep inside the hull. I redesigned the coupling so that lowering the mast also made the connection. <strong>Installation time fell by 50%.</strong>",
-      "bullet": false
-    },
-    {
-      "type": "images",
-      "images": [
-        "/project-images/sailbot-encoder-coupling-1.jpg",
-        "/project-images/sailbot-encoder-coupling-5.jpg"
+      "type": "paragraph",
+      "content": [
+        "On Polaris, UBC Sailbot’s autonomous sailboat, a rotary encoder measures the angle of the wing sail. Before each launch, the crew had to connect the mast to that sensor deep inside the hull. I redesigned the coupling so that lowering the mast also made the connection. ",
+        {
+          "text": "Installation time fell by 50%.",
+          "strong": true
+        }
       ]
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "Polaris on the water and a look inside the hull during construction. The original coupling sat deep inside the mast box.",
-      "html": "<em>Polaris on the water and a look inside the hull during construction. The original coupling sat deep inside the mast box.\n</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "The assembly sequence was working against us",
-      "html": "The assembly sequence was working against us",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "We’d pull the power cable out of the mast, plug it in, tuck it back inside and lower the mast into the hull. By then, the mast was right in the way of the last thing we needed to do. Someone had to reach into the mast box, line up two holes almost entirely by feel and push a pin through them.",
-      "html": "We’d pull the power cable out of the mast, plug it in, tuck it back inside and lower the mast into the hull. By then, the mast was right in the way of the last thing we needed to do. Someone had to reach into the mast box, line up two holes almost entirely by feel and push a pin through them.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "The move to a carbon fibre mast gave us another constraint. We wanted to keep it intact, so drilling through it to install a pin was no longer an attractive option.",
-      "html": "The move to a carbon fibre mast gave us another constraint. We wanted to keep it intact, so drilling through it to install a pin was no longer an attractive option.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "On the bench I could see the two halves of the coupling and line them up by hand. At launch, the crew could reliably do two things with the mast from above. They could lower it and give it a slight turn. I wanted those movements to be enough to engage the encoder.",
-      "html": "On the bench I could see the two halves of the coupling and line them up by hand. At launch, the crew could reliably do two things with the mast from above. They could lower it and give it a slight turn. I wanted those movements to be enough to engage the encoder.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "Moving the pin to the encoder",
-      "html": "Moving the pin to the encoder",
-      "bullet": false
-    },
-    {
-      "type": "images",
+      "type": "figure",
       "images": [
-        "/project-images/sailbot-encoder-coupling-3.png",
-        "/project-images/sailbot-encoder-coupling-2.png",
-        "/project-images/sailbot-encoder-coupling-4.png"
-      ]
+        {
+          "file": "sailbot-encoder-coupling-1.jpg",
+          "alt": "Yellow Polaris hull with its upright black and yellow wing sail on the water."
+        },
+        {
+          "file": "sailbot-encoder-coupling-5.jpg",
+          "alt": "Open hull in the workshop with tall internal partitions around the mast location."
+        }
+      ],
+      "caption": "Polaris on the water and a look inside the hull during construction. The original coupling sat deep inside the mast box."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The groove in the mast insert fits over the pin on the encoder. Once the two engage, the encoder turns with the sail.",
-      "html": "<em>The groove in the mast insert fits over the pin on the encoder. Once the two engage, the encoder turns with the sail.\n</em>",
-      "bullet": false
+      "type": "heading",
+      "text": "The assembly sequence was working against us"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I put a T-shaped pin on the encoder and designed a grooved aluminium sleeve to bond inside the mast. The crew could turn the mast until the groove dropped over the pin. As the sail rotated, the sleeve would turn the encoder with it.",
-      "html": "I put a T-shaped pin on the encoder and designed a grooved aluminium sleeve to bond inside the mast. The crew could turn the mast until the groove dropped over the pin. As the sail rotated, the sleeve would turn the encoder with it.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "We’d pull the power cable out of the mast, plug it in, tuck it back inside and lower the mast into the hull. By then, the mast was right in the way of the last thing we needed to do. Someone had to reach into the mast box, line up two holes almost entirely by feel and push a pin through them."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The sleeve had to leave room for the epoxy and still sit low enough for the groove to engage. I led four design iterations and two reviews, using 3D-printed prototypes to compare the fit and how easily we could engage the coupling by feel.",
-      "html": "The sleeve had to leave room for the epoxy and still sit low enough for the groove to engage. I led four design iterations and two reviews, using 3D-printed prototypes to compare the fit and how easily we could engage the coupling by feel.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "The move to a carbon fibre mast gave us another constraint. We wanted to keep it intact, so drilling through it to install a pin was no longer an attractive option."
     },
     {
-      "type": "HEADING_1",
-      "text": "What changed at launch",
-      "html": "What changed at launch",
-      "bullet": false
+      "type": "paragraph",
+      "content": "On the bench I could see the two halves of the coupling and line them up by hand. At launch, the crew could reliably do two things with the mast from above. They could lower it and give it a slight turn. I wanted those movements to be enough to engage the encoder."
     },
     {
-      "type": "images",
+      "type": "heading",
+      "text": "Moving the pin to the encoder"
+    },
+    {
+      "type": "figure",
       "images": [
-        "/project-images/sailbot-encoder-coupling-6.jpg"
-      ]
+        {
+          "file": "sailbot-encoder-coupling-3.png",
+          "alt": "Cutaway of the cylindrical mast support with the encoder mounted in the chamber underneath."
+        },
+        {
+          "file": "sailbot-encoder-coupling-2.png",
+          "alt": "CAD section through the mast box showing the long central shaft reaching the encoder housing at the bottom."
+        },
+        {
+          "file": "sailbot-encoder-coupling-4.png",
+          "alt": "Close-up of the transverse slot machined into the end of the cylindrical mast insert."
+        }
+      ],
+      "caption": "The groove in the mast insert fits over the pin on the encoder. Once the two engage, the encoder turns with the sail."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The crew seats the mast with a slight turn as it comes down. Still from UBC Sailbot’s assembly video.",
-      "html": "<em>The crew seats the mast with a slight turn as it comes down. Still from UBC Sailbot’s assembly video.\n</em>",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I put a T-shaped pin on the encoder and designed a grooved aluminium sleeve to bond inside the mast. The crew could turn the mast until the groove dropped over the pin. As the sail rotated, the sleeve would turn the encoder with it."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The coupling is installed on Polaris. We kept the carbon fibre mast intact and preserved the encoder’s angular resolution. The time saving came from removing the one operation that got harder as the assembly progressed. By the time the mast blocks access to the coupling, the connection is already made.",
-      "html": "The coupling is installed on Polaris. We kept the carbon fibre mast intact and preserved the encoder’s angular resolution. The time saving came from removing the one operation that got harder as the assembly progressed. By the time the mast blocks access to the coupling, the connection is already made.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "The sleeve had to leave room for the epoxy and still sit low enough for the groove to engage. I led four design iterations and two reviews, using 3D-printed prototypes to compare the fit and how easily we could engage the coupling by feel."
+    },
+    {
+      "type": "heading",
+      "text": "What changed at launch"
+    },
+    {
+      "type": "figure",
+      "images": [
+        {
+          "file": "sailbot-encoder-coupling-6.jpg",
+          "alt": "View into the narrow space around the mast base, with hoses and cables running above the coupling."
+        }
+      ],
+      "caption": "The crew seats the mast with a slight turn as it comes down. Still from UBC Sailbot’s assembly video."
+    },
+    {
+      "type": "paragraph",
+      "content": "The coupling is installed on Polaris. We kept the carbon fibre mast intact and preserved the encoder’s angular resolution. The time saving came from removing the one operation that got harder as the assembly progressed. By the time the mast blocks access to the coupling, the connection is already made."
     }
   ]
 }

@@ -1,84 +1,60 @@
 {
-  "name": "About",
+  "title": "About me",
   "blocks": [
     {
-      "type": "TITLE",
-      "text": "About me",
-      "html": "About me",
-      "bullet": false
+      "type": "paragraph",
+      "content": "Kia Ora, I’m Sam Zhang. I’m originally from China and spent most of my life in New Zealand. After high school, I moved to Vancouver to study Manufacturing Engineering at the University of British Columbia."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "Kia Ora, I’m Sam Zhang. I’m originally from China and spent most of my life in New Zealand. After high school, I moved to Vancouver to study Manufacturing Engineering at the University of British Columbia.",
-      "html": "Kia Ora, I’m Sam Zhang. I’m originally from China and spent most of my life in New Zealand. After high school, I moved to Vancouver to study Manufacturing Engineering at the University of British Columbia.",
-      "bullet": false
+      "type": "paragraph",
+      "content": [
+        "I’m always happy to ",
+        {
+          "text": "chat",
+          "href": "/contact/"
+        },
+        " in English or Mandarin about any of my experiences."
+      ]
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I’m always happy to chat in English or Mandarin about any of my experiences.",
-      "html": "I’m always happy to <a href=\"/contact/\">chat</a> in English or Mandarin about any of my experiences.",
-      "bullet": false,
-      "href": "/contact/"
+      "type": "heading",
+      "text": "Why I chose manufacturing engineering"
     },
     {
-      "type": "HEADING_1",
-      "text": "Why I chose manufacturing engineering",
-      "html": "Why I chose manufacturing engineering",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I’ve always found it quite remarkable how much of what we consider a decent standard of living today depends on engineering problems that someone, at some point, took the time to solve. I chose engineering because I wanted to spend my career working on a few of those problems myself."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I’ve always found it quite remarkable how much of what we consider a decent standard of living today depends on engineering problems that someone, at some point, took the time to solve. I chose engineering because I wanted to spend my career working on a few of those problems myself.",
-      "html": "I’ve always found it quite remarkable how much of what we consider a decent standard of living today depends on engineering problems that someone, at some point, took the time to solve. I chose engineering because I wanted to spend my career working on a few of those problems myself.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "What drew me to manufacturing in particular was the question of how widely the benefits of an invention are shared. Being able to keep food fresh for longer means a family can make fewer trips to the shops and waste less food. I think there’s just as much engineering merit in figuring out how to make a fridge affordable for millions of households as there is in getting the first one to work."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "What drew me to manufacturing in particular was the question of how widely the benefits of an invention are shared. Being able to keep food fresh for longer means a family can make fewer trips to the shops and waste less food. I think there’s just as much engineering merit in figuring out how to make a fridge affordable for millions of households as there is in getting the first one to work.",
-      "html": "What drew me to manufacturing in particular was the question of how widely the benefits of an invention are shared. Being able to keep food fresh for longer means a family can make fewer trips to the shops and waste less food. I think there’s just as much engineering merit in figuring out how to make a fridge affordable for millions of households as there is in getting the first one to work.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I suppose I’m something of an industrial optimist. One way I think about the cost of living is in terms of the hours people have to work to afford the necessities. My hope is that as we get better at making things and use fewer resources to do it, people will have more of that time to spend as they please."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I suppose I’m something of an industrial optimist. One way I think about the cost of living is in terms of the hours people have to work to afford the necessities. My hope is that as we get better at making things and use fewer resources to do it, people will have more of that time to spend as they please.",
-      "html": "I suppose I’m something of an industrial optimist. One way I think about the cost of living is in terms of the hours people have to work to afford the necessities. My hope is that as we get better at making things and use fewer resources to do it, people will have more of that time to spend as they please.",
-      "bullet": false
+      "type": "heading",
+      "text": "Building specialized software with AI"
     },
     {
-      "type": "HEADING_1",
-      "text": "Building specialized software with AI",
-      "html": "Building specialized software with AI",
-      "bullet": false
+      "type": "paragraph",
+      "content": "One of the biggest advantages I’ve found with AI is how much easier it is to build software for a very specific task. With an AI coding assistant, I can put together a working version, try it out and refine it much faster than I could on my own."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "One of the biggest advantages I’ve found with AI is how much easier it is to build software for a very specific task. With an AI coding assistant, I can put together a working version, try it out and refine it much faster than I could on my own.",
-      "html": "One of the biggest advantages I’ve found with AI is how much easier it is to build software for a very specific task. With an AI coding assistant, I can put together a working version, try it out and refine it much faster than I could on my own.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "What interests me most is how that changes which tools are worth building. It might be hard to justify weeks of development for a tool that saves a few people on one production line a couple of minutes per inspection. If I can build it in a few days and they use it on every batch, the decision looks quite different."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "What interests me most is how that changes which tools are worth building. It might be hard to justify weeks of development for a tool that saves a few people on one production line a couple of minutes per inspection. If I can build it in a few days and they use it on every batch, the decision looks quite different.",
-      "html": "What interests me most is how that changes which tools are worth building. It might be hard to justify weeks of development for a tool that saves a few people on one production line a couple of minutes per inspection. If I can build it in a few days and they use it on every batch, the decision looks quite different.",
-      "bullet": false
+      "type": "heading",
+      "text": "Outside engineering"
     },
     {
-      "type": "HEADING_1",
-      "text": "Outside engineering",
-      "html": "Outside engineering",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I read quite a bit about industrial history and economic development. I also enjoy hiking, sailing, kayaking, playing badminton and cooking."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I read quite a bit about industrial history and economic development. I also enjoy hiking, sailing, kayaking, playing badminton and cooking.",
-      "html": "I read quite a bit about industrial history and economic development. I also enjoy hiking, sailing, kayaking, playing badminton and cooking.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Using different equipment, garments and materials has made me appreciate how much technology and engineering can shape our everyday experiences.",
-      "html": "Using different equipment, garments and materials has made me appreciate how much technology and engineering can shape our everyday experiences.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "Using different equipment, garments and materials has made me appreciate how much technology and engineering can shape our everyday experiences."
     }
   ]
 }

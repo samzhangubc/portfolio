@@ -1,107 +1,97 @@
 {
-  "name": "Forming limits",
+  "title": "Tracing the risk of tearing in a hydroformed panel",
+  "context": "UBC MANU 380",
+  "role": "Material selection and forming analysis",
+  "outcome": "After 23 simulations, two points near the fixed flange still exceeded the forming limit. I proposed increasing the die radius.",
+  "methods": [
+    "Sheet metal forming",
+    "material selection",
+    "simulation"
+  ],
+  "cardTitle": "Where a hydroformed panel could tear",
+  "description": "After 23 forming simulations, the two locations still at risk were both beside a fixed flange. Their position explained why I proposed changing the die radius before loosening the clamp any further.",
+  "cover": "forming-limits-1.png",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "UBC MANU 380   /   MATERIAL SELECTION AND HYDROFORMING",
-      "html": "<strong>UBC MANU 380   /   MATERIAL SELECTION AND HYDROFORMING\n</strong>",
-      "bullet": false
-    },
-    {
-      "type": "TITLE",
-      "text": "Tracing the risk of tearing in a hydroformed panel",
-      "html": "Tracing the risk of tearing in a hydroformed panel",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Our team had to form a 2 mm aluminium automotive body panel by using fluid pressure to push the sheet into a die. After 23 simulations, two areas still exceeded our conservative forming limit. Both were beside the same fixed edge. That pointed me towards a change in the die itself after we’d spent most of the study adjusting the clamp.",
-      "html": "Our team had to form a 2 mm aluminium automotive body panel by using fluid pressure to push the sheet into a die. After <strong>23 simulations</strong>, two areas still exceeded our conservative forming limit. Both were beside the same fixed edge. That pointed me towards a change in the die itself after we’d spent most of the study adjusting the clamp.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "Selecting an alloy that could take the shape",
-      "html": "Selecting an alloy that could take the shape",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "All four alloys met the strength requirement, so strength alone gave us little reason to choose one over another. What interested me was how far the sheet could stretch before most of the deformation concentrated in one place.",
-      "html": "All four alloys met the strength requirement, so strength alone gave us little reason to choose one over another. What interested me was how far the sheet could stretch before most of the deformation concentrated in one place.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "As a patch of sheet stretches and hardens, it becomes harder to stretch it further. That helps spread the deformation across the rest of the sheet and delays local thinning. Lower flow stress also reduces the force the press needs to supply.",
-      "html": "As a patch of sheet stretches and hardens, it becomes harder to stretch it further. That helps spread the deformation across the rest of the sheet and delays local thinning. Lower flow stress also reduces the force the press needs to supply.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "We fitted a hardening curve to each set of tensile data. Aluminium 1100 had the highest strain-hardening exponent and the greatest uniform elongation at 14.49%. We therefore chose it for the forming simulations.",
-      "html": "We fitted a hardening curve to each set of tensile data. Aluminium 1100 had the highest strain-hardening exponent and the greatest uniform elongation at 14.49%. We therefore chose it for the forming simulations.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "Letting material into the die without losing the seal",
-      "html": "Letting material into the die without losing the seal",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "The pressure pushes the sheet into the cavity. Some of the material needed to cover that extra surface can slide in from the edge. Whatever can’t slide in has to come from stretching the sheet itself.",
-      "html": "The pressure pushes the sheet into the cavity. Some of the material needed to cover that extra surface can slide in from the edge. Whatever can’t slide in has to come from stretching the sheet itself.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "With too much friction at the clamp, the sheet couldn’t slide into the die easily and had to stretch further to take its shape. Loosening the clamp allowed more material to feed in, although it also increased the risk of wrinkles and a poor pressure seal.",
-      "html": "With too much friction at the clamp, the sheet couldn’t slide into the die easily and had to stretch further to take its shape. Loosening the clamp allowed more material to feed in, although it also increased the risk of wrinkles and a poor pressure seal.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Starting from a clamp pressure of 50 MPa and a friction coefficient of 0.57, we varied both in ANSYS. I compared the strains along the two principal directions at ten points on the panel with a conservative forming limit. A point above the limit indicated a risk of local failure.",
-      "html": "Starting from a clamp pressure of 50 MPa and a friction coefficient of 0.57, we varied both in ANSYS. I compared the strains along the two principal directions at ten points on the panel with a conservative forming limit. A point above the limit indicated a risk of local failure.",
-      "bullet": false
-    },
-    {
-      "type": "images",
-      "images": [
-        "/project-images/forming-limits-1.png"
+      "type": "paragraph",
+      "content": [
+        "Our team had to form a 2 mm aluminium automotive body panel by using fluid pressure to push the sheet into a die. After ",
+        {
+          "text": "23 simulations",
+          "strong": true
+        },
+        ", two areas still exceeded our conservative forming limit. Both were beside the same fixed edge. That pointed me towards a change in the die itself after we’d spent most of the study adjusting the clamp."
       ]
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The forming-limit plot compares major and minor strain at ten panel locations. Two near the fixed right flange fell outside our conservative limit.",
-      "html": "<em>The forming-limit plot compares major and minor strain at ten panel locations. Two near the fixed right flange fell outside our conservative limit.\n</em>",
-      "bullet": false
+      "type": "heading",
+      "text": "Selecting an alloy that could take the shape"
     },
     {
-      "type": "HEADING_1",
-      "text": "Why the locations mattered more than the pass count",
-      "html": "Why the locations mattered more than the pass count",
-      "bullet": false
+      "type": "paragraph",
+      "content": "All four alloys met the strength requirement, so strength alone gave us little reason to choose one over another. What interested me was how far the sheet could stretch before most of the deformation concentrated in one place."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "In run 19, at 25 MPa and a friction coefficient of 0.05, the left flange drew in by 27.4 mm. Eight of the ten points fell within our limit. Both exceptions were at the lower right corner, next to the flange that the model held fixed.",
-      "html": "In run 19, at <strong>25 MPa</strong> and a friction coefficient of <strong>0.05</strong>, the left flange drew in by 27.4 mm. Eight of the ten points fell within our limit. Both exceptions were at the lower right corner, next to the flange that the model held fixed.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "As a patch of sheet stretches and hardens, it becomes harder to stretch it further. That helps spread the deformation across the rest of the sheet and delays local thinning. Lower flow stress also reduces the force the press needs to supply."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "If the two points had been near the sliding edge, I’d have had a reason to keep working on the clamp. Instead, loosening it further on the left would put the seal at risk while leaving the tight bend on the right in place.",
-      "html": "If the two points had been near the sliding edge, I’d have had a reason to keep working on the clamp. Instead, loosening it further on the left would put the seal at risk while leaving the tight bend on the right in place.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "We fitted a hardening curve to each set of tensile data. Aluminium 1100 had the highest strain-hardening exponent and the greatest uniform elongation at 14.49%. We therefore chose it for the forming simulations."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I proposed increasing the die radius at that corner so the sheet could take the bend more gradually. I’d rerun the model at the same clamp settings and compare all ten points. That would show whether the change relieved the two critical locations or shifted the strain somewhere else.",
-      "html": "I proposed increasing the die radius at that corner so the sheet could take the bend more gradually. I’d rerun the model at the same clamp settings and compare all ten points. That would show whether the change relieved the two critical locations or shifted the strain somewhere else.",
-      "bullet": false
+      "type": "heading",
+      "text": "Letting material into the die without losing the seal"
+    },
+    {
+      "type": "paragraph",
+      "content": "The pressure pushes the sheet into the cavity. Some of the material needed to cover that extra surface can slide in from the edge. Whatever can’t slide in has to come from stretching the sheet itself."
+    },
+    {
+      "type": "paragraph",
+      "content": "With too much friction at the clamp, the sheet couldn’t slide into the die easily and had to stretch further to take its shape. Loosening the clamp allowed more material to feed in, although it also increased the risk of wrinkles and a poor pressure seal."
+    },
+    {
+      "type": "paragraph",
+      "content": "Starting from a clamp pressure of 50 MPa and a friction coefficient of 0.57, we varied both in ANSYS. I compared the strains along the two principal directions at ten points on the panel with a conservative forming limit. A point above the limit indicated a risk of local failure."
+    },
+    {
+      "type": "figure",
+      "images": [
+        {
+          "file": "forming-limits-1.png",
+          "alt": "Major strain versus minor strain for the baseline and run 19. Two run 19 points sit above the dashed safety threshold near zero minor strain."
+        }
+      ],
+      "caption": "The forming-limit plot compares major and minor strain at ten panel locations. Two near the fixed right flange fell outside our conservative limit."
+    },
+    {
+      "type": "heading",
+      "text": "Why the locations mattered more than the pass count"
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        "In run 19, at ",
+        {
+          "text": "25 MPa",
+          "strong": true
+        },
+        " and a friction coefficient of ",
+        {
+          "text": "0.05",
+          "strong": true
+        },
+        ", the left flange drew in by 27.4 mm. Eight of the ten points fell within our limit. Both exceptions were at the lower right corner, next to the flange that the model held fixed."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "If the two points had been near the sliding edge, I’d have had a reason to keep working on the clamp. Instead, loosening it further on the left would put the seal at risk while leaving the tight bend on the right in place."
+    },
+    {
+      "type": "paragraph",
+      "content": "I proposed increasing the die radius at that corner so the sheet could take the bend more gradually. I’d rerun the model at the same clamp settings and compare all ten points. That would show whether the change relieved the two critical locations or shifted the strain somewhere else."
     }
   ]
 }

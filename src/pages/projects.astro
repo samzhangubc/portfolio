@@ -1,9 +1,82 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import HorizontalCard from '../components/HorizontalCard.astro';
-import { groups } from '../data/projects';
+import { groups, projects } from '../data/projects';
+
+const shortcuts = ['CAD', 'PLC', 'Robotics', 'Python', 'OpenCV', 'ANSYS'];
 ---
-<BaseLayout title="Projects | Sam Zhang" sideBarActiveItemID="projects">
-  <h1 class="text-4xl font-bold mb-8">Projects</h1>
-  {groups.map(g=><section class="mb-10"><h2 class="text-2xl font-semibold mb-4">{g.title}</h2><div class="grid gap-3">{g.cards.map(p=><HorizontalCard {...p}/>)}</div></section>)}
+<BaseLayout title="Projects | Sam Zhang" sideBarActiveItemID="projects"
+  description="Explore Sam Zhang’s manufacturing, mechanical design, controls and software projects. Find case studies by skill, tool or project name.">
+  <h1 class="text-4xl font-bold mb-6">Projects</h1>
+  <project-search class="block">
+    <div hidden data-controls class="mb-7">
+      <label for="search" class="font-semibold">Find a project</label>
+      <input id="search" type="search" placeholder="Search by project, skill or tool"
+        class="input input-bordered w-full mt-2" />
+      <div class="flex flex-wrap gap-2 mt-3">
+        {shortcuts.map(term => <button type="button" class="btn btn-sm btn-outline" aria-pressed="false">{term}</button>)}
+        <button type="button" class="btn btn-sm btn-ghost" data-clear>Clear</button>
+      </div>
+      <p role="status" class="mt-3 text-sm">{projects.length} projects</p>
+    </div>
+    {groups.map(group => (
+      <section class="mb-10">
+        <h2 class="text-2xl font-semibold mb-4">{group.title}</h2>
+        <div class="grid gap-3">
+          {group.cards.map(project => (
+            <div data-search={[project.title, project.context, project.role, project.outcome].join(' ')}>
+              <HorizontalCard {...project} />
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+  </project-search>
 </BaseLayout>
+<script>
+  class ProjectSearch extends HTMLElement {
+    connectedCallback() {
+      const input = this.querySelector('input')!;
+      const count = this.querySelector('[role="status"]')!;
+      const buttons = this.querySelectorAll<HTMLButtonElement>('button[aria-pressed]');
+      const entries = Array.from(this.querySelectorAll<HTMLElement>('[data-search]'), card => ({
+        card, // Keep currency amounts out of searches for computer-aided design.
+        terms: [card.dataset.search, card.textContent].join(' ').toLowerCase()
+          .replace(/\bcad\s*\$/g, '$').split(/[^a-z0-9+#]+/),
+      }));
+      const update = () => {
+        const query = input.value.trim().toLowerCase();
+        const words = query.split(/[^a-z0-9+#]+/).filter(Boolean);
+        let matches = 0;
+        for (const { card, terms } of entries) {
+          card.hidden = !words.every(word => terms.some(term => term.startsWith(word)));
+          if (!card.hidden) matches++;
+        }
+        this.querySelectorAll('section').forEach(section => {
+          section.hidden = !section.querySelector('[data-search]:not([hidden])');
+        });
+        buttons.forEach(button => button.setAttribute('aria-pressed', String(query === button.textContent?.toLowerCase())));
+        count.textContent = matches ? matches + (matches === 1 ? ' project' : ' projects') : 'No matches. Try another term or clear the search.';
+      };
+      input.oninput = update;
+      buttons.forEach(button => {
+        button.onclick = () => {
+          input.value = button.getAttribute('aria-pressed') === 'true' ? '' : button.textContent!;
+          update();
+        };
+      });
+      this.querySelector<HTMLButtonElement>('[data-clear]')!.onclick = () => {
+        input.value = '';
+        update();
+        input.focus();
+      };
+      this.querySelector<HTMLElement>('[data-controls]')!.hidden = false;
+      update();
+    }
+  }
+  customElements.define('project-search', ProjectSearch);
+</script>
+<style>
+  input::placeholder { color: var(--muted); }
+  button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+</style>

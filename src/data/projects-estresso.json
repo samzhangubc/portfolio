@@ -1,65 +1,47 @@
 {
-  "name": "Estresso",
+  "title": "Estresso · Comparing sleep across uneven records",
+  "context": "ESTRESSO",
+  "role": "Android prototyping",
+  "outcome": "My prototype compares split sleep records with a 28-day baseline and excludes time spent awake.",
+  "methods": [
+    "Android",
+    "data processing"
+  ],
+  "cardTitle": "Estresso · Making sense of split sleep records",
+  "description": "My Android prototype compares a night’s sleep with the previous 28 days. I designed it to handle late records consistently on both sides of that comparison and leave out time spent awake.",
+  "status": "Prototype",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "ESTRESSO   /   ANDROID PROTOTYPE",
-      "html": "<strong>ESTRESSO   /   ANDROID PROTOTYPE\n</strong>",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I built an Android prototype to see how my latest night’s sleep compared with my previous 28 days. My Fitbit sometimes recorded one night as two sessions, and the second could arrive after I’d already read the morning report. That meant the result could depend on when I opened the app."
     },
     {
-      "type": "TITLE",
-      "text": "Estresso · Comparing sleep across uneven records",
-      "html": "Estresso · Comparing sleep across uneven records",
-      "bullet": false
+      "type": "heading",
+      "text": "Deciding what counts as a night"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I built an Android prototype to see how my latest night’s sleep compared with my previous 28 days. My Fitbit sometimes recorded one night as two sessions, and the second could arrive after I’d already read the morning report. That meant the result could depend on when I opened the app.",
-      "html": "I built an Android prototype to see how my latest night’s sleep compared with my previous 28 days. My Fitbit sometimes recorded one night as two sessions, and the second could arrive after I’d already read the morning report. That meant the result could depend on when I opened the app.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "Suppose I wake at 7 a.m., fall asleep again at 7:40 and sleep for another hour. Keeping the first record alone loses an hour. Taking the time between bedtime and my final wake-up includes 40 minutes I spent awake."
     },
     {
-      "type": "HEADING_1",
-      "text": "Deciding what counts as a night",
-      "html": "Deciding what counts as a night",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I separated two decisions. First, do the records belong to the same night? Then, how much of that night was I actually asleep?"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "Suppose I wake at 7 a.m., fall asleep again at 7:40 and sleep for another hour. Keeping the first record alone loses an hour. Taking the time between bedtime and my final wake-up includes 40 minutes I spent awake.",
-      "html": "Suppose I wake at 7 a.m., fall asleep again at 7:40 and sleep for another hour. Keeping the first record alone loses an hour. Taking the time between bedtime and my final wake-up includes 40 minutes I spent awake.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "In the prototype, I group a secondary session with the first if it starts within 90 minutes and there’s no intervening workout or conflicting data. I add the two recorded durations and leave the gap out. The 90 minutes is a rule I chose for grouping records. It also sets a limit on which late sessions the prototype can recognise."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I separated two decisions. First, do the records belong to the same night? Then, how much of that night was I actually asleep?",
-      "html": "I separated two decisions. First, do the records belong to the same night? Then, how much of that night was I actually asleep?",
-      "bullet": false
+      "type": "heading",
+      "text": "A correction can change both sides of the comparison"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "In the prototype, I group a secondary session with the first if it starts within 90 minutes and there’s no intervening workout or conflicting data. I add the two recorded durations and leave the gap out. The 90 minutes is a rule I chose for grouping records. It also sets a limit on which late sessions the prototype can recognise.",
-      "html": "In the prototype, I group a secondary session with the first if it starts within 90 minutes and there’s no intervening workout or conflicting data. I add the two recorded durations and leave the gap out. The 90 minutes is a rule I chose for grouping records. It also sets a limit on which late sessions the prototype can recognise.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I use the 25th percentile of my earlier nights as a personal reference for a short night. If I joined split records for this morning alone, I’d be comparing it with a history that could still be missing sleep. I therefore apply the same rule across the previous 28 days."
     },
     {
-      "type": "HEADING_1",
-      "text": "A correction can change both sides of the comparison",
-      "html": "A correction can change both sides of the comparison",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I use the 25th percentile of my earlier nights as a personal reference for a short night. If I joined split records for this morning alone, I’d be comparing it with a history that could still be missing sleep. I therefore apply the same rule across the previous 28 days.",
-      "html": "I use the 25th percentile of my earlier nights as a personal reference for a short night. If I joined split records for this morning alone, I’d be comparing it with a history that could still be missing sleep. I therefore apply the same rule across the previous 28 days.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "A partial download could change that reference again. The app waits until it has the full history before replacing the saved report. The dashboard, notification and widget all read the same timestamped result, so I can tell which version I’m looking at as new data arrives.",
-      "html": "A partial download could change that reference again. The app waits until it has the full history before replacing the saved report. The dashboard, notification and widget all read the same timestamped result, so I can tell which version I’m looking at as new data arrives.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "A partial download could change that reference again. The app waits until it has the full history before replacing the saved report. The dashboard, notification and widget all read the same timestamped result, so I can tell which version I’m looking at as new data arrives."
     }
   ]
 }

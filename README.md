@@ -44,22 +44,18 @@ Connect the GitHub repository `samzhangubc/portfolio` to a new Cloudflare Pages 
 
 The repository includes `.nvmrc` and `.node-version` to select Node.js 22. The `packageManager` field pins pnpm 8.15.8. Cloudflare Pages will deploy production commits from `main` and can build previews for other branches.
 
-## Project structure
+## Editing the portfolio
 
-- `src/config.ts`: site title, description, and template feature flags.
-- `src/pages/index.astro`: portfolio landing page.
-- `src/pages/projects.astro`: selected project list.
-- `src/pages/cv.astro`: experience and résumé page.
-- `src/components`: shared navigation, layout, and project card components.
-- `public`: static files and images.
+Each case study lives in a single file named `src/data/projects-<slug>.json`. Its title, role, outcome, methods and description feed the detail page, search, link preview and listing. Use optional period and team size fields only when documented.
 
-The 16 project case studies live in src/data, with static image assets in public/project-images. Update project copy in these JSON files. The sidebar and mobile header share a portrait in `public/sam-zhang.webp`. Adjust its circular crop in `src/components/ProfilePhoto.astro`. Set PUBLIC_SITE_URL in Cloudflare Pages to the selected production URL (default: https://samzhang.pages.dev).
+- Add the slug to one group in `src/data/projects.json`. To feature it on the home page, add the slug and a short description to `src/data/home.json`.
+- Put original images in `src/assets/project-images/`. Pair each filename with its own alt text in a figure. Set the project cover to a figure or presentation preview filename. Astro generates responsive WebP images and JPEG previews.
+- Use plain text or inline runs for paragraphs, links and emphasis. Keep captions with figures and column labels with table rows. The schemas in `src/data/content.ts` validate these fields during the build.
+- Update experience and grouped skill items in `src/data/cv.json`. The shared portrait is in `public/sam-zhang.webp`.
+- Set `PUBLIC_SITE_URL` to the production origin if it changes. The default is https://samzhang.pages.dev.
 
-## Checks
-
-The GitHub Actions workflow installs the locked dependencies and builds the site on pushes and pull requests.
+Run `corepack pnpm check` and `corepack pnpm build` before publishing. GitHub Actions runs both checks on pushes to main and on pull requests.
 
 ## Credits
 
 Built from [Astrofy](https://github.com/manuelernestog/astrofy), an MIT-licensed Astro portfolio template.
-

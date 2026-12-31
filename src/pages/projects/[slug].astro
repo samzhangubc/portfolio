@@ -1,18 +1,55 @@
 ---
+import { Image, getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import DocContent from '../../components/DocContent.astro';
-import { projects } from '../../data/projects';
+import { asset, widthsFor } from '../../data/images';
+import { projects, type Project } from '../../data/projects';
+
 export function getStaticPaths() {
- return projects.map(project=>({params:{slug:project.slug},props:{project}}));
+  return projects.map(project => ({ params: { slug: project.slug }, props: { project } }));
 }
-const {project}=Astro.props;
-const title=project.blocks.find(b=>b.type==="TITLE").text;
+interface Props { project: Project }
+const { project } = Astro.props;
+const { cover, presentation } = project;
+const coverImage = cover && asset(cover.file);
+const preview = coverImage && await getImage({
+  src: coverImage, width: Math.min(1200, coverImage.width), format: 'jpg',
+});
+const slide = presentation && asset(presentation.preview.file);
 ---
-<BaseLayout title={title+" | Sam Zhang"} description={project.blocks[2].text} sideBarActiveItemID="projects">
-  <a href="/projects" class="inline-block mb-6 text-sm link">← All projects</a>
+<BaseLayout title={project.title + ' | Sam Zhang'} description={project.outcome} sideBarActiveItemID="projects"
+  image={preview?.src} imageAlt={cover?.alt} ogType="article">
+  <a href="/projects/" class="inline-block mb-6 text-sm link">← All projects</a>
   <article>
-    <DocContent blocks={project.blocks}/>
-    {project.slug==="northbyte-airlines" && <section class="my-6"><a href="/northbyte-presentation.pdf" class="btn btn-outline mb-4">View presentation (PDF)</a><object data="/northbyte-presentation.pdf#page=11" type="application/pdf" class="w-full h-[520px]"><a href="/northbyte-presentation.pdf">Open presentation PDF</a></object></section>}
+    <header class="portfolio-copy">
+      <p class="eyebrow"><strong>{project.context}{project.status && ' / ' + project.status.toUpperCase()}</strong></p>
+      <h1>{project.title}</h1>
+      <dl>
+        <div><dt>My role</dt><dd>{project.role}</dd></div>
+        {project.period && <div><dt>Period</dt><dd>{project.period}</dd></div>}
+        {project.teamSize && <div><dt>Team</dt><dd>{project.teamSize} people</dd></div>}
+        <div><dt>Tools and methods</dt><dd>{project.methods.join(', ')}</dd></div>
+        <div class="outcome"><dt>Outcome</dt><dd>{project.outcome}</dd></div>
+      </dl>
+    </header>
+    <DocContent blocks={project.blocks} />
+    {presentation && slide && (
+      <section class="my-6">
+        <h2 class="text-xl font-semibold mb-3">Presentation</h2>
+        <Image src={slide} alt={presentation.preview.alt}
+          widths={widthsFor(slide, [400, 640, 900])} sizes="(max-width: 900px) 95vw, 852px" loading="lazy" />
+        <a href={presentation.file + '#page=' + presentation.page} class="btn btn-outline mt-4">View presentation (PDF)</a>
+        <a href={presentation.file} download class="link ml-4">Download PDF</a>
+      </section>
+    )}
   </article>
-  <div class="flex gap-3 mt-10 flex-wrap"><a class="btn btn-outline" href="/projects">Browse more projects</a><a class="btn btn-primary" href="/contact">Get in touch</a></div>
+  <div class="flex gap-3 mt-10 flex-wrap">
+    <a class="btn btn-outline" href="/projects/">Browse more projects</a>
+    <a class="btn btn-primary" href="/contact/">Get in touch</a>
+  </div>
 </BaseLayout>
+<style>
+  dl { display: flex; flex-wrap: wrap; gap: .8rem 2rem; padding-block: 1rem; margin-bottom: 1.5rem; border-block: 1px solid var(--rule); font-size: .96rem; line-height: 1.5; }
+  dt { font-size: .85rem; color: var(--muted); font-weight: 650; }
+  .outcome { flex-basis: 100%; }
+</style>

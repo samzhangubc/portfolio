@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import DocContent from '../components/DocContent.astro';
+import { blocks } from '../data/content';
 import about from '../data/cv-about.json';
 ---
 <BaseLayout
@@ -9,7 +10,8 @@ import about from '../data/cv-about.json';
   sideBarActiveItemID="about"
 >
   <article>
-    <DocContent blocks={about.blocks} />
+    <header class="portfolio-copy"><h1>{about.title}</h1></header>
+    <DocContent blocks={blocks.parse(about.blocks)} />
   </article>
   <div class="mt-8 flex flex-wrap gap-3">
     <a class="btn btn-primary" href="/projects/">Browse projects</a>

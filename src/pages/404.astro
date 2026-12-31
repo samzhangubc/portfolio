@@ -1,12 +1,10 @@
 ---
-import BaseLayout from "../layouts/BaseLayout.astro";
+import BaseLayout from '../layouts/BaseLayout.astro';
 ---
-
-<BaseLayout title = "404: Not Found" includeSidebar={false}>
+<BaseLayout title="Page not found | Sam Zhang" description="The requested page could not be found. Browse Sam Zhang’s engineering portfolio.">
   <div class="text-center">
-    <h1 class="text-9xl font-bold mb-4">🏝</h1>
-    <h1 class="text-9xl font-bold mb-2">404</h1>
-    <h3 class="text-2xl">The page you're looking for couldn't be found.</h3>
-    <a class="btn btn-accent mt-9" href="/">Home</a>
+    <h1 class="text-5xl font-bold mb-4">404 · Page not found</h1>
+    <p class="text-xl">The page you’re looking for couldn’t be found.</p>
+    <a class="btn btn-primary mt-9" href="/">Back home</a>
   </div>
 </BaseLayout>

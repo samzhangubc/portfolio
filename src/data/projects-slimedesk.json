@@ -1,65 +1,47 @@
 {
-  "name": "SlimeDesk",
+  "title": "SlimeDesk · Keeping a desktop companion responsive",
+  "context": "SLIMEDESK",
+  "role": "Interaction design",
+  "outcome": "I specified how a desktop companion could combine rapid keystrokes into one animation while counting every press.",
+  "methods": [
+    "Interaction design",
+    "event handling"
+  ],
+  "cardTitle": "SlimeDesk · Designing for bursts of input",
+  "description": "I specified how a desktop character could respond to rapid typing without falling behind. The counter preserves every press while the animation combines a burst into a single larger reaction.",
+  "status": "Specification",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "SLIMEDESK   /   WINDOWS   /   DESIGN SPECIFICATION",
-      "html": "<strong>SLIMEDESK   /   WINDOWS   /   DESIGN SPECIFICATION\n</strong>",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I wrote a design specification for a small character that sits over my Windows desktop and reacts when I type or click. I wanted it to feel as though it was keeping up with me, even when I was typing faster than it could finish an animation."
     },
     {
-      "type": "TITLE",
-      "text": "SlimeDesk · Keeping a desktop companion responsive",
-      "html": "SlimeDesk · Keeping a desktop companion responsive",
-      "bullet": false
+      "type": "heading",
+      "text": "What should happen when I type quickly?"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I wrote a design specification for a small character that sits over my Windows desktop and reacts when I type or click. I wanted it to feel as though it was keeping up with me, even when I was typing faster than it could finish an animation.",
-      "html": "I wrote a design specification for a small character that sits over my Windows desktop and reacts when I type or click. I wanted it to feel as though it was keeping up with me, even when I was typing faster than it could finish an animation.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "The character reacts to a keystroke with a tap from a little hammer. Playing every tap in full would leave a queue of animations running after I’d stopped typing. Dropping inputs to let the animation catch up would make the keystroke counter unreliable."
     },
     {
-      "type": "HEADING_1",
-      "text": "What should happen when I type quickly?",
-      "html": "What should happen when I type quickly?",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I gave those two functions different rules. Every physical press counts once, including a mouse click. Holding a key down counts once too, even if Windows keeps repeating the letter."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The character reacts to a keystroke with a tap from a little hammer. Playing every tap in full would leave a queue of animations running after I’d stopped typing. Dropping inputs to let the animation catch up would make the keystroke counter unreliable.",
-      "html": "The character reacts to a keystroke with a tap from a little hammer. Playing every tap in full would leave a queue of animations running after I’d stopped typing. Dropping inputs to let the animation catch up would make the keystroke counter unreliable.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "For the animation, the first two presses each get an immediate tap. From the third onwards, the hammer grows as long as the gaps between presses stay within 100 milliseconds. When I pause, it comes down once. Ten rapid presses would give me a count of ten and three visible strikes, with the size of the last one reflecting the burst."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I gave those two functions different rules. Every physical press counts once, including a mouse click. Holding a key down counts once too, even if Windows keeps repeating the letter.",
-      "html": "I gave those two functions different rules. Every physical press counts once, including a mouse click. Holding a key down counts once too, even if Windows keeps repeating the letter.",
-      "bullet": false
+      "type": "heading",
+      "text": "When the character should get out of the way"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "For the animation, the first two presses each get an immediate tap. From the third onwards, the hammer grows as long as the gaps between presses stay within 100 milliseconds. When I pause, it comes down once. Ten rapid presses would give me a count of ten and three visible strikes, with the size of the last one reflecting the burst.",
-      "html": "For the animation, the first two presses each get an immediate tap. From the third onwards, the hammer grows as long as the gaps between presses stay within 100 milliseconds. When I pause, it comes down once. Ten rapid presses would give me a count of ten and three visible strikes, with the size of the last one reflecting the burst.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I applied the same distinction to hiding the character. Counting continues, but hiding it clears the pending animation. When it comes back, it responds to what I’m doing now."
     },
     {
-      "type": "HEADING_1",
-      "text": "When the character should get out of the way",
-      "html": "When the character should get out of the way",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I applied the same distinction to hiding the character. Counting continues, but hiding it clears the pending animation. When it comes back, it responds to what I’m doing now.",
-      "html": "I applied the same distinction to hiding the character. Counting continues, but hiding it clears the pending animation. When it comes back, it responds to what I’m doing now.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "The first prototype I’d build would test whether I can work underneath the character without accidentally moving it. Ordinary clicks should pass through to the application below. Holding Ctrl should let me grab the character instead. I’d try both behaviours on two monitors with different display scales before adding optional webcam gestures.",
-      "html": "The first prototype I’d build would test whether I can work underneath the character without accidentally moving it. Ordinary clicks should pass through to the application below. Holding Ctrl should let me grab the character instead. I’d try both behaviours on two monitors with different display scales before adding optional webcam gestures.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "The first prototype I’d build would test whether I can work underneath the character without accidentally moving it. Ordinary clicks should pass through to the application below. Holding Ctrl should let me grab the character instead. I’d try both behaviours on two monitors with different display scales before adding optional webcam gestures."
     }
   ]
 }

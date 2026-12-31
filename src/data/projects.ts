@@ -1,23 +1,46 @@
+import { z } from 'astro/zod';
 import listing from './projects.json';
-import home from './home.json';
-const files = import.meta.glob('./projects-*.json', { eager: true, import: 'default' });
-export const projects = Object.entries(files).map(([file, doc]) => {
-  const slug = file.replace('./projects-', '').replace('.json', '');
-  return { slug, url: '/projects/' + slug, ...doc };
-});
-const coverIndex = {'a380-wheel-and-die': 1, 'sailbot-encoder-coupling': 0, 'robotic-arm-analysis': 2, 'weather-clock': 1};
-export const groups = [];
-for (let i=0; i<listing.blocks.length; i++) {
-  const b=listing.blocks[i];
-  if (b.type==='HEADING_1') groups.push({title:b.text, cards:[]});
-  if (b.type==='HEADING_2') {
-    const project=projects.find(p=>p.url===b.href);
-    const images=project?.blocks.flatMap(b=>b.images || []) || [];
-    groups.at(-1).cards.push({ title:b.text, url:b.href, desc:listing.blocks[i+1].text, tags:listing.blocks[i+2].text, img:project?.slug==="northbyte-airlines"?"/project-images/northbyte-slide-11.png":images[coverIndex[project?.slug] ?? 0] });
-  }
-}
-export const featured = home.blocks.filter(b=>b.type==='HEADING_2' && b.href).map(b=>{
-  const card=groups.flatMap(g=>g.cards).find(c=>c.url===b.href);
-  return {...card, desc:home.blocks[home.blocks.indexOf(b)+1].text};
-});
+import homeData from './home.json';
+import { projectSchema, richText, text } from './content';
 
+const slugSchema = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+const files = import.meta.glob('./projects-*.json', { eager: true, import: 'default' });
+
+export const projects = Object.entries(files).map(([file, data]) => {
+  const slug = slugSchema.parse(file.replace(/^\.\/projects-|\.json$/g, ''));
+  const result = projectSchema.safeParse(data);
+  if (!result.success) throw new Error(file + ': ' + result.error.message);
+  const project = result.data;
+  const images = project.blocks.flatMap(b => b.type === 'figure' ? b.images : []);
+  if (project.presentation) images.push(project.presentation.preview);
+  const cover = images.find(image => image.file === project.cover);
+  if (project.cover && !cover) throw new Error(file + ': cover must reference a project image');
+  return { ...project, slug, url: '/projects/' + slug + '/', cover };
+});
+export type Project = typeof projects[number];
+
+const bySlug = new Map(projects.map(project => [project.slug, project]));
+function lookup(slug: string) {
+  const project = bySlug.get(slug);
+  if (!project) throw new Error('Unknown project: ' + slug);
+  return project;
+}
+
+const sections = z.array(z.object({
+  title: text, projects: z.array(slugSchema).min(1),
+})).parse(listing);
+export const groups = sections.map(section => ({
+  title: section.title, cards: section.projects.map(lookup),
+}));
+const listed = sections.flatMap(section => section.projects);
+if (listed.length !== projects.length || new Set(listed).size !== projects.length) {
+  throw new Error('List each project exactly once in projects.json');
+}
+
+export const home = z.object({
+  location: text, title: text, degree: text, intro: z.array(richText),
+  featured: z.array(z.object({ slug: slugSchema, description: text })),
+}).parse(homeData);
+export const featured = home.featured.map(item => ({
+  ...lookup(item.slug), description: item.description,
+}));

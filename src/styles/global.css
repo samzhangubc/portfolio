@@ -1,3 +1,9 @@
+:root {
+  --ink: oklch(var(--bc));
+  --paper: oklch(var(--b1));
+  --muted: color-mix(in oklab, var(--ink) 70%, var(--paper));
+  --rule: color-mix(in oklab, var(--ink) 16%, var(--paper));
+}
 body {
   font-family: "Segoe UI", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -8,7 +14,7 @@ main:focus { outline: none; }
 .menu a[aria-current=page] { font-weight: 650; }
 .menu a, main .btn { border-radius: .35rem; }
 main .btn { font-weight: 600; font-size: .95rem; }
-.skip-link { position: fixed; z-index: 60; top: .5rem; left: .5rem; padding: .75rem; background: white; transform: translateY(-150%); }
+.skip-link { position: fixed; z-index: 60; top: .5rem; left: .5rem; padding: .75rem; background: var(--paper); transform: translateY(-150%); }
 .skip-link:focus { transform: none; }
 :where(a, button, summary, [tabindex]):focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 :where(h1,h2,h3,summary,a) { scroll-margin-top: 5rem; }
@@ -19,45 +25,39 @@ h1,h2,h3 { text-wrap: balance; letter-spacing: -.022em; }
 .portfolio-copy h3 { font-size: 1.16rem; font-weight: 650; margin: 1rem 0 .45rem; }
 .portfolio-copy p { max-width: 71ch; margin: .9rem 0; text-wrap: pretty; }
 article .portfolio-copy, .introduction { font-size: 1.075rem; }
-article .portfolio-copy > h1 + p { font-size: 1.18rem; line-height: 1.58;  max-width: 65ch; }
-.portfolio-copy a, main .link { color: inherit; text-decoration: underline; text-underline-offset: .18em; }
+article > div.portfolio-copy > p:first-child { font-size: 1.18rem; line-height: 1.58;  max-width: 65ch; }
+.portfolio-copy a:not(.btn), main .link { color: inherit; text-decoration: underline; text-underline-offset: .18em; }
 .portfolio-copy a:hover { text-decoration-thickness: 2px; }
-.portfolio-copy .eyebrow, .methods { font-size: .86rem; color: rgb(0 0 0 / 74%); font-weight: 500; }
+.portfolio-copy .eyebrow, .methods { font-size: .86rem; color: var(--muted); font-weight: 500; }
 .portfolio-copy .eyebrow { font-size: .79rem; letter-spacing: .045em; }
 .introduction h1 { font-size: clamp(2.65rem,6vw,4rem); margin-bottom: .4rem; }
 .portfolio-copy .degree { color: inherit; font-weight: 600; font-size: 1.16rem; margin: 0 0 1.5rem; line-height: 1.4; }
-.portfolio-copy .figure-caption { color: rgb(0 0 0 / 74%); font-size: .94rem; line-height: 1.5; margin: .6rem 0 1.65rem; max-width: 82ch; }
-.portfolio-copy .bullet { display: list-item; list-style: disc; margin-left: 1.2rem; }
+.portfolio-copy .figure-caption { color: var(--muted); font-size: .94rem; line-height: 1.5; margin: .6rem 0 1.65rem; max-width: 82ch; }
 .figure-grid { display: grid; gap: .85rem; margin: 1.5rem 0 .5rem; }
 .figure-grid.multiple { grid-template-columns: repeat(auto-fit,minmax(min(100%,14rem),1fr)); }
-.figure-grid a { display: grid; align-items: center; background: white; border: 1px solid #ddd; border-radius: .35rem; overflow: hidden; }
+.figure-grid a { display: grid; align-items: center; background: var(--paper); border: 1px solid var(--rule); border-radius: .35rem; overflow: hidden; }
 .figure-grid img { width: 100%; max-height: 510px; object-fit: contain; }
-.figure-grid:has(img[src$=".webp"]) { max-width: 35rem; }
-.figure-grid img[src$=".webp"] { max-height: none; }
-.calculation { border-block: 1px solid #ddd; padding: 1rem 0; margin: 1.5rem 0; }
+figure.compact { max-width: 35rem; }
+figure.compact img { max-height: none; }
+.calculation { border-block: 1px solid var(--rule); padding: 1rem 0; margin: 1.5rem 0; }
 .calculation summary { cursor: pointer; color: inherit; font-weight: 650; }
 .table-scroll { overflow-x: auto; max-width: 100%; }
 .table-scroll table { border-collapse: collapse; width: 100%; margin-top: 1rem; font-size: .92rem; line-height: 1.45; font-variant-numeric: tabular-nums; }
 .table-scroll th { background: oklch(var(--b2)); }
-.table-scroll td,.table-scroll th { border-bottom: 1px solid #ddd; text-align: left; vertical-align: top; padding: .65rem; }
+.table-scroll td,.table-scroll th { border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; padding: .65rem; }
 .table-scroll td:last-child { font-weight: 600; }
-.project-card { display: flex; align-items: center; gap: 1.6rem; border-top: 1px solid #ddd; padding: 1.35rem 0; }
+.project-card { display: flex; align-items: center; gap: 1.6rem; border-top: 1px solid var(--rule); padding: 1.35rem 0; }
 .project-card h3 { font-size: 1.35rem; line-height: 1.28; }
 .project-card:hover h3 { text-decoration: underline; text-underline-offset: .18em; }
 .project-card p { max-width: 68ch; }
 .project-thumbnail { width: 29%; aspect-ratio: 1.47; height: auto; object-fit: contain; flex: none; border-radius: .3rem; }
-.project-thumbnail[src$=".webp"], .project-thumbnail[src$=".jpg"] { object-fit: cover; }
-.time-line-container>div:last-child .education__line { display: none; }
-.experience__data { min-width: 0; }
-.experience__data h3 { font-size: 1.2rem; }
-.experience__data > span { color: rgb(0 0 0 / 74%); font-weight: 500; }
+.project-thumbnail.photo { object-fit: cover; }
 @media(max-width: 640px) {
   main { padding-inline: 1.2rem !important; }
   article .portfolio-copy, .introduction { font-size: 1rem; }
-  article .portfolio-copy > h1 + p { font-size: 1.08rem; }
+  article > div.portfolio-copy > p:first-child { font-size: 1.08rem; }
   .project-card { display: block; padding: 1.2rem 0; }
   .project-thumbnail { width: 100%; max-height: 13rem; margin-bottom: 1rem; }
   .figure-grid.multiple { grid-template-columns: 1fr; }
   .table-scroll table { min-width: 30rem; }
-  .experience__data { padding-right: 0; }
 }

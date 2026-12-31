@@ -1,71 +1,51 @@
 {
-  "name": "Peer mentorship",
+  "title": "Making it easier to ask an older student for advice",
+  "context": "UBC MANUFACTURING ENGINEERING",
+  "role": "VP Academic",
+  "outcome": "I proposed a peer mentorship program with handbooks, private rematching and a handover plan for future student councils.",
+  "methods": [
+    "Program design",
+    "leadership"
+  ],
+  "cardTitle": "Peer mentorship for manufacturing students",
+  "description": "I proposed a way for second-year students to build a relationship with an older student before they need advice. The handbooks and operating plan cover boundaries, private rematching and the handover to future Councils.",
+  "status": "Proposal",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "UBC MANUFACTURING ENGINEERING   /   VP ACADEMIC   /   PROPOSAL",
-      "html": "<strong>UBC MANUFACTURING ENGINEERING   /   VP ACADEMIC   /   PROPOSAL\n</strong>",
-      "bullet": false
+      "type": "paragraph",
+      "content": "When UBC engineering students enter second year, many of the friends they made in first year head off to other programs. Just as questions become more specific to their degree, students can find themselves with fewer people to ask. As VP Academic of UBC’s Manufacturing Engineering Undergraduate Society, I proposed pairing interested second-year students with fourth-year mentors."
     },
     {
-      "type": "TITLE",
-      "text": "Making it easier to ask an older student for advice",
-      "html": "Making it easier to ask an older student for advice",
-      "bullet": false
+      "type": "heading",
+      "text": "Why make the introduction before it’s needed?"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "When UBC engineering students enter second year, many of the friends they made in first year head off to other programs. Just as questions become more specific to their degree, students can find themselves with fewer people to ask. As VP Academic of UBC’s Manufacturing Engineering Undergraduate Society, I proposed pairing interested second-year students with fourth-year mentors.",
-      "html": "When UBC engineering students enter second year, many of the friends they made in first year head off to other programs. Just as questions become more specific to their degree, students can find themselves with fewer people to ask. As VP Academic of UBC’s Manufacturing Engineering Undergraduate Society, I proposed pairing interested second-year students with fourth-year mentors.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "It’s fairly easy to find someone to ask a question at an orientation event. The harder part is knowing whom to message months later, when you’re preparing for your first co-op interview or trying to fit an elective around a demanding term."
     },
     {
-      "type": "HEADING_1",
-      "text": "Why make the introduction before it’s needed?",
-      "html": "Why make the introduction before it’s needed?",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I proposed an initial in-person meeting so that both students would know who was on the other end of a message. After that, mentees could reach out when they had something to discuss. That gives them a continuing point of contact without asking either person to keep a standing appointment all year."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "It’s fairly easy to find someone to ask a question at an orientation event. The harder part is knowing whom to message months later, when you’re preparing for your first co-op interview or trying to fit an elective around a demanding term.",
-      "html": "It’s fairly easy to find someone to ask a question at an orientation event. The harder part is knowing whom to message months later, when you’re preparing for your first co-op interview or trying to fit an elective around a demanding term.",
-      "bullet": false
+      "type": "heading",
+      "text": "Where a mentor’s advice should end"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I proposed an initial in-person meeting so that both students would know who was on the other end of a message. After that, mentees could reach out when they had something to discuss. That gives them a continuing point of contact without asking either person to keep a standing appointment all year.",
-      "html": "I proposed an initial in-person meeting so that both students would know who was on the other end of a message. After that, mentees could reach out when they had something to discuss. That gives them a continuing point of contact without asking either person to keep a standing appointment all year.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "A fourth-year student can explain how they fitted co-op around their courses. An academic adviser can confirm whether that same plan meets someone else’s degree requirements. I wrote the participant handbooks to make that distinction clear and set out what each person could expect around confidentiality, consent and academic integrity."
     },
     {
-      "type": "HEADING_1",
-      "text": "Where a mentor’s advice should end",
-      "html": "Where a mentor’s advice should end",
-      "bullet": false
+      "type": "heading",
+      "text": "Making the program manageable for the next Council"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "A fourth-year student can explain how they fitted co-op around their courses. An academic adviser can confirm whether that same plan meets someone else’s degree requirements. I wrote the participant handbooks to make that distinction clear and set out what each person could expect around confidentiality, consent and academic integrity.",
-      "html": "A fourth-year student can explain how they fitted co-op around their courses. An academic adviser can confirm whether that same plan meets someone else’s degree requirements. I wrote the participant handbooks to make that distinction clear and set out what each person could expect around confidentiality, consent and academic integrity.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "Matching two people by interest is only the first step. If the match doesn’t work out, asking a student to negotiate a change directly with their mentor could discourage them from saying anything. I included a private way to request a different mentor in the operations plan, alongside screening and matching procedures."
     },
     {
-      "type": "HEADING_1",
-      "text": "Making the program manageable for the next Council",
-      "html": "Making the program manageable for the next Council",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Matching two people by interest is only the first step. If the match doesn’t work out, asking a student to negotiate a change directly with their mentor could discourage them from saying anything. I included a private way to request a different mentor in the operations plan, alongside screening and matching procedures.",
-      "html": "Matching two people by interest is only the first step. If the match doesn’t work out, asking a student to negotiate a change directly with their mentor could discourage them from saying anything. I included a private way to request a different mentor in the operations plan, alongside screening and matching procedures.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "The program is still a proposal. I’ve been refining it with UBC mentorship teams and asked faculty for help with outreach, alumni connections and mentor training. I also outlined how Council could recruit through its own channels and former members so that a future team has more than one way to get started.",
-      "html": "The program is still a proposal. I’ve been refining it with UBC mentorship teams and asked faculty for help with outreach, alumni connections and mentor training. I also outlined how Council could recruit through its own channels and former members so that a future team has more than one way to get started.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "The program is still a proposal. I’ve been refining it with UBC mentorship teams and asked faculty for help with outreach, alumni connections and mentor training. I also outlined how Council could recruit through its own channels and former members so that a future team has more than one way to get started."
     }
   ]
 }

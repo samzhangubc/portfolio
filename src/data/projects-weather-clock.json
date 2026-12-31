@@ -1,100 +1,88 @@
 {
-  "name": "Weather clock",
+  "title": "A window for my basement",
+  "context": "WEATHER CLOCK",
+  "role": "Linux desktop development",
+  "outcome": "I turned a spare laptop into a weather display that changes with the time of day and local conditions.",
+  "methods": [
+    "Linux",
+    "interface design"
+  ],
+  "description": "I turned an old Linux laptop into a weather clock. The scene gives me a sense of daylight and weather from across the room, with precise readings for when I’m heading out.",
+  "cover": "weather-clock-3.png",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "WEATHER CLOCK   /   LINUX",
-      "html": "<strong>WEATHER CLOCK   /   LINUX\n</strong>",
-      "bullet": false
+      "type": "paragraph",
+      "content": "From my basement desk in Vancouver, I can easily lose track of whether it’s bright outside, raining or already getting dark. I had an old laptop sitting around, so I turned it into a weather clock that I could read from across the room."
     },
     {
-      "type": "TITLE",
-      "text": "A window for my basement",
-      "html": "A window for my basement",
-      "bullet": false
+      "type": "heading",
+      "text": "What I wanted to see at a glance"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "From my basement desk in Vancouver, I can easily lose track of whether it’s bright outside, raining or already getting dark. I had an old laptop sitting around, so I turned it into a weather clock that I could read from across the room.",
-      "html": "From my basement desk in Vancouver, I can easily lose track of whether it’s bright outside, raining or already getting dark. I had an old laptop sitting around, so I turned it into a weather clock that I could read from across the room.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "On most days I just want a sense of what it’s like outside. When I’m about to leave, I want the temperature and an idea of how much daylight I have left. Those two uses led me to give the picture and the numbers different jobs."
     },
     {
-      "type": "HEADING_1",
-      "text": "What I wanted to see at a glance",
-      "html": "What I wanted to see at a glance",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I kept the room, desk and sleeping cat in the same place. The light and weather outside the window change with local conditions and the time of day. The clock is the largest piece of text, with the temperature, conditions and next sunrise or sunset in fixed positions."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "On most days I just want a sense of what it’s like outside. When I’m about to leave, I want the temperature and an idea of how much daylight I have left. Those two uses led me to give the picture and the numbers different jobs.",
-      "html": "On most days I just want a sense of what it’s like outside. When I’m about to leave, I want the temperature and an idea of how much daylight I have left. Those two uses led me to give the picture and the numbers different jobs.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I kept the room, desk and sleeping cat in the same place. The light and weather outside the window change with local conditions and the time of day. The clock is the largest piece of text, with the temperature, conditions and next sunrise or sunset in fixed positions.",
-      "html": "I kept the room, desk and sleeping cat in the same place. The light and weather outside the window change with local conditions and the time of day. The clock is the largest piece of text, with the temperature, conditions and next sunrise or sunset in fixed positions.",
-      "bullet": false
-    },
-    {
-      "type": "images",
+      "type": "figure",
       "images": [
-        "/project-images/weather-clock-2.png",
-        "/project-images/weather-clock-3.png"
+        {
+          "file": "weather-clock-2.png",
+          "alt": "Clear afternoon in Vancouver with the time and temperature overlaid."
+        },
+        {
+          "file": "weather-clock-3.png",
+          "alt": "The same afternoon with cloud cover and muted light."
+        }
       ],
-      "alts": [
-        "Clear afternoon in Vancouver with the time and temperature overlaid.",
-        "The same afternoon with cloud cover and muted light."
-      ]
+      "caption": "The same time and temperature under clear and cloudy skies. The view changes while the numbers stay in place."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The same time and temperature under clear and cloudy skies. The view changes while the numbers stay in place.",
-      "html": "<em>The same time and temperature under clear and cloudy skies. The view changes while the numbers stay in place.</em>",
-      "bullet": false
-    },
-    {
-      "type": "images",
+      "type": "figure",
       "images": [
-        "/project-images/weather-clock-4.png",
-        "/project-images/weather-clock-1.png"
+        {
+          "file": "weather-clock-4.png",
+          "alt": "Morning light over Vancouver in the weather clock."
+        },
+        {
+          "file": "weather-clock-1.png",
+          "alt": "Night view showing rain and the next sunrise."
+        }
       ],
-      "alts": [
-        "Morning light over Vancouver in the weather clock.",
-        "Night view showing rain and the next sunrise."
+      "caption": "In the morning the display shows when the sun will set. At night it shows the next sunrise."
+    },
+    {
+      "type": "heading",
+      "text": "A clock that starts with the laptop"
+    },
+    {
+      "type": "paragraph",
+      "content": "I wanted to be able to turn it on and leave it alone. A Linux service starts at boot and draws directly to the built-in screen, so there’s no desktop or browser to set up each time."
+    },
+    {
+      "type": "paragraph",
+      "content": "The clock uses Open-Meteo for weather and solar times. If the connection drops, the clock keeps running and the last weather reading stays on screen while the app retries every two minutes. That keeps the display useful, although the weather can be out of date until the connection returns."
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "I adapted the AI-generated painting from ",
+          "em": true
+        },
+        {
+          "text": "Side B",
+          "em": true,
+          "href": "https://github.com/frodo4fingers/wallscreen/blob/116e7c5e789f35906502826c1a1e05bf889d95d8/package/contents/ui/styles/sideb/room.jpg"
+        },
+        {
+          "text": " by frodo4fingers in wallscreen (MIT licence).",
+          "em": true
+        }
       ]
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "In the morning the display shows when the sun will set. At night it shows the next sunrise.",
-      "html": "<em>In the morning the display shows when the sun will set. At night it shows the next sunrise.</em>",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_1",
-      "text": "A clock that starts with the laptop",
-      "html": "A clock that starts with the laptop",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I wanted to be able to turn it on and leave it alone. A Linux service starts at boot and draws directly to the built-in screen, so there’s no desktop or browser to set up each time.",
-      "html": "I wanted to be able to turn it on and leave it alone. A Linux service starts at boot and draws directly to the built-in screen, so there’s no desktop or browser to set up each time.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "The clock uses Open-Meteo for weather and solar times. If the connection drops, the clock keeps running and the last weather reading stays on screen while the app retries every two minutes. That keeps the display useful, although the weather can be out of date until the connection returns.",
-      "html": "The clock uses Open-Meteo for weather and solar times. If the connection drops, the clock keeps running and the last weather reading stays on screen while the app retries every two minutes. That keeps the display useful, although the weather can be out of date until the connection returns.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I adapted the AI-generated painting from Side B by frodo4fingers in wallscreen (MIT licence).",
-      "html": "<em>I adapted the AI-generated painting from </em><em><a href=\"https://github.com/frodo4fingers/wallscreen/blob/116e7c5e789f35906502826c1a1e05bf889d95d8/package/contents/ui/styles/sideb/room.jpg\">Side B</a></em><em> by frodo4fingers in wallscreen (MIT licence).\n</em>",
-      "href": "https://github.com/frodo4fingers/wallscreen/blob/116e7c5e789f35906502826c1a1e05bf889d95d8/package/contents/ui/styles/sideb/room.jpg",
-      "bullet": false
     }
   ]
 }

@@ -1,0 +1,14 @@
+---
+import type { RichText } from '../data/content';
+interface Props { content: RichText }
+const { content } = Astro.props;
+const parts = typeof content === 'string' ? [content] : content;
+---
+{parts.map(part => {
+  if (typeof part === 'string') return part;
+  const label = part.href ? <a href={part.href}>{part.text}</a> : part.text;
+  if (part.strong) return <strong>{label}</strong>;
+  if (part.em) return <em>{label}</em>;
+  if (part.code) return <code>{label}</code>;
+  return label;
+})}

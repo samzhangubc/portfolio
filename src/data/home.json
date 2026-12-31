@@ -1,149 +1,48 @@
 {
-  "name": "Home",
+  "location": "VANCOUVER, BC",
+  "title": "Sam Zhang",
+  "degree": "Manufacturing Engineering student at the University of British Columbia",
   "intro": [
-    {
-      "type": "NORMAL_TEXT",
-      "text": "VANCOUVER, BC",
-      "html": "<strong>VANCOUVER, BC\n</strong>",
-      "bullet": false
-    },
-    {
-      "type": "TITLE",
-      "text": "Sam Zhang",
-      "html": "Sam Zhang",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Manufacturing Engineering student at the University of British Columbia",
-      "html": "Manufacturing Engineering student at the University of British Columbia",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Kia Ora, I’m Sam. I’m originally from China and spent most of my life in New Zealand before moving to Vancouver to study engineering at UBC.",
-      "html": "Kia Ora, I’m Sam. I’m originally from China and spent most of my life in New Zealand before moving to Vancouver to study engineering at UBC.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I chose engineering because I wanted to make everyday life a little easier. I’ve always been fascinated by how many things we take for granted today were once luxuries. Take the washing machine, for instance. Getting the first one to work was quite an engineering feat, but so was figuring out how to make one an ordinary family could afford. That second problem is what drew me to manufacturing.",
-      "html": "I chose engineering because I wanted to make everyday life a little easier. I’ve always been fascinated by how many things we take for granted today were once luxuries. Take the washing machine, for instance. Getting the first one to work was quite an engineering feat, but so was figuring out how to make one an ordinary family could afford. That second problem is <a href=\"/about/\">what drew me to manufacturing</a>.",
-      "bullet": false,
-      "href": "/about/"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "During my co-op at Ember Prototypes, I saw how much the cost of making something depends on getting it right the first time. The same fault showed up in roughly three out of every ten units we built. I tracked down the cause and introduced quality checks that stopped it from recurring. With less time spent on rework, we could build more units in the same shift.",
-      "html": "During my <a href=\"/cv/\">co-op at Ember Prototypes</a>, I saw how much the cost of making something depends on getting it right the first time. The same fault showed up in roughly three out of every ten units we built. I tracked down the cause and introduced quality checks that stopped it from recurring. With less time spent on rework, we could build more units in the same shift.",
-      "bullet": false,
-      "href": "/cv/"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I’m looking for a 4-8 month co-op in manufacturing, mechanical design or industrial automation starting in May 2027. I’m based in Vancouver and open to relocating.",
-      "html": "I’m looking for a 4-8 month co-op in manufacturing, mechanical design or industrial automation starting in May 2027. I’m based in Vancouver and open to relocating.",
-      "bullet": false
-    }
+    "Kia Ora, I’m Sam. I’m originally from China and spent most of my life in New Zealand before moving to Vancouver to study engineering at UBC.",
+    [
+      "I’m interested in ",
+      {
+        "text": "what makes a good design affordable to produce",
+        "href": "/about/"
+      },
+      ". During my ",
+      {
+        "text": "co-op at Ember Prototypes",
+        "href": "/cv/"
+      },
+      ", I traced a fault that affected roughly three in ten units. The checks I introduced stopped it from recurring, so we spent less time on rework and built more units each shift."
+    ],
+    "I’m looking for a 4-8 month co-op in manufacturing, mechanical design or industrial automation starting in May 2027. I’m based in Vancouver and open to relocating."
   ],
-  "blocks": [
+  "featured": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "View my résumé     Get in touch",
-      "html": "<strong><a href=\"/cv\">View my résumé</a></strong><strong>     </strong><strong><a href=\"/contact\">Get in touch</a></strong><strong>\n</strong>",
-      "href": "/contact",
-      "bullet": false
+      "slug": "batch-quality-control",
+      "description": "I used mechanical tooling to set a dimension our 3D printer couldn’t reliably hold. Across a batch, we saved more time on rework than we spent on the extra step."
     },
     {
-      "type": "HEADING_1",
-      "text": "Selected engineering projects",
-      "html": "Selected engineering projects",
-      "bullet": false
+      "slug": "custom-plate-validator",
+      "description": "I built a tool that lets operators spot details likely to peel or wash away while they can still change the artwork. It checks the design at the size the customer ordered."
     },
     {
-      "type": "HEADING_2",
-      "text": "How an extra step increased batch output",
-      "html": "<a href=\"/projects/batch-quality-control\">How an extra step increased batch output</a>",
-      "bullet": false,
-      "href": "/projects/batch-quality-control"
+      "slug": "sailbot-encoder-coupling",
+      "description": "I moved the pin to the encoder so the crew could connect the sail as they lowered it, without drilling through the new carbon fibre mast."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I used mechanical tooling to set a dimension our 3D printer couldn’t reliably hold. Across a batch, we saved more time on rework than we spent on the extra step.",
-      "html": "I used mechanical tooling to set a dimension our 3D printer couldn’t reliably hold. Across a batch, we saved more time on rework than we spent on the extra step.",
-      "bullet": false
+      "slug": "a380-wheel-and-die",
+      "description": "The wheels cooled in under six seconds, but the full casting took over 26. I used that difference to estimate production costs and found that machining would set the pace of the line."
     },
     {
-      "type": "HEADING_2",
-      "text": "Checking artwork for custom PEI build plates",
-      "html": "<a href=\"/projects/custom-plate-validator\">Checking artwork for custom PEI build plates</a>",
-      "bullet": false,
-      "href": "/projects/custom-plate-validator"
+      "slug": "pneumatic-control",
+      "description": "Our fixed pulses met the tolerance. I tried varying their length to approach the target faster and found where the commands became too short to move the piston."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I built a tool that lets operators spot details likely to peel or wash away while they can still change the artwork. It checks the design at the size the customer ordered.",
-      "html": "I built a tool that lets operators spot details likely to peel or wash away while they can still change the artwork. It checks the design at the size the customer ordered.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Halving wing-sail installation time",
-      "html": "<a href=\"/projects/sailbot-encoder-coupling\">Halving wing-sail installation time</a>",
-      "bullet": false,
-      "href": "/projects/sailbot-encoder-coupling"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I moved the pin to the encoder so the crew could connect the sail as they lowered it, without drilling through the new carbon fibre mast.",
-      "html": "I moved the pin to the encoder so the crew could connect the sail as they lowered it, without drilling through the new carbon fibre mast.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Choosing a casting process for 80,000 wheels a year",
-      "html": "<a href=\"/projects/a380-wheel-and-die\">Choosing a casting process for 80,000 wheels a year</a>",
-      "bullet": false,
-      "href": "/projects/a380-wheel-and-die"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "The wheels cooled in under six seconds, but the full casting took over 26. I used that difference to estimate production costs and found that machining would set the pace of the line.",
-      "html": "The wheels cooled in under six seconds, but the full casting took over 26. I used that difference to estimate production costs and found that machining would set the pace of the line.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Positioning a pneumatic cylinder within ±5 mm",
-      "html": "<a href=\"/projects/pneumatic-control\">Positioning a pneumatic cylinder within ±5 mm</a>",
-      "bullet": false,
-      "href": "/projects/pneumatic-control"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Our fixed pulses met the tolerance. I tried varying their length to approach the target faster and found where the commands became too short to move the piston.",
-      "html": "Our fixed pulses met the tolerance. I tried varying their length to approach the target faster and found where the commands became too short to move the piston.",
-      "bullet": false
-    },
-    {
-      "type": "HEADING_2",
-      "text": "Programming robot motion in RoboDK",
-      "html": "<a href=\"/projects/robotic-arm-analysis\">Programming robot motion in RoboDK</a>",
-      "bullet": false,
-      "href": "/projects/robotic-arm-analysis"
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "I programmed a spray gun to follow a curved panel and compared a robot arm’s code with trial footage to diagnose two different reasons the gripper missed its pickup.",
-      "html": "I programmed a spray gun to follow a curved panel and compared a robot arm’s code with trial footage to diagnose two different reasons the gripper missed its pickup.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Browse all projects",
-      "html": "<strong><a href=\"/projects\">Browse all projects</a></strong><strong>\n</strong>",
-      "href": "/projects",
-      "bullet": false
+      "slug": "robotic-arm-analysis",
+      "description": "I programmed a spray gun to follow a curved panel and compared a robot arm’s code with trial footage to diagnose two different reasons the gripper missed its pickup."
     }
   ]
 }

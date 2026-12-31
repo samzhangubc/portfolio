@@ -2,7 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import TimeLine from '../components/cv/TimeLine.astro';
 import cv from '../data/cv.json';
-const { education, skills } = cv;
+import { skillsSchema } from '../data/content';
+const { education } = cv;
+const skills = skillsSchema.parse(cv.skills);
 ---
 <BaseLayout
   title="Experience | Sam Zhang"
@@ -49,8 +51,13 @@ const { education, skills } = cv;
   <section aria-labelledby="skills">
     <h2 id="skills">Technical skills</h2>
     <dl>
-      {skills.map(([name, description]) => (
-        <div><dt>{name}</dt><dd set:html={description} /></div>
+      {skills.map(({ name, items }) => (
+        <div>
+          <dt>{name}</dt>
+          <dd>{items.map(({ label, href }, i) => (
+            <>{i > 0 && ', '}{href ? <a href={href}>{label}</a> : label}</>
+          ))}</dd>
+        </div>
       ))}
     </dl>
     <p class="training">OpenAI Academy · <em>AI Foundations</em>, <em>Applied AI Foundations</em>, <em>Agents and Workflows</em></p>
@@ -64,17 +71,16 @@ const { education, skills } = cv;
   .actions, .jump, .links { display: flex; flex-wrap: wrap; align-items: center; }
   .actions { margin-block: 1.4rem 2rem; gap: .75rem; }
   .portfolio-copy .actions a { text-decoration: none; }
-  .portfolio-copy .actions a.btn-primary, .portfolio-copy .actions a.btn-outline:hover { color: white; }
-  .jump, .links { gap: .45rem 1.5rem; padding-block: .9rem; border-block: 1px solid #ddd; }
+  .jump, .links { gap: .45rem 1.5rem; padding-block: .9rem; border-block: 1px solid var(--rule); }
   .jump a, .links a, dd :global(a) { text-decoration: underline; text-underline-offset: .2em; }
   .jump a { font-size: .94rem; font-weight: 550; padding-block: .25rem; }
   h2 { margin: 2.35rem 0 1.35rem; font-size: clamp(1.44rem, 3vw, 1.75rem); line-height: 1.25; font-weight: 680; }
-  .additional { margin: 1.25rem 0; border-block: 1px solid #ddd; }
+  .additional { margin: 1.25rem 0; border-block: 1px solid var(--rule); }
   .additional[open] { padding-bottom: 1rem; }
   .training { margin: 0 0 1rem 29%; padding-left: 1rem; font-size: .94rem; line-height: 1.6; }
   summary { padding-block: .9rem; font-weight: 620; cursor: pointer; }
   .additional[open] summary { margin-bottom: .45rem; }
-  dl > div { display: grid; grid-template-columns: minmax(11rem, 29%) 1fr; gap: 1rem; padding: .95rem 0; border-top: 1px solid #e2e2e2; line-height: 1.6; }
+  dl > div { display: grid; grid-template-columns: minmax(11rem, 29%) 1fr; gap: 1rem; padding: .95rem 0; border-top: 1px solid var(--rule); line-height: 1.6; }
   dt { font-weight: 620; }
   .links { border-bottom: 0; margin-top: 1rem; padding-top: 1.4rem; }
   @media (max-width: 640px) {

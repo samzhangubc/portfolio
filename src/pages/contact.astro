@@ -102,24 +102,24 @@ import contact from '../data/contact.json';
   .actions, .actions a, .email, .availability a { display: flex; align-items: center; gap: .65rem; }
   .actions { margin: 1.65rem 0 3.3rem; flex-wrap: wrap; gap: .9rem; }
   .actions a { min-height: 3.1rem; padding-inline: 1.1rem; font-weight: 600; justify-content: center; }
-  .email, .calendar { border: 1px solid #111; border-radius: .35rem; }
-  .email { background: #111; color: white; gap: 0; }
+  .email, .calendar { border: 1px solid var(--ink); border-radius: .35rem; }
+  .email { background: var(--ink); color: var(--paper); gap: 0; }
   .email a { flex: 1; }
   .email a:hover { text-decoration: underline; text-underline-offset: .2rem; }
-  .email :focus-visible { outline-color: white; outline-offset: -4px; }
+  .email :focus-visible { outline-color: var(--paper); outline-offset: -4px; }
   button:not([hidden]) { position: relative; display: grid; place-items: center; width: 2.8rem; min-height: 2.8rem; }
-  .email button { border-left: 1px solid #555; align-self: stretch; }
-  .email button:hover { background: #333; }
-  .calendar:hover, .row button:hover { background: #f2f2f2; }
-  button[data-feedback]::after { content: attr(data-feedback); position: absolute; bottom: calc(100% + .4rem); right: 0; background: #111; color: white; border-radius: .3rem; padding: .3rem .65rem; font-size: .875rem; white-space: nowrap; }
+  .email button { border-left: 1px solid var(--muted); align-self: stretch; }
+  .email button:hover { background: var(--muted); }
+  .calendar:hover, .row button:hover { background: oklch(var(--b2)); }
+  button[data-feedback]::after { content: attr(data-feedback); position: absolute; bottom: calc(100% + .4rem); right: 0; background: var(--ink); color: var(--paper); border-radius: .3rem; padding: .3rem .65rem; font-size: .875rem; white-space: nowrap; }
   .details { display: grid; grid-template-columns: 1fr 1.12fr; gap: clamp(2rem, 5vw, 4rem); }
-  section { border-top: 1px solid #ccc; padding-top: 1.35rem; }
+  section { border-top: 1px solid var(--rule); padding-top: 1.35rem; }
   h2 { font-size: 1.4rem; line-height: 1.3; font-weight: 660; margin-bottom: 1rem; }
   .row { display: grid; grid-template-columns: auto 1fr 2.8rem; gap: .45rem; align-items: center; min-height: 3.35rem; }
-  .row span { text-align: right; color: #444; }
+  .row span { text-align: right; color: var(--muted); }
   .row strong { font-weight: 600; }
   .row > svg { justify-self: center; }
-  li + li { border-top: 1px solid #e3e3e3; }
+  li + li { border-top: 1px solid var(--rule); }
   a.row:hover span, .availability a { text-decoration: underline; text-underline-offset: .2em; }
   .availability p { margin-bottom: .75rem; line-height: 1.6; text-wrap: pretty; }
   .availability a { width: fit-content; min-height: 2.75rem; font-weight: 600; }

@@ -1,9 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import DocContent from '../components/DocContent.astro';
+import Inline from '../components/Inline.astro';
 import HorizontalCard from '../components/HorizontalCard.astro';
-import home from '../data/home.json';
-import { featured } from '../data/projects';
+import { home, featured } from '../data/projects';
 import { SITE_DESCRIPTION } from '../config';
 
 const profile = {
@@ -24,12 +23,17 @@ const profile = {
 };
 ---
 <BaseLayout sideBarActiveItemID="home">
-  <script type="application/ld+json" set:html={JSON.stringify(profile)} />
-  <div class="introduction"><DocContent blocks={home.intro} /></div>
-  <div class="flex flex-wrap gap-3 my-6"><a class="btn btn-primary" href="/Sam_Zhang_Resume.pdf">View my résumé (PDF)</a><a class="btn btn-outline" href="/contact">Get in touch</a></div>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(profile)} />
+  <div class="introduction portfolio-copy">
+    <p class="eyebrow"><strong>{home.location}</strong></p>
+    <h1>{home.title}</h1>
+    <p class="degree">{home.degree}</p>
+    {home.intro.map(content => <p><Inline content={content} /></p>)}
+  </div>
+  <div class="flex flex-wrap gap-3 my-6"><a class="btn btn-primary" href="/Sam_Zhang_Resume.pdf">View my résumé (PDF)</a><a class="btn btn-outline" href="/contact/">Get in touch</a></div>
   <section class="mt-10">
     <h2 class="text-2xl font-bold mb-4">Selected engineering projects</h2>
     <div class="grid gap-3">{featured.map(p=><HorizontalCard {...p}/>)}</div>
-    <a class="btn btn-outline mt-5" href="/projects">Browse all projects</a>
+    <a class="btn btn-outline mt-5" href="/projects/">Browse all projects</a>
   </section>
 </BaseLayout>

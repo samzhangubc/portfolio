@@ -12,11 +12,25 @@
           "dates": "Jan – Aug 2026",
           "paragraphs": [
             "I identified the cause of a recurring defect that affected about 30% of units. The checks I introduced eliminated that fault, cutting rework and shortening production time.",
-            "For 3D-printed parts, I introduced a <a href=\"/projects/batch-quality-control/\">tooling step that increased batch output</a> by reducing rework."
+            [
+              "For 3D-printed parts, I introduced a ",
+              {
+                "text": "tooling step that increased batch output",
+                "href": "/projects/batch-quality-control/"
+              },
+              " by reducing rework."
+            ]
           ],
           "more": [
             "I designed a fixture to catch electronic, optical and mechanical faults. I also assembled, calibrated and tested products through at least seven design iterations and batches totalling over 600 units. That hands-on work helped me judge which tolerances and assembly clearances mattered in my SolidWorks designs.",
-            "For custom build plates, I built an <a href=\"/projects/custom-plate-validator/\">inspection tool</a> around Justin Lam’s algorithm so operators could correct artwork before production."
+            [
+              "For custom build plates, I built an ",
+              {
+                "text": "inspection tool",
+                "href": "/projects/custom-plate-validator/"
+              },
+              " around Justin Lam’s algorithm so operators could correct artwork before production."
+            ]
           ]
         },
         {
@@ -39,7 +53,14 @@
           "position": "Mechatronics Designer",
           "dates": "Sept 2025 – Present",
           "paragraphs": [
-            "I led four iterations of the <a href=\"/projects/sailbot-encoder-coupling/\">wing-sail encoder coupling</a> on Polaris, UBC’s autonomous sailboat. Moving the pin onto the sensor let the crew connect it while lowering the mast, saving them a difficult reach inside the hull. The change reduced installation time by 50% and preserved the encoder’s angular resolution."
+            [
+              "I led four iterations of the ",
+              {
+                "text": "wing-sail encoder coupling",
+                "href": "/projects/sailbot-encoder-coupling/"
+              },
+              " on Polaris, UBC’s autonomous sailboat. Moving the pin onto the sensor let the crew connect it while lowering the mast, saving them a difficult reach inside the hull. The change reduced installation time by 50% and preserved the encoder’s angular resolution."
+            ]
           ]
         },
         {
@@ -47,7 +68,14 @@
           "position": "UBC Manufacturing Engineering design project",
           "dates": "Sept 2026 – Present",
           "paragraphs": [
-            "I helped our six-person team build a composite chassis extension, thermoformed body shell and aluminium wheels. To assess production at 20,000 cars a year, I combined ANSYS simulations with a <a href=\"/projects/a380-wheel-and-die/\">cost model for three wheel casting processes</a>.",
+            [
+              "I helped our six-person team build a composite chassis extension, thermoformed body shell and aluminium wheels. To assess production at 20,000 cars a year, I combined ANSYS simulations with a ",
+              {
+                "text": "cost model for three wheel casting processes",
+                "href": "/projects/a380-wheel-and-die/"
+              },
+              "."
+            ],
             "I estimated that high-pressure die casting could save about CA$171,000 a year over the next option. Machining would limit output, so I’d time the finishing cuts first in a production trial."
           ]
         }
@@ -83,7 +111,14 @@
           "dates": "Aug 2025 – Present",
           "paragraphs": [
             "I represent over 200 manufacturing students on faculty and academic committees. I used survey feedback on workload, scheduling and assessment to develop proposals for restructuring three core courses with students, instructors and program directors.",
-            "I also proposed a <a href=\"/projects/peer-mentorship/\">peer mentorship program</a> for students entering the specialisation and helped organise industry nights and other events with more than 400 participants in total."
+            [
+              "I also proposed a ",
+              {
+                "text": "peer mentorship program",
+                "href": "/projects/peer-mentorship/"
+              },
+              " for students entering the specialisation and helped organise industry nights and other events with more than 400 participants in total."
+            ]
           ]
         },
         {
@@ -148,41 +183,224 @@
     "certification": "Lean Six Sigma Green Belt (knowledge-based)"
   },
   "skills": [
-    [
-      "Mechanical design",
-      "SolidWorks, Fusion 360, Inventor, GD&T, <a href=\"/projects/sailbot-encoder-coupling/\">DFMA</a>, jig and fixture design"
-    ],
-    [
-      "Simulation and materials",
-      "ANSYS Mechanical, ANSYS Fluent, finite element analysis, mesh convergence, thermal analysis, <a href=\"/projects/forming-limits/\">sheet metal forming limits</a>"
-    ],
-    [
-      "Fabrication and assembly",
-      "CNC machining, laser and waterjet cutting, FDM and SLA 3D printing, thermoforming, composites, electromechanical assembly"
-    ],
-    [
-      "Quality control",
-      "Root cause analysis, <a href=\"/projects/batch-quality-control/\">tolerance control</a>, inspection fixtures, calibration, validation testing, rework and throughput analysis"
-    ],
-    [
-      "Production planning and cost",
-      "<a href=\"/projects/a380-wheel-and-die/\">Cost modelling</a>, cycle time and capacity analysis, yield estimation, bills of materials, supplier sourcing, project scheduling, standard work"
-    ],
-    [
-      "Controls and robotics",
-      "CLICK PLC ladder logic, sensor feedback, <a href=\"/projects/pneumatic-control/\">pneumatic control</a>, <a href=\"/projects/robotic-arm-analysis/\">RoboDK path programming</a>, robot troubleshooting, Arduino"
-    ],
-    [
-      "Software and machine vision",
-      "Python, MATLAB, C, C#, Windows application development, <a href=\"/projects/custom-plate-validator/\">image analysis</a>, regression testing"
-    ],
-    [
-      "Data analysis and automation",
-      "Spreadsheet modelling, <a href=\"/projects/northbyte-airlines/\">scenario analysis</a>, Google Apps Script, spreadsheet and workflow automation"
-    ],
-    [
-      "Applied AI and agents",
-      "Prompt design, context selection, agent instructions and permissions, multi-step workflows, human review, output verification, <a href=\"/projects/local-ai-file-organisation/\">local AI models</a>"
-    ]
+    {
+      "name": "Mechanical design",
+      "items": [
+        {
+          "label": "SolidWorks"
+        },
+        {
+          "label": "Fusion 360"
+        },
+        {
+          "label": "Inventor"
+        },
+        {
+          "label": "GD&T"
+        },
+        {
+          "label": "DFMA",
+          "href": "/projects/sailbot-encoder-coupling/"
+        },
+        {
+          "label": "jig and fixture design"
+        }
+      ]
+    },
+    {
+      "name": "Simulation and materials",
+      "items": [
+        {
+          "label": "ANSYS Mechanical"
+        },
+        {
+          "label": "ANSYS Fluent"
+        },
+        {
+          "label": "finite element analysis"
+        },
+        {
+          "label": "mesh convergence"
+        },
+        {
+          "label": "thermal analysis"
+        },
+        {
+          "label": "sheet metal forming limits",
+          "href": "/projects/forming-limits/"
+        }
+      ]
+    },
+    {
+      "name": "Fabrication and assembly",
+      "items": [
+        {
+          "label": "CNC machining"
+        },
+        {
+          "label": "laser and waterjet cutting"
+        },
+        {
+          "label": "FDM and SLA 3D printing"
+        },
+        {
+          "label": "thermoforming"
+        },
+        {
+          "label": "composites"
+        },
+        {
+          "label": "electromechanical assembly"
+        }
+      ]
+    },
+    {
+      "name": "Quality control",
+      "items": [
+        {
+          "label": "Root cause analysis"
+        },
+        {
+          "label": "tolerance control",
+          "href": "/projects/batch-quality-control/"
+        },
+        {
+          "label": "inspection fixtures"
+        },
+        {
+          "label": "calibration"
+        },
+        {
+          "label": "validation testing"
+        },
+        {
+          "label": "rework and throughput analysis"
+        }
+      ]
+    },
+    {
+      "name": "Production planning and cost",
+      "items": [
+        {
+          "label": "Cost modelling",
+          "href": "/projects/a380-wheel-and-die/"
+        },
+        {
+          "label": "cycle time and capacity analysis"
+        },
+        {
+          "label": "yield estimation"
+        },
+        {
+          "label": "bills of materials"
+        },
+        {
+          "label": "supplier sourcing"
+        },
+        {
+          "label": "project scheduling"
+        },
+        {
+          "label": "standard work"
+        }
+      ]
+    },
+    {
+      "name": "Controls and robotics",
+      "items": [
+        {
+          "label": "CLICK PLC ladder logic"
+        },
+        {
+          "label": "sensor feedback"
+        },
+        {
+          "label": "pneumatic control",
+          "href": "/projects/pneumatic-control/"
+        },
+        {
+          "label": "RoboDK path programming",
+          "href": "/projects/robotic-arm-analysis/"
+        },
+        {
+          "label": "robot troubleshooting"
+        },
+        {
+          "label": "Arduino"
+        }
+      ]
+    },
+    {
+      "name": "Software and machine vision",
+      "items": [
+        {
+          "label": "Python"
+        },
+        {
+          "label": "MATLAB"
+        },
+        {
+          "label": "C"
+        },
+        {
+          "label": "C#"
+        },
+        {
+          "label": "Windows application development"
+        },
+        {
+          "label": "image analysis",
+          "href": "/projects/custom-plate-validator/"
+        },
+        {
+          "label": "regression testing"
+        }
+      ]
+    },
+    {
+      "name": "Data analysis and automation",
+      "items": [
+        {
+          "label": "Spreadsheet modelling"
+        },
+        {
+          "label": "scenario analysis",
+          "href": "/projects/northbyte-airlines/"
+        },
+        {
+          "label": "Google Apps Script"
+        },
+        {
+          "label": "spreadsheet and workflow automation"
+        }
+      ]
+    },
+    {
+      "name": "Applied AI and agents",
+      "items": [
+        {
+          "label": "Prompt design"
+        },
+        {
+          "label": "context selection"
+        },
+        {
+          "label": "agent instructions and permissions"
+        },
+        {
+          "label": "multi-step workflows"
+        },
+        {
+          "label": "human review"
+        },
+        {
+          "label": "output verification"
+        },
+        {
+          "label": "local AI models",
+          "href": "/projects/local-ai-file-organisation/"
+        }
+      ]
+    }
   ]
 }

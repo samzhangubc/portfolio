@@ -1,96 +1,81 @@
 {
-  "name": "Thyme-Me",
+  "title": "Thyme-Me · Where did my study time go?",
+  "context": "THYME-ME",
+  "role": "Windows application design and development",
+  "outcome": "I linked weekly time budgets to individual study sessions and protected interrupted saves against double counting.",
+  "methods": [
+    "Windows",
+    "software design",
+    "time budgets",
+    "SQLite"
+  ],
+  "cardTitle": "Thyme-Me · Planning study time",
+  "description": "I designed a Windows app to compare the hours I budgeted for each course with the work I actually finished. The challenge was collecting enough detail to explain a busy week without making every study session a chore to record.",
   "blocks": [
     {
-      "type": "NORMAL_TEXT",
-      "text": "THYME-ME   /   WINDOWS",
-      "html": "<strong>THYME-ME   /   WINDOWS\n</strong>",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I built Thyme-Me, a Windows time tracker, because I kept planning my coursework around how long I thought an assignment should take. By the end of the week I knew whether I’d finished it, but I rarely knew how good my estimate had been. I wanted a way to learn from the difference."
     },
     {
-      "type": "TITLE",
-      "text": "Thyme-Me · Where did my study time go?",
-      "html": "Thyme-Me · Where did my study time go?",
-      "bullet": false
+      "type": "heading",
+      "text": "Working backwards from the end of the week"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I built Thyme-Me, a Windows time tracker, because I kept planning my coursework around how long I thought an assignment should take. By the end of the week I knew whether I’d finished it, but I rarely knew how good my estimate had been. I wanted a way to learn from the difference.",
-      "html": "I built Thyme-Me, a Windows time tracker, because I kept planning my coursework around how long I thought an assignment should take. By the end of the week I knew whether I’d finished it, but I rarely knew how good my estimate had been. I wanted a way to learn from the difference.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "When I sit down to plan next week, knowing that I studied for 30 hours only gets me so far. I want to know which course took more time than I expected, what work accounted for the difference and whether I should allow for it again."
     },
     {
-      "type": "HEADING_1",
-      "text": "Working backwards from the end of the week",
-      "html": "Working backwards from the end of the week",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I organised the app around a study session, one block of time spent working. I can associate that session with a course, a project and an activity. That lets me see how much time a design project took over the whole term, or how much of last week’s work on it went into writing the report."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "When I sit down to plan next week, knowing that I studied for 30 hours only gets me so far. I want to know which course took more time than I expected, what work accounted for the difference and whether I should allow for it again.",
-      "html": "When I sit down to plan next week, knowing that I studied for 30 hours only gets me so far. I want to know which course took more time than I expected, what work accounted for the difference and whether I should allow for it again.",
-      "bullet": false
+      "type": "paragraph",
+      "content": [
+        "On the home screen, each course has its own column so I can compare them side by side. I can set time budgets for both courses and projects. Reaching a budget doesn’t stop the timer. If I’ve underestimated the work, ",
+        {
+          "text": "the time I spend beyond my estimate is precisely what I want to record",
+          "strong": true
+        },
+        "."
+      ]
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I organised the app around a study session, one block of time spent working. I can associate that session with a course, a project and an activity. That lets me see how much time a design project took over the whole term, or how much of last week’s work on it went into writing the report.",
-      "html": "I organised the app around a study session, one block of time spent working. I can associate that session with a course, a project and an activity. That lets me see how much time a design project took over the whole term, or how much of last week’s work on it went into writing the report.",
-      "bullet": false
+      "type": "heading",
+      "text": "How much detail would I actually record?"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "On the home screen, each course has its own column so I can compare them side by side. I can set time budgets for both courses and projects. Reaching a budget doesn’t stop the timer. If I’ve underestimated the work, the time I spend beyond my estimate is precisely what I want to record.",
-      "html": "On the home screen, each course has its own column so I can compare them side by side. I can set time budgets for both courses and projects. Reaching a budget doesn’t stop the timer. If I’ve underestimated the work, <strong>the time I spend beyond my estimate is precisely what I want to record</strong>.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "The more detail I collected, the more useful the history would be. But if I had to fill out a form every time I sat down to study, I knew I’d eventually stop using it. That would leave gaps in the very weeks I was busiest and most interested in understanding."
     },
     {
-      "type": "HEADING_1",
-      "text": "How much detail would I actually record?",
-      "html": "How much detail would I actually record?",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I made it possible to start a timer by entering just a duration. When I stop, I can jot down what I finished or save with a keystroke. Whether I work in one long stretch, alternate work and breaks with a Pomodoro timer or enter the time afterwards, I can review it all on the same timeline."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "The more detail I collected, the more useful the history would be. But if I had to fill out a form every time I sat down to study, I knew I’d eventually stop using it. That would leave gaps in the very weeks I was busiest and most interested in understanding.",
-      "html": "The more detail I collected, the more useful the history would be. But if I had to fill out a form every time I sat down to study, I knew I’d eventually stop using it. That would leave gaps in the very weeks I was busiest and most interested in understanding.",
-      "bullet": false
+      "type": "heading",
+      "text": "Keeping the comparison honest"
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I made it possible to start a timer by entering just a duration. When I stop, I can jot down what I finished or save with a keystroke. Whether I work in one long stretch, alternate work and breaks with a Pomodoro timer or enter the time afterwards, I can review it all on the same timeline.",
-      "html": "I made it possible to start a timer by entering just a duration. When I stop, I can jot down what I finished or save with a keystroke. Whether I work in one long stretch, alternate work and breaks with a Pomodoro timer or enter the time afterwards, I can review it all on the same timeline.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "An hour spent writing a lab report belongs in both the course budget and the project budget. It’s still only one hour of my week. I store the session once and use its labels to answer different questions. If I study across midnight, the history shows one continuous session while each day gets its share of the time. Breaks and pauses stay out of the totals."
     },
     {
-      "type": "HEADING_1",
-      "text": "Keeping the comparison honest",
-      "html": "Keeping the comparison honest",
-      "bullet": false
+      "type": "paragraph",
+      "content": "I also had to account for an interruption halfway through saving. If I press Stop and the app closes, did it save the session or leave the timer running? Thyme-Me keeps a version number with each active session in SQLite. On reopening, it checks that version before finishing an interrupted save so a second attempt can’t add the same time twice."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "An hour spent writing a lab report belongs in both the course budget and the project budget. It’s still only one hour of my week. I store the session once and use its labels to answer different questions. If I study across midnight, the history shows one continuous session while each day gets its share of the time. Breaks and pauses stay out of the totals.",
-      "html": "An hour spent writing a lab report belongs in both the course budget and the project budget. It’s still only one hour of my week. I store the session once and use its labels to answer different questions. If I study across midnight, the history shows one continuous session while each day gets its share of the time. Breaks and pauses stay out of the totals.",
-      "bullet": false
+      "type": "paragraph",
+      "content": "Now, when a course runs over budget, I can go from its weekly total to the sessions and notes behind it. An unusually demanding lab might explain a single busy week. If every lab report takes longer than I allow for it, it’s my estimate that needs to change."
     },
     {
-      "type": "NORMAL_TEXT",
-      "text": "I also had to account for an interruption halfway through saving. If I press Stop and the app closes, did it save the session or leave the timer running? Thyme-Me keeps a version number with each active session in SQLite. On reopening, it checks that version before finishing an interrupted save so a second attempt can’t add the same time twice.",
-      "html": "I also had to account for an interruption halfway through saving. If I press Stop and the app closes, did it save the session or leave the timer running? Thyme-Me keeps a version number with each active session in SQLite. On reopening, it checks that version before finishing an interrupted save so a second attempt can’t add the same time twice.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "Now, when a course runs over budget, I can go from its weekly total to the sessions and notes behind it. An unusually demanding lab might explain a single busy week. If every lab report takes longer than I allow for it, it’s my estimate that needs to change.",
-      "html": "Now, when a course runs over budget, I can go from its weekly total to the sessions and notes behind it. An unusually demanding lab might explain a single busy week. If every lab report takes longer than I allow for it, it’s my estimate that needs to change.",
-      "bullet": false
-    },
-    {
-      "type": "NORMAL_TEXT",
-      "text": "View Thyme-Me on GitHub",
-      "html": "<strong><a href=\"https://github.com/samzhangubc/Thyme-Me\">View Thyme-Me on GitHub</a></strong><strong>\n</strong>",
-      "href": "https://github.com/samzhangubc/Thyme-Me",
-      "bullet": false
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "View Thyme-Me on GitHub",
+          "strong": true,
+          "href": "https://github.com/samzhangubc/Thyme-Me"
+        }
+      ]
     }
   ]
 }
