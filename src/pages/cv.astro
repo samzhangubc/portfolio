@@ -3,8 +3,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import TimeLine from '../components/cv/TimeLine.astro';
 import cv from '../data/cv.json';
 const { education, skills } = cv;
-const featuredSkills = skills.slice(0, 3);
-const otherSkills = skills.slice(3);
 ---
 <BaseLayout
   title="Experience | Sam Zhang"
@@ -51,20 +49,11 @@ const otherSkills = skills.slice(3);
   <section aria-labelledby="skills">
     <h2 id="skills">Technical skills</h2>
     <dl>
-      {featuredSkills.map(([name, description]) => (
+      {skills.map(([name, description]) => (
         <div><dt>{name}</dt><dd set:html={description} /></div>
       ))}
     </dl>
-    {otherSkills.length > 0 && (
-      <details class="additional skills">
-        <summary>More technical skills</summary>
-        <dl>
-          {otherSkills.map(([name, description]) => (
-            <div><dt>{name}</dt><dd set:html={description} /></div>
-          ))}
-        </dl>
-      </details>
-    )}
+    <p class="training">At OpenAI Academy, I completed <em>AI Foundations</em>, <em>Applied AI Foundations</em> and <em>Agents and Workflows</em>.</p>
   </section>
   <div id="about" class="links">
     <a href="/projects/">Browse projects</a>
@@ -82,7 +71,7 @@ const otherSkills = skills.slice(3);
   h2 { margin: 2.35rem 0 1.35rem; font-size: clamp(1.44rem, 3vw, 1.75rem); line-height: 1.25; font-weight: 680; }
   .additional { margin: 1.25rem 0; border-block: 1px solid #ddd; }
   .additional[open] { padding-bottom: 1rem; }
-  .additional.skills { margin: 0; border-bottom: 0; }
+  .training { margin: 0 0 1rem 29%; padding-left: 1rem; font-size: .94rem; line-height: 1.6; }
   summary { padding-block: .9rem; font-weight: 620; cursor: pointer; }
   .additional[open] summary { margin-bottom: .45rem; }
   dl > div { display: grid; grid-template-columns: minmax(11rem, 29%) 1fr; gap: 1rem; padding: .95rem 0; border-top: 1px solid #e2e2e2; line-height: 1.6; }
@@ -92,6 +81,7 @@ const otherSkills = skills.slice(3);
     .actions { margin-bottom: 1.5rem; }
     .jump { gap: .3rem 1.15rem; }
     dl > div { display: block; }
+    .training { margin-left: 0; padding-left: 0; }
     dt { margin-bottom: .4rem; }
   }
 </style>
