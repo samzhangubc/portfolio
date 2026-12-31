@@ -150,39 +150,39 @@
   "skills": [
     [
       "Mechanical design",
-      "I use SolidWorks, Fusion 360 and Inventor to design parts, assemblies, jigs and fixtures. I apply geometric dimensioning and tolerancing (GD&T) and design for manufacture and assembly (DFMA) to address fit, tool access and <a href=\"/projects/sailbot-encoder-coupling/\">assembly sequence</a>."
+      "SolidWorks, Fusion 360, Inventor, GD&T, <a href=\"/projects/sailbot-encoder-coupling/\">DFMA</a>, jig and fixture design"
     ],
     [
       "Simulation and materials",
-      "I use ANSYS Mechanical and Fluent for structural, thermal and fluid analysis. My work includes checking how mesh refinement affects predicted yield loads, comparing cooling times and using <a href=\"/projects/forming-limits/\">forming limits</a> to identify where sheet metal may tear."
+      "ANSYS Mechanical, ANSYS Fluent, finite element analysis, mesh convergence, thermal analysis, <a href=\"/projects/forming-limits/\">sheet metal forming limits</a>"
     ],
     [
       "Fabrication and assembly",
-      "I’ve worked with CNC machining, laser and waterjet cutting, FDM and SLA 3D printing, thermoforming and composite fabrication. I also assemble, calibrate and test electromechanical products."
+      "CNC machining, laser and waterjet cutting, FDM and SLA 3D printing, thermoforming, composites, electromechanical assembly"
     ],
     [
       "Quality control",
-      "I trace recurring defects to their root causes, design inspection fixtures and validate changes across production batches. I also assess how <a href=\"/projects/batch-quality-control/\">tighter process controls</a> affect rework and throughput."
+      "Root cause analysis, <a href=\"/projects/batch-quality-control/\">tolerance control</a>, inspection fixtures, calibration, validation testing, rework and throughput analysis"
     ],
     [
       "Production planning and cost",
-      "I model cycle time, equipment availability and yield to estimate capacity and <a href=\"/projects/a380-wheel-and-die/\">cost per finished part</a>. I also prepare bills of materials, source suppliers, schedule project work and document standard work."
+      "<a href=\"/projects/a380-wheel-and-die/\">Cost modelling</a>, cycle time and capacity analysis, yield estimation, bills of materials, supplier sourcing, project scheduling, standard work"
     ],
     [
       "Controls and robotics",
-      "I use CLICK PLC ladder logic and sensor feedback to <a href=\"/projects/pneumatic-control/\">control pneumatic motion</a>. I program robot paths in RoboDK and compare code with <a href=\"/projects/robotic-arm-analysis/\">physical trials</a> to diagnose positioning and gripping errors. I also prototype with Arduino."
+      "CLICK PLC ladder logic, sensor feedback, <a href=\"/projects/pneumatic-control/\">pneumatic control</a>, <a href=\"/projects/robotic-arm-analysis/\">RoboDK path programming</a>, robot troubleshooting, Arduino"
     ],
     [
       "Software and machine vision",
-      "I work with Python, MATLAB, C and C#. For an <a href=\"/projects/custom-plate-validator/\">offline inspection tool</a>, I integrated an image analysis algorithm into a Windows application and built a regression test set to check that software changes preserved inspection results."
+      "Python, MATLAB, C, C#, Windows application development, <a href=\"/projects/custom-plate-validator/\">image analysis</a>, regression testing"
     ],
     [
       "Data analysis and automation",
-      "I use spreadsheets to compare scenarios and test recommendations against operating constraints, such as <a href=\"/projects/northbyte-airlines/\">maintaining airline service while reducing flights</a>. I use Google Apps Script to automate recurring event administration."
+      "Spreadsheet modelling, <a href=\"/projects/northbyte-airlines/\">scenario analysis</a>, Google Apps Script, spreadsheet and workflow automation"
     ],
     [
       "Applied AI and agents",
-      "I break recurring tasks into steps, give agents context and clear instructions, and specify the expected output, permitted actions and points for human review. I check results against the source material and refine the workflow when it misses something. I’ve also used <a href=\"/projects/local-ai-file-organisation/\">local AI models</a> to organise engineering files and make assembly photos searchable."
+      "Prompt design, context selection, agent instructions and permissions, multi-step workflows, human review, output verification, <a href=\"/projects/local-ai-file-organisation/\">local AI models</a>"
     ]
   ]
 }
