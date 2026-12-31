@@ -5,19 +5,15 @@
   "intro": [
     "Kia Ora, I’m Sam. I’m originally from China and spent most of my life in New Zealand before moving to Vancouver to study engineering at UBC.",
     [
-      "I’m interested in ",
+      "I’ve always found it quite remarkable how much engineering goes into making something feel ordinary. I can put a load of washing on and spend the next hour cooking dinner. Getting a machine to wash clothes was quite a feat, but so was making it affordable enough for millions of families to get that hour back. That second challenge is ",
       {
-        "text": "what makes a good design affordable to produce",
+        "text": "what drew me to manufacturing",
         "href": "/about/"
       },
-      ". During my ",
-      {
-        "text": "co-op at Ember Prototypes",
-        "href": "/cv/"
-      },
-      ", I traced a fault that affected roughly three in ten units. The checks I introduced stopped it from recurring, so we spent less time on rework and built more units each shift."
+      "."
     ],
-    "I’m looking for a 4-8 month co-op in manufacturing, mechanical design or industrial automation starting in May 2027. I’m based in Vancouver and open to relocating."
+    "I suppose I’m something of an industrial optimist. I’d like to see people spend less of their lives working to afford the necessities and have more say in how they spend the rest. Personally, I’d quite happily spend a good deal of that time out on the water, sailing or kayaking.",
+    "I’m looking for a 4–8 month co-op in manufacturing, mechanical design or industrial automation starting in May 2027. I’m open to relocating."
   ],
   "featured": [
     {
